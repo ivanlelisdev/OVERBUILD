@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**18 December 2026 · Phase 006 · Passed (static UI specification)**
-Completed phases 000–006. One lead, zero subagents. Skills used for 006 were frontend-design, ui-ux-pro-max, verification-before-completion and verification-loop.
+**18 December 2026 · Phase 007 · Passed (budget model)**
+Completed phases 000–007. One lead, zero subagents. Skills used for 007 were verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -12,9 +12,10 @@ Completed phases 000–006. One lead, zero subagents. Skills used for 006 were f
 | 004 | [Build transaction](pre-production/004-build-transaction.md) | Temporary PowerShell model passed purchase, retry, changed payload, occupied cell and post-loss replay. One debit of 120 left 80 cash. Blueprint unchanged. |
 | 005 | [Visual reference](pre-production/005-visual-reference.md) and [street image](pre-production/005-street-reference.png) | Checked source hash, 1672 × 941 dimensions, five pixel samples and local proportions. |
 | 006 | [UI tokens](pre-production/006-ui-tokens.md) and [legibility comparison](pre-production/006-legibility.svg) | Chrome render showed identical alert interiors over clouds and steel. Warning text measured 17.21:1 and Brace measured 11.82:1. |
+| 007 | [First ten minutes](pre-production/007-first-ten-minutes.md) | Auto-crane and structural floor funded at 06:00. 11 floors complete and 320 cash at 10:00. Reducing rent 20% stalls construction at 07:20. |
 
 ## Handoff
 
-Static specification only. **Awaiting Studio** for avatar scale, matched captures, font fit and mobile safe areas. No runtime UI changed.
+Model only. Prices, upgrade timing and build speeds are trial values. **Awaiting Studio** for actual pacing, avatar scale, matched captures, font fit and mobile safe areas. No runtime changes.
 
-**Next eligible phase · 007 · Planned** — Await authorization to model the first ten minutes through the first upgrade.
+**Next eligible phase · 008 · Planned** — Await authorization to record test devices, baseline frame times, memory, network and pass thresholds.
