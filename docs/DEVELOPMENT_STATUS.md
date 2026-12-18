@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 020 · Passed**
-Completed phases 000–020 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion, verification-loop and computer-use.
+**Phase 021 · Passed**
+Completed phases 000–021 including 009a. One lead, zero subagents. Used rbx-server-authority, rbx-unit-test, rbx-docs-search, rbx-device-simulator-lua, rbx-scene-analysis, test-driven-development, security-review, verification-before-completion, verification-loop and computer-use.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -27,9 +27,10 @@ Completed phases 000–020 including 009a. One lead, zero subagents. Used rbx-de
 | 018 | [Daylight](../studio/018-daylight.rbxlx) and [Studio review](visual-prototypes/018/README.md) | Four matched pairs and gameplay crops reviewed. Column luma gap rose from 44 to 57 against sky and 19 to 85 against shaded concrete. Workspace unchanged. |
 | 019 | [Test tower](../studio/019-test-tower.rbxlx) and [Studio review](visual-prototypes/019/README.md) | Five enclosed floors, raised crane. All 2,784 seam rays hit on each runtime. Five matched pairs and two repeat views showed no visible gaps or flicker. |
 | 020 | [Desktop and mobile visual gate](visual-prototypes/020/README.md) | Five matched views in desktop and Galaxy A06 Studio Play sessions. All 2,784 seam rays hit on each client. No asset changes. |
+| 021 | [Playable plots](../studio/021-plots.rbxlx), [multiplayer test](../tests/021-plots.server.luau) and [Studio review](visual-prototypes/021/README.md) | Four simultaneous clients kept four unique server claims across eight character loads. Client attribute changes left server ownership intact. |
 
 ## Handoff
 
-Keep 019-test-tower.rbxlx as the baseline. B crops the roof. Use Full for tower framing and Profile for hook clearance. Thin grid lines break up in phone simulation. Physical mobile performance, touch interaction and sustained motion remain unverified.
+Use 021-plots.rbxlx for playable work. Resolve Player.PlotId against Workspace.Plots and check OwnerUserId on the server. The tower prototype remains in 019. Leave and refill behavior and physical mobile performance remain unverified.
 
-**Next eligible phase · 021 · Planned** — Await authorization to assign plots.
+**Next eligible phase · 022 · Planned** — Await authorization to place a foundation.
