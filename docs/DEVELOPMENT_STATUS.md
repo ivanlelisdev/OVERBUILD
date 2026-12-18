@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 010 · Passed**
-Completed phases 000–010 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
+**Phase 011 · Passed**
+Completed phases 000–011 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -17,9 +17,10 @@ Completed phases 000–010 including 009a. One lead, zero subagents. Used rbx-de
 | 009 | [Studio lot](../studio/009-test-lot.rbxlx) and [scale checks](visual-prototypes/009-test-lot.md) | Client spawned at X=8, Z=12 facing +Z. All 34 lines replicated. Center ray hit Deck at Y=0. |
 | 009a | [Studio evidence and capture procedure](visual-prototypes/009a/README.md) | Three matched pairs and four mobile crops. Repeated marked views matched by SHA-256. |
 | 010 | [Coastline place](../studio/010-coastline.rbxlx) and [Studio review](visual-prototypes/010/README.md) | Five matched pairs, four crops and 5,475 land checks. No visible gaps from lot or overhead. |
+| 011 | [Road corner place](../studio/011-road-bend.rbxlx) and [Studio review](visual-prototypes/011/README.md) | Five matched pairs, four crops and 7,800 surface checks. Curbs, sidewalks and markings align through the turn. |
 
 ## Handoff
 
-Use the Phase 010 place as the baseline. Water is visual only. Use Bwide for the full lot and Top for the island. Repeat the Phase 008 control before performance comparisons.
+Use 011-road-bend.rbxlx as the baseline. Bend frames the entire corner. Bwide frames the grid. Physical mobile and performance acceptance remain pending.
 
-**Next eligible phase · 011 · Planned** — Await authorization to build one road corner.
+**Next eligible phase · 012 · Planned** — Await authorization to build one foundation.
