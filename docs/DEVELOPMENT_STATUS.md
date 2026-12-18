@@ -3,7 +3,7 @@
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
 **Phase 033 · Passed**
-Completed phases 000–033 including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, ui-ux-pro-max, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
+Completed phases 000–033 including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, ui-ux-pro-max, rbx-device-simulator-lua, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
