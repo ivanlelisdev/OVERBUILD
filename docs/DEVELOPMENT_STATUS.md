@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 014 · Passed**
-Completed phases 000–014 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
+**Phase 015 · Passed**
+Completed phases 000–015 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -21,9 +21,10 @@ Completed phases 000–014 including 009a. One lead, zero subagents. Used rbx-de
 | 012 | [Foundation place](../studio/012-foundation.rbxlx) and [Studio review](visual-prototypes/012/README.md) | Four column feet aligned with their seats within 0.001 studs on client and server. Five matched pairs and two crops reviewed. |
 | 013 | [Steel bay](../studio/013-steel-bay.rbxlx) and [Studio review](visual-prototypes/013/README.md) | Client and server checked eight brace ends across the bay and a temporary repeat. Contact gaps below 0.001 studs. Five matched pairs reviewed. |
 | 014 | [Glazed bay](../studio/014-glazed-bay.rbxlx) and [Studio review](visual-prototypes/014/README.md) | Six recessed panes visible at street distance. Four matched pairs and two crops reviewed. Client and server verified frame fit. |
+| 015 | [Crane mast](../studio/015-crane-mast.rbxlx) and [Studio review](visual-prototypes/015/README.md) | Three 10-stud sections. All 48 diagonal ends seated and zero overlapping pairs on client and server. Five matched pairs reviewed. |
 
 ## Handoff
 
-Use 014-glazed-bay.rbxlx as the baseline. Glazing sits 0.32 studs behind the mullions. Physical mobile and performance acceptance remain pending.
+Use 015-crane-mast.rbxlx as the baseline. The mast is centered at X=−16, Z=−4 and ends at Y=32. Use Detail to see the entire mast. Physical mobile and performance acceptance remain pending.
 
-**Next eligible phase · 015 · Planned** — Await authorization to build the crane mast.
+**Next eligible phase · 016 · Planned** — Await authorization to build the crane boom.
