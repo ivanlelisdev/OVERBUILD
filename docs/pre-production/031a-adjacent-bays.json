@@ -1,0 +1,33 @@
+{
+  "east": {
+    "grid": {"level": 1, "x": 3, "z": 3},
+    "use": "residential",
+    "support": {"sw": "column", "se": "column", "ne": "column"},
+    "finish": "glass",
+    "damage": {}
+  },
+  "expected": {
+    "version": 1,
+    "towerId": "tower-1",
+    "bays": {
+      "f1": {
+        "grid": {"level": 1, "x": 2, "z": 3},
+        "use": "office",
+        "sockets": {"nw": "post/1/2/3", "ne": "post/1/3/3", "sw": "post/1/2/4", "se": "post/1/3/4"}
+      },
+      "east": {
+        "grid": {"level": 1, "x": 3, "z": 3},
+        "use": "residential",
+        "sockets": {"ne": "post/1/4/3", "sw": "post/1/3/4", "se": "post/1/4/4"}
+      }
+    },
+    "components": {
+      "post/1/2/3": {"material":"concrete","originalQuality":1,"health":1,"damage":"intact","connectionIds":["f1/nw"]},
+      "post/1/2/4": {"material":"concrete","originalQuality":1,"health":0.7,"damage":"damaged","connectionIds":["f1/sw"]},
+      "post/1/3/3": {"material":"concrete","originalQuality":1,"health":1,"damage":"intact","connectionIds":["f1/ne"]},
+      "post/1/3/4": {"material":"concrete","originalQuality":1,"health":1,"damage":"intact","connectionIds":["east/sw","f1/se"]},
+      "post/1/4/3": {"material":"concrete","originalQuality":1,"health":1,"damage":"intact","connectionIds":["east/ne"]},
+      "post/1/4/4": {"material":"concrete","originalQuality":1,"health":1,"damage":"intact","connectionIds":["east/se"]}
+    }
+  }
+}
