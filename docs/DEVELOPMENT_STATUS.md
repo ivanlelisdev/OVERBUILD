@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 016 · Passed**
-Completed phases 000–016 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
+**Phase 017 · Passed**
+Completed phases 000–017 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -23,9 +23,10 @@ Completed phases 000–016 including 009a. One lead, zero subagents. Used rbx-de
 | 014 | [Glazed bay](../studio/014-glazed-bay.rbxlx) and [Studio review](visual-prototypes/014/README.md) | Six recessed panes visible at street distance. Four matched pairs and two crops reviewed. Client and server verified frame fit. |
 | 015 | [Crane mast](../studio/015-crane-mast.rbxlx) and [Studio review](visual-prototypes/015/README.md) | Three 10-stud sections. All 48 diagonal ends seated and zero overlapping pairs on client and server. Five matched pairs reviewed. |
 | 016 | [Crane boom](../studio/016-crane-boom.rbxlx) and [Studio review](visual-prototypes/016/README.md) | Five matched pairs and two crops reviewed. Cab, ballast and hook distinct at gameplay distance. Client and server confirmed four seat contacts and 1.73 studs of horizontal hoist clearance. |
+| 017 | [Exterior lift shell](../studio/017-exterior-lift.rbxlx) and [Studio review](visual-prototypes/017/README.md) | Two R6 rigs fit side by side. Client and server cleared 47 car positions. Four matched pairs, gameplay crops and loaded view reviewed. |
 
 ## Handoff
 
-Use 016-crane-boom.rbxlx as the baseline. The crane is static. The pulley visually overlaps the bay edge from camera A. Use Bwide to see the separation. Physical mobile and performance acceptance remain pending.
+Use 017-exterior-lift.rbxlx as the baseline. The static car clears the lower sockets by 0.02 studs. Moving riders, oversized accessories, physical mobile and performance acceptance remain untested.
 
-**Next eligible phase · 017 · Planned** — Await authorization to build the exterior lift shell.
+**Next eligible phase · 018 · Planned** — Await authorization to set daylight.
