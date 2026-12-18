@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 026 · Passed**
-Completed phases 000–026 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-server-authority, rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, test-driven-development, security-review, verification-loop, verification-before-completion and computer-use. Reviewed rbx-generate-animation and retained procedural hoist motion.
+**Phase 027 · Passed**
+Completed phases 000–027 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-server-authority, rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, test-driven-development, security-review, verification-loop, verification-before-completion and computer-use. Reviewed rbx-generate-animation and used procedural carriage motion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -33,9 +33,10 @@ Completed phases 000–026 including 009a. One lead, zero subagents. Used rbx-do
 | 024 | [Office purchase](../studio/024-commit-floor.rbxlx), [tests and Studio evidence](visual-prototypes/024/README.md) | Duplicate and competing requests charged once. Server verified 25 floors and rejected floor 26 with enough cash for another floor. |
 | 025 | [Crane delivery](../studio/025-crane.rbxlx), [motion test](../tests/025-crane.client.luau) and [Studio review](visual-prototypes/025/README.md) | Mid-travel and seated cancellation returned the hook to rest. Both levels passed 210 samples each. One confirmed floor cost 120. |
 | 026 | [Manual alignment](../studio/026-alignment.rbxlx), [retry test](../tests/026-alignment.client.luau) and [Studio review](visual-prototypes/026/README.md) | Miss preserved 720 cash. Centered retry awarded 6 once, leaving 606. Standard purchase and cancellation still passed. |
+| 027 | [Material hoist](../studio/027-material-hoist.rbxlx), [release test](../tests/027-hoist.client.luau) and [Studio review](visual-prototypes/027/README.md) | One pallet transferred once in 354 samples. Five concurrent requests started one delivery. Respawn preserved the job. |
 
 ## Handoff
 
-Use 026-alignment.rbxlx. E delivers or cancels. After seating, F buys normally or G starts optional alignment and F times the drop. Scoring uses server arrival time. Cash and receipts remain session-only. Multiplayer latency, observers and physical touch remain unverified.
+Use 027-material-hoist.rbxlx. H runs one pallet per foundation. The hoist does not affect cash or floor purchases. Cash and receipts remain session-only. Remote observers and physical touch remain unverified.
 
-**Next eligible phase · 027 · Planned** — Await authorization to add the material hoist.
+**Next eligible phase · 028 · Planned** — Await authorization to open the first office.
