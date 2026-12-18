@@ -1,6 +1,7 @@
 # OVERBUILD working rules
 
-- Start with [development status](docs/DEVELOPMENT_STATUS.md), the requested Development Bible row, the [slice scope](docs/pre-production/000-vertical-slice-scope.md) and relevant contracts. Record Git status before edits. Preserve unrelated work and keep changes reversible.
+- Start with [development status](docs/DEVELOPMENT_STATUS.md), the requested phase in [Development Bible V2](docs/references/development-bible-v2.md), the [slice scope](docs/pre-production/000-vertical-slice-scope.md) and relevant contracts. Record Git status before edits. Preserve unrelated work and keep changes reversible.
+- Use the [Structural Engineering and Destruction Bible](docs/references/structural-engineering-and-destruction-bible.md) for structural simulation and destruction design. The original Development Bible is deferred and retained for historical context only. The status file tracks verified progress. Roadmap entries do not authorize work.
 - Check project and global skill inventories before each task. Read and apply relevant SKILL.md files only. Record skills used in the handoff. Ask before installing skills. Avoid repeated scans, speculative work and unrelated refactors.
 - Run one authorized phase at a time. Check the preceding phase passed unless the roadmap allows an independent checkpoint. Split oversized work into numbered children such as 015a and 015b before implementation. Finish one child per run. Pass the parent only after all children pass.
 - Default to solo. Heavy, uncertain or shared-area work requires one worker and zero subagents. This includes modeling, UI, simulation, integration, multiplayer, saves, architecture, optimization and complex debugging.

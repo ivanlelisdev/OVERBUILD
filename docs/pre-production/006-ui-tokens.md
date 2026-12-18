@@ -1,6 +1,6 @@
 # 006 · UI tokens
 
-Keep the world visible around a compact, opaque navy panel. The warning names the risk and location. The yellow button names the action. Use the [street reference](005-visual-reference.md) for environmental context and the Development Bible for action colors.
+Keep the world visible around a compact, opaque navy panel. The warning names the risk and location. The yellow button names the action. Use the [street reference](005-visual-reference.md) for environmental context and [Development Bible V2](../references/development-bible-v2.md) for action colors.
 
 ![The same triangular Overload warning, Floor 12 · East location and yellow Brace button on bright clouds and a steel girder](006-legibility.svg)
 

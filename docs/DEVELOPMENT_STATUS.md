@@ -1,7 +1,9 @@
 # OVERBUILD development status
 
-**Phase 027 · Passed**
-Completed phases 000–027 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-server-authority, rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, test-driven-development, security-review, verification-loop, verification-before-completion and computer-use. Reviewed rbx-generate-animation and used procedural carriage motion.
+Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
+
+**Phase 028 · Passed**
+Completed phases 000–028 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-server-authority, rbx-unit-test, test-driven-development, security-review and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -34,9 +36,10 @@ Completed phases 000–027 including 009a. One lead, zero subagents. Used rbx-do
 | 025 | [Crane delivery](../studio/025-crane.rbxlx), [motion test](../tests/025-crane.client.luau) and [Studio review](visual-prototypes/025/README.md) | Mid-travel and seated cancellation returned the hook to rest. Both levels passed 210 samples each. One confirmed floor cost 120. |
 | 026 | [Manual alignment](../studio/026-alignment.rbxlx), [retry test](../tests/026-alignment.client.luau) and [Studio review](visual-prototypes/026/README.md) | Miss preserved 720 cash. Centered retry awarded 6 once, leaving 606. Standard purchase and cancellation still passed. |
 | 027 | [Material hoist](../studio/027-material-hoist.rbxlx), [release test](../tests/027-hoist.client.luau) and [Studio review](visual-prototypes/027/README.md) | One pallet transferred once in 354 samples. Five concurrent requests started one delivery. Respawn preserved the job. |
+| 028 | [Office rent](../studio/028-office-rent.rbxlx), [rent regression](../tests/028-office-rent.client.luau) and [Studio evidence](visual-prototypes/028/README.md) | Preview, hoist and cancellation held 720. Aligned retry left 606. Rent and a second purchase produced 618 → 498 → 522 → 546. |
 
 ## Handoff
 
-Use 027-material-hoist.rbxlx. H runs one pallet per foundation. The hoist does not affect cash or floor purchases. Cash and receipts remain session-only. Remote observers and physical touch remain unverified.
+Use 028-office-rent.rbxlx. The server pays 12 cash per completed office every 10 seconds from its purchase. These values are provisional. Cash, rent clocks and receipts remain session-only. Multiplayer rent and physical touch remain unverified.
 
-**Next eligible phase · 028 · Planned** — Await authorization to open the first office.
+**Next eligible phase · S01 · Planned** — Await authorization to write the sonic palette.
