@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 031a · Passed**
-Completed phases 000–031a including 009a, plus S01–S05. One lead, zero subagents. Used test-driven-development and verification-before-completion.
+**Phase 031b · Passed**
+Completed phases 000–031b including 009a, plus S01–S05. One lead, zero subagents. Used article-writing and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -46,9 +46,10 @@ Completed phases 000–031a including 009a, plus S01–S05. One lead, zero subag
 | 030 | [Retail](../studio/030-retail.rbxlx), [retail test](../tests/030-retail.client.luau), [updated residential regression](../tests/029-residential.client.luau) and [Studio evidence](visual-prototypes/030/README.md) | One shop paid 0, 8, 16, 8, 0 and 8 across six periods. Two shops paid 16 at four residents. Office rent remained unchanged. |
 | 031 | [Generator](../studio/031-generator.rbxlx), [power test](../tests/031-generator.client.luau) and [Studio evidence](visual-prototypes/031/README.md) | Two generators switched independently. Power changed 0 → 1 → 0 → 1 → 2 → 1 → 0. Removal cut supply, and respawn preserved the server total. |
 | 031a | [Structural input v1](pre-production/031a-structural-input.md), [adjacent bays](pre-production/031a-adjacent-bays.json) and [offline checks](../tests/031a-structural-input.py) | Seven tests passed. The 003 example retained four posts. Adding the east bay produced seven connections to six posts, including one shared post. Cosmetic and order changes preserved the digest. |
+| 031b | [T03 hand calculation](pre-production/031b-100-wu.md) and [locked values](pre-production/031b-100-wu.json) | Independent decimal checks matched all four cases, both first moments and 100 WU total. East health fell to 0.99 after one shifted step and stayed there after recentering. All seven 031a checks passed. |
 
 ## Handoff
 
-031a freezes the input contract only. The playable baseline remains 031-generator.rbxlx. The legacy damaged flag maps provisionally to 0.70 health. Runtime migration and solver behavior remain unverified.
+The 30 WU rating applies only to T03. The braced comparison starts intact. Recentering continues from one unbraced overload step. The playable baseline remains 031-generator.rbxlx. Runtime solver behavior is unverified.
 
-**Next eligible phase · 031b · Planned** — Await authorization to reproduce the engineering Bible’s 100 WU comparison by hand.
+**Next eligible phase · 032 · Planned** — Await authorization to add a structural floor.

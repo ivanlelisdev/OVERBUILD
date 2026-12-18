@@ -1,0 +1,47 @@
+{
+  "fixture": "T03",
+  "weightWU": 100,
+  "stepSeconds": 0.2,
+  "material": "concrete",
+  "ratingWU": 30,
+  "quality": 1,
+  "order": ["nw", "ne", "sw", "se"],
+  "cases": {
+    "A": {
+      "centroidXZ": [0.5, 0.5],
+      "eastBrace": false,
+      "healthBefore": [1, 1, 1, 1],
+      "demandWU": [25, 25, 25, 25],
+      "capacityWU": [30, 30, 30, 30],
+      "healthAfter": [1, 1, 1, 1],
+      "condition": "caution"
+    },
+    "B": {
+      "centroidXZ": [0.75, 0.5],
+      "eastBrace": false,
+      "healthBefore": [1, 1, 1, 1],
+      "demandWU": [12.5, 37.5, 12.5, 37.5],
+      "capacityWU": [30, 30, 30, 30],
+      "healthAfter": [1, 0.99, 1, 0.99],
+      "condition": "overload"
+    },
+    "C": {
+      "centroidXZ": [0.75, 0.5],
+      "eastBrace": true,
+      "healthBefore": [1, 1, 1, 1],
+      "demandWU": [12.5, 37.5, 12.5, 37.5],
+      "capacityWU": [30, 39, 30, 39],
+      "healthAfter": [1, 1, 1, 1],
+      "condition": "critical"
+    },
+    "D": {
+      "centroidXZ": [0.5, 0.5],
+      "eastBrace": false,
+      "healthBefore": [1, 0.99, 1, 0.99],
+      "demandWU": [25, 25, 25, 25],
+      "capacityWU": [30, 29.82, 30, 29.82],
+      "healthAfter": [1, 0.99, 1, 0.99],
+      "condition": "caution"
+    }
+  }
+}
