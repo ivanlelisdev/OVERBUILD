@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 013 · Passed**
-Completed phases 000–013 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
+**Phase 014 · Passed**
+Completed phases 000–014 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -20,9 +20,10 @@ Completed phases 000–013 including 009a. One lead, zero subagents. Used rbx-de
 | 011 | [Road corner place](../studio/011-road-bend.rbxlx) and [Studio review](visual-prototypes/011/README.md) | Five matched pairs, four crops and 7,800 surface checks. Curbs, sidewalks and markings align through the turn. |
 | 012 | [Foundation place](../studio/012-foundation.rbxlx) and [Studio review](visual-prototypes/012/README.md) | Four column feet aligned with their seats within 0.001 studs on client and server. Five matched pairs and two crops reviewed. |
 | 013 | [Steel bay](../studio/013-steel-bay.rbxlx) and [Studio review](visual-prototypes/013/README.md) | Client and server checked eight brace ends across the bay and a temporary repeat. Contact gaps below 0.001 studs. Five matched pairs reviewed. |
+| 014 | [Glazed bay](../studio/014-glazed-bay.rbxlx) and [Studio review](visual-prototypes/014/README.md) | Six recessed panes visible at street distance. Four matched pairs and two crops reviewed. Client and server verified frame fit. |
 
 ## Handoff
 
-Use 013-steel-bay.rbxlx as the baseline. One road-facing bay spans 16 studs and repeats 10 studs vertically. Physical mobile and performance acceptance remain pending.
+Use 014-glazed-bay.rbxlx as the baseline. Glazing sits 0.32 studs behind the mullions. Physical mobile and performance acceptance remain pending.
 
-**Next eligible phase · 014 · Planned** — Await authorization to build one glazed bay.
+**Next eligible phase · 015 · Planned** — Await authorization to build the crane mast.
