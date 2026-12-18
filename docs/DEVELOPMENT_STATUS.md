@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 023 · Passed**
-Completed phases 000–023 including 009a. One lead, zero subagents. Used cloud-environment-runtime for implementation. Studio verification used rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, verification-loop, verification-before-completion and computer-use.
+**Phase 024 · Passed**
+Completed phases 000–024 including 009a. One lead, zero subagents. Used rbx-server-authority, rbx-docs-search, rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, test-driven-development, security-review, verification-loop, verification-before-completion and computer-use.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -30,9 +30,10 @@ Completed phases 000–023 including 009a. One lead, zero subagents. Used cloud-
 | 021 | [Playable plots](../studio/021-plots.rbxlx), [multiplayer test](../tests/021-plots.server.luau) and [Studio review](visual-prototypes/021/README.md) | Four simultaneous clients kept four unique server claims across eight character loads. Client attribute changes left server ownership intact. |
 | 022 | [Foundation placement](../studio/022-foundation.rbxlx), [client regression](../tests/022-foundation.client.luau) and [Studio review](visual-prototypes/022/README.md) | Concurrent intents returned COMMITTED and OCCUPIED. One foundation, 720 cash and stable ownership after respawn. |
 | 023 | [Floor preview](../studio/023-floor-preview.rbxlx), [cancellation regression](../tests/023-floor-preview.client.luau) and [Studio review](visual-prototypes/023/README.md) | Two keyboard cancellation cycles preserved all plot geometry and 720 cash. Server saw no preview. All four shoes met the foundation. |
+| 024 | [Office purchase](../studio/024-commit-floor.rbxlx), [tests and Studio evidence](visual-prototypes/024/README.md) | Duplicate and competing requests charged once. Server verified 25 floors and rejected floor 26 with enough cash for another floor. |
 
 ## Handoff
 
-Use 023-floor-preview.rbxlx. Preview and cancellation are client-only. Cash and receipts remain session-only. Physical touch and a second observer client remain untested.
+Use 024-commit-floor.rbxlx. E previews or cancels and F buys the next office. Paid models are f1 through f25 under the plot. Cash and receipts remain session-only. Physical touch and simultaneous players remain untested.
 
-**Next eligible phase · 024 · Planned** — Await authorization to commit a floor.
+**Next eligible phase · 025 · Planned** — Await authorization to animate the crane.
