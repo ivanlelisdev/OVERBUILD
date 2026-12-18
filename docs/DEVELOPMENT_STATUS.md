@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 021 · Passed**
-Completed phases 000–021 including 009a. One lead, zero subagents. Used rbx-server-authority, rbx-unit-test, rbx-docs-search, rbx-device-simulator-lua, rbx-scene-analysis, test-driven-development, security-review, verification-before-completion, verification-loop and computer-use.
+**Phase 022 · Passed**
+Completed phases 000–022 including 009a. One lead, zero subagents. Used rbx-server-authority, rbx-unit-test, rbx-docs-search, rbx-device-simulator-lua, rbx-scene-analysis, test-driven-development, security-review, verification-before-completion, verification-loop and computer-use.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -28,9 +28,10 @@ Completed phases 000–021 including 009a. One lead, zero subagents. Used rbx-se
 | 019 | [Test tower](../studio/019-test-tower.rbxlx) and [Studio review](visual-prototypes/019/README.md) | Five enclosed floors, raised crane. All 2,784 seam rays hit on each runtime. Five matched pairs and two repeat views showed no visible gaps or flicker. |
 | 020 | [Desktop and mobile visual gate](visual-prototypes/020/README.md) | Five matched views in desktop and Galaxy A06 Studio Play sessions. All 2,784 seam rays hit on each client. No asset changes. |
 | 021 | [Playable plots](../studio/021-plots.rbxlx), [multiplayer test](../tests/021-plots.server.luau) and [Studio review](visual-prototypes/021/README.md) | Four simultaneous clients kept four unique server claims across eight character loads. Client attribute changes left server ownership intact. |
+| 022 | [Foundation placement](../studio/022-foundation.rbxlx), [client regression](../tests/022-foundation.client.luau) and [Studio review](visual-prototypes/022/README.md) | Concurrent intents returned COMMITTED and OCCUPIED. One foundation, 720 cash and stable ownership after respawn. |
 
 ## Handoff
 
-Use 021-plots.rbxlx for playable work. Resolve Player.PlotId against Workspace.Plots and check OwnerUserId on the server. The tower prototype remains in 019. Leave and refill behavior and physical mobile performance remain unverified.
+Use 022-foundation.rbxlx. Each plot has one fixed site. Cash and receipts are session-only. Physical touch, player replacement and concurrent builds across plots remain unverified.
 
-**Next eligible phase · 022 · Planned** — Await authorization to place a foundation.
+**Next eligible phase · 023 · Planned** — Await authorization to preview a floor.
