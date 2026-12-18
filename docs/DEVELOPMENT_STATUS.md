@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 011 · Passed**
-Completed phases 000–011 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
+**Phase 012 · Passed**
+Completed phases 000–012 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -18,9 +18,10 @@ Completed phases 000–011 including 009a. One lead, zero subagents. Used rbx-de
 | 009a | [Studio evidence and capture procedure](visual-prototypes/009a/README.md) | Three matched pairs and four mobile crops. Repeated marked views matched by SHA-256. |
 | 010 | [Coastline place](../studio/010-coastline.rbxlx) and [Studio review](visual-prototypes/010/README.md) | Five matched pairs, four crops and 5,475 land checks. No visible gaps from lot or overhead. |
 | 011 | [Road corner place](../studio/011-road-bend.rbxlx) and [Studio review](visual-prototypes/011/README.md) | Five matched pairs, four crops and 7,800 surface checks. Curbs, sidewalks and markings align through the turn. |
+| 012 | [Foundation place](../studio/012-foundation.rbxlx) and [Studio review](visual-prototypes/012/README.md) | Four column feet aligned with their seats within 0.001 studs on client and server. Five matched pairs and two crops reviewed. |
 
 ## Handoff
 
-Use 011-road-bend.rbxlx as the baseline. Bend frames the entire corner. Bwide frames the grid. Physical mobile and performance acceptance remain pending.
+Use 012-foundation.rbxlx as the baseline. Column centers are 16 studs apart with cap tops at Y=11. Physical mobile and performance acceptance remain pending.
 
-**Next eligible phase · 012 · Planned** — Await authorization to build one foundation.
+**Next eligible phase · 013 · Planned** — Await authorization to build one steel bay.
