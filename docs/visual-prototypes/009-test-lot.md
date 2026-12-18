@@ -1,6 +1,6 @@
 # 009 · Studio scale lot
 
-**Awaiting Studio** for visual review. Open [009-test-lot.rbxlx](../../studio/009-test-lot.rbxlx) in Studio and press Play. This static fixture contains no gameplay scripts.
+**Passed** with [009a visual evidence](009a/README.md). Open [009-test-lot.rbxlx](../../studio/009-test-lot.rbxlx) in Studio and press Play. This static fixture contains no gameplay scripts.
 
 ## Scale
 
@@ -20,7 +20,7 @@ Started from dbad2bd with no existing place. Loaded the new XML through Studio 0
 | Center ray | From (0, 10, 0) through both markings | Deck at Y=0 |
 | Collision | One walking surface | XML inspection found 100 anchored parts, only Deck collidable |
 
-## Capture diagnostic · 009a
+## Original capture issue and manual fallback
 
 StudioCaptureService reported capture unavailable. In the 1414 × 654 client, CaptureScreenshot returned a temporary texture that CreateEditableImageAsync could not read. StudioMCP timed out with an empty tool list. No reviewable PNG was produced.
 
