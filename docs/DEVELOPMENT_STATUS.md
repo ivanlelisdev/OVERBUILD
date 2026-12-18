@@ -46,6 +46,8 @@ Completed phases 000–029 including 009a, plus S01–S05. One lead, zero subage
 
 ## Handoff
 
+**Phase 031 · Blocked** — One lead, zero subagents. Used verification-before-completion. Local and remote master at 2b4437e both showed 030 (retail) as Planned. V2 marks 031 (generator) heavy, so it cannot share the 029 checkpoint under the independent light item rule. Only this status file changed. Generator shutdown remains untested.
+
 Use 029-residential.rbxlx. R cycles construction and management at the entrance. Four residents per open floor and 120 cash are provisional. Occupancy is session-only. Physical touch, phone label fit and simultaneous owners remain unverified.
 
 **Next eligible phase · 030 · Planned** — Await authorization to add retail.
