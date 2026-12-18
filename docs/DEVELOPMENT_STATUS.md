@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 009a · Passed · Parent 009 passed**
-Completed phases 000–009 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, verification-before-completion and verification-loop. Reviewed rbx-debug and rbx-scene-analysis for applicability.
+**Phase 010 · Passed**
+Completed phases 000–010 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -16,9 +16,10 @@ Completed phases 000–009 including 009a. One lead, zero subagents. Used rbx-de
 | 008 | [Device budgets](pre-production/008-device-budgets.md) and [Studio baseline](pre-production/008-studio-baseline.json) | One empty baseplate run, 840 frames in 30.633 s. Recorded frame, memory and two-way traffic percentiles. |
 | 009 | [Studio lot](../studio/009-test-lot.rbxlx) and [scale checks](visual-prototypes/009-test-lot.md) | Client spawned at X=8, Z=12 facing +Z. All 34 lines replicated. Center ray hit Deck at Y=0. |
 | 009a | [Studio evidence and capture procedure](visual-prototypes/009a/README.md) | Three matched pairs and four mobile crops. Repeated marked views matched by SHA-256. |
+| 010 | [Coastline place](../studio/010-coastline.rbxlx) and [Studio review](visual-prototypes/010/README.md) | Five matched pairs, four crops and 5,475 land checks. No visible gaps from lot or overhead. |
 
 ## Handoff
 
-No place changes. Use Bwide for full perimeter checks because B clips the near corner. Crops verify framing only. Repeat the Phase 008 control before performance comparisons.
+Use the Phase 010 place as the baseline. Water is visual only. Use Bwide for the full lot and Top for the island. Repeat the Phase 008 control before performance comparisons.
 
-**Next eligible phase · 010 · Planned** — Await authorization to shape one coastline.
+**Next eligible phase · 011 · Planned** — Await authorization to build one road corner.
