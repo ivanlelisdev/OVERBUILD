@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" font-family="Segoe UI, sans-serif">
+  <title>Floor 12 overload and Brace action against clouds and steel</title>
+  <defs>
+    <g id="alert" font-weight="700">
+      <rect width="312" height="80" rx="12" fill="#FFFFFF"/>
+      <rect x="2" y="2" width="308" height="76" rx="10" fill="#081B36"/>
+      <path d="M16 52 L32 24 L48 52 Z" fill="#FF994D"/>
+      <path d="M32 34v9m0 2v3" stroke="#081B36" stroke-width="3"/>
+      <g fill="#FFFFFF" x="56">
+        <text x="56" y="36" font-size="18">Overload</text>
+        <text x="56" y="57" font-size="16" font-weight="600">Floor 12 · East</text>
+      </g>
+      <rect x="196" y="16" width="100" height="48" rx="8" fill="#FFD133"/>
+      <text x="246" y="46" text-anchor="middle" font-size="18" fill="#081B36">Brace</text>
+    </g>
+    <g id="bolt" fill="#92A7BA"><circle r="5"/><circle cy="1" r="3" fill="#40556A"/></g>
+  </defs>
+  <rect width="360" height="240" fill="#59C4FA"/>
+  <path fill="#D4E9FC" d="M0 79h62V51h96V28h75v38h69v26h58v102H240v22H106v-24H0Z"/>
+  <path fill="#FFFFFF" d="M0 79h62V51h96V28h75v38h69v26h58v80H220v21H96v-26H0Z"/>
+  <rect x="360" width="360" height="240" fill="#21354B"/>
+  <path d="M366 0l214 240M496 240L710 0" stroke="#536B82" stroke-width="38"/>
+  <path d="M366 0l214 240M496 240L710 0" stroke="#344B60" stroke-width="24"/>
+  <rect x="360" y="66" width="360" height="108" fill="#354B62"/>
+  <path d="M360 66h360M360 174h360" stroke="#8096AB" stroke-width="6"/>
+  <use href="#bolt" x="372" y="88"/><use href="#bolt" x="708" y="88"/>
+  <use href="#bolt" x="372" y="152"/><use href="#bolt" x="708" y="152"/>
+  <use href="#alert" x="24" y="80"/><use href="#alert" x="384" y="80"/>
+</svg>
