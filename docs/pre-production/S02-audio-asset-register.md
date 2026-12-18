@@ -1,6 +1,6 @@
 # S02 · Audio asset register
 
-**S04 · Three Creator Store references verified in solo Studio.** The other ten cues remain blocked. The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
+**S05 · Five Creator Store references verified in solo Studio.** The other eight cues remain blocked. The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
 
 ## Cue inventory
 
@@ -11,8 +11,8 @@ Each row reserves a cue ID. **Blocked** means exclude the clip from the build an
 | crane.start-ratchet | ProSoundEffects | [Ratchet Wrench 5](https://create.roblox.com/store/asset/9118046636) | [Cleared in Studio](../visual-prototypes/S04/README.md) | 2024-11-04T23:49:27.423Z | One-shot 40–380 ms | Silent drum start, show hook motion |
 | crane.motor | ProSoundEffects | [Electric Whir](https://create.roblox.com/store/asset/9125699809) | [Cleared in Studio](../visual-prototypes/S04/README.md) | 2024-11-05T00:48:06.043Z | 1860–2380 ms | Silent travel, show moving load |
 | crane.stop | ProSoundEffects | [Metal Latches 2](https://create.roblox.com/store/asset/9116728376) | [Cleared in Studio](../visual-prototypes/S04/README.md) | 2024-11-04T22:01:40.85Z | One-shot 0–420 ms | Silent stop, show stationary hook |
-| slab.steel-impact | Unassigned | No recording | Blocked | None | One-shot | Silent contact, show seated slab |
-| slab.settle-click | Unassigned | No recording | Blocked | None | One-shot | Silent latch, keep placement confirmation |
+| slab.steel-impact | ProSoundEffects | [Heavy Clunking Hits 1](https://create.roblox.com/store/asset/9116673678) | [Cleared in Studio](../visual-prototypes/S05/README.md) | 2024-11-04T21:58:05.007Z | One-shot 0–340 ms | Silent contact, show seated slab |
+| slab.settle-click | ProSoundEffects | [Metal Click 8](https://create.roblox.com/store/asset/9116544969) | [Cleared in Studio](../visual-prototypes/S05/README.md) | 2024-11-04T21:49:32.287Z | One-shot 0–150 ms | Silent latch, keep placement confirmation |
 | music.construction-motif | Unassigned | No recording | Blocked | None | Pending loop | Silence, retain independent effects and warnings |
 | structure.strain | Unassigned | No recording | Blocked | None | One-shot | Mark stressed joint and direction, caption severity |
 | structure.crack | Unassigned | No recording | Blocked | None | One-shot | Show damage band and affected support |

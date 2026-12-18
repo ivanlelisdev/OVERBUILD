@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase S04 · Passed**
-Completed phases 000–028 including 009a, plus S01–S04. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, test-driven-development and verification-before-completion.
+**Phase S05 · Passed**
+Completed phases 000–028 including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -41,9 +41,10 @@ Completed phases 000–028 including 009a, plus S01–S04. One lead, zero subage
 | S02 | [Audio asset register](pre-production/S02-audio-asset-register.md) | Starting from S01, checked tracked files, 19 place XMLs and Luau for audio. Expected and found zero clips or playback references. All 13 unique cue rows have six required fields and remain blocked. |
 | S03 | [Client mix](../studio/S03-mix.rbxlx), [probe](../tests/S03-mix.client.luau) and [Studio evidence](visual-prototypes/S03/README.md) | Five connected faders. Master stayed at zero across scene replacement and restored four voices at 0.15822 peak. Music mute survived respawn. |
 | S04 | [Crane audio](../studio/S04-crane-audio.rbxlx), [test](../tests/S04-crane.client.luau), [register](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/S04/README.md) | Start, loop and brake heard in isolated capture. Two cancellations measured zero on return and idle. Paid return stopped at home. |
+| S05 | [Slab contact](../studio/S05-slab-contact.rbxlx), [test](../tests/S05-slab.client.luau), [register](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/S05/README.md) | Two paid floors each sounded once. Preview, cancel, rejection and replay added no contact. Final peak 0.09934. Both S04 cancellations passed. |
 
 ## Handoff
 
-Use S04-crane-audio.rbxlx. Three Creator Store sounds verified in local Studio. Published access and manual alignment audio remain unverified. Ten cues remain blocked.
+Use S05-slab-contact.rbxlx. Five hosted sounds verified locally. Eight cues remain blocked. Published access and manual alignment audio remain unverified.
 
-**Next eligible phase · S05 · Planned** — Await authorization to score slab contact.
+**Next eligible phase · 029 · Planned** — Await authorization to add residential floors.
