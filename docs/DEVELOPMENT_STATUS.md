@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 029 · Passed**
-Completed phases 000–029 including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
+**Phase 030 · Passed**
+Completed phases 000–030 including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -43,11 +43,10 @@ Completed phases 000–029 including 009a, plus S01–S05. One lead, zero subage
 | S04 | [Crane audio](../studio/S04-crane-audio.rbxlx), [test](../tests/S04-crane.client.luau), [register](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/S04/README.md) | Start, loop and brake heard in isolated capture. Two cancellations measured zero on return and idle. Paid return stopped at home. |
 | S05 | [Slab contact](../studio/S05-slab-contact.rbxlx), [test](../tests/S05-slab.client.luau), [register](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/S05/README.md) | Two paid floors each sounded once. Preview, cancel, rejection and replay added no contact. Final peak 0.09934. Both S04 cancellations passed. |
 | 029 | [Residential floors](../studio/029-residential.rbxlx), [test](../tests/029-residential.client.luau) and [Studio evidence](visual-prototypes/029/README.md) | Four occupancy transitions, 0 → 4 → 8 → 4 → 8. Replays and respawn preserved counts. Only the office paid rent. |
+| 030 | [Retail](../studio/030-retail.rbxlx), [retail test](../tests/030-retail.client.luau), [updated residential regression](../tests/029-residential.client.luau) and [Studio evidence](visual-prototypes/030/README.md) | One shop paid 0, 8, 16, 8, 0 and 8 across six periods. Two shops paid 16 at four residents. Office rent remained unchanged. |
 
 ## Handoff
 
-**Phase 031 · Blocked** — One lead, zero subagents. Used verification-before-completion. Local and remote master at 2b4437e both showed 030 (retail) as Planned. V2 marks 031 (generator) heavy, so it cannot share the 029 checkpoint under the independent light item rule. Only this status file changed. Generator shutdown remains untested.
+Use 030-retail.rbxlx. R cycles office, residential, retail and home management when available. The provisional rate is 2 cash per resident per shop every 10 seconds. Cash and occupancy remain session-only. Physical touch, mobile prompt fit and simultaneous owners remain unverified.
 
-Use 029-residential.rbxlx. R cycles construction and management at the entrance. Four residents per open floor and 120 cash are provisional. Occupancy is session-only. Physical touch, phone label fit and simultaneous owners remain unverified.
-
-**Next eligible phase · 030 · Planned** — Await authorization to add retail.
+**Next eligible phase · 031 · Planned** — Await authorization to add the generator.

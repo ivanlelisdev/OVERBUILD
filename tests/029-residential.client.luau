@@ -14,7 +14,7 @@ local function change(level, open)
     return manage:InvokeServer(plot.Name, level, open)
 end
 count(0)
-assert(buy:InvokeServer("bad", plot.Name, 1, 120, nil, "retail").code == "INVALID")
+assert(buy:InvokeServer("bad", plot.Name, 1, 120, nil, "unknown").code == "INVALID")
 local replies = {}
 for i = 1, 3 do
     task.spawn(function() table.insert(replies, home("first", 1)) end)
