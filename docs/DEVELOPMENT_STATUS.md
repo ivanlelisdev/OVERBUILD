@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 030 · Passed**
-Completed phases 000–030 including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
+**Phase 031 · Passed**
+Completed phases 000–031 including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -44,9 +44,10 @@ Completed phases 000–030 including 009a, plus S01–S05. One lead, zero subage
 | S05 | [Slab contact](../studio/S05-slab-contact.rbxlx), [test](../tests/S05-slab.client.luau), [register](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/S05/README.md) | Two paid floors each sounded once. Preview, cancel, rejection and replay added no contact. Final peak 0.09934. Both S04 cancellations passed. |
 | 029 | [Residential floors](../studio/029-residential.rbxlx), [test](../tests/029-residential.client.luau) and [Studio evidence](visual-prototypes/029/README.md) | Four occupancy transitions, 0 → 4 → 8 → 4 → 8. Replays and respawn preserved counts. Only the office paid rent. |
 | 030 | [Retail](../studio/030-retail.rbxlx), [retail test](../tests/030-retail.client.luau), [updated residential regression](../tests/029-residential.client.luau) and [Studio evidence](visual-prototypes/030/README.md) | One shop paid 0, 8, 16, 8, 0 and 8 across six periods. Two shops paid 16 at four residents. Office rent remained unchanged. |
+| 031 | [Generator](../studio/031-generator.rbxlx), [power test](../tests/031-generator.client.luau) and [Studio evidence](visual-prototypes/031/README.md) | Two generators switched independently. Power changed 0 → 1 → 0 → 1 → 2 → 1 → 0. Removal cut supply, and respawn preserved the server total. |
 
 ## Handoff
 
-Use 030-retail.rbxlx. R cycles office, residential, retail and home management when available. The provisional rate is 2 cash per resident per shop every 10 seconds. Cash and occupancy remain session-only. Physical touch, mobile prompt fit and simultaneous owners remain unverified.
+Use 031-generator.rbxlx. Each enabled generator floor supplies one provisional power unit. Management now includes residences and generators. Power is session-only. Physical touch and simultaneous owners remain unverified.
 
-**Next eligible phase · 031 · Planned** — Await authorization to add the generator.
+**Next eligible phase · 031a · Planned** — Await authorization to freeze the structural input contract.
