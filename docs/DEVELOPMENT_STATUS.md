@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 012 · Passed**
-Completed phases 000–012 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
+**Phase 013 · Passed**
+Completed phases 000–013 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -19,9 +19,10 @@ Completed phases 000–012 including 009a. One lead, zero subagents. Used rbx-de
 | 010 | [Coastline place](../studio/010-coastline.rbxlx) and [Studio review](visual-prototypes/010/README.md) | Five matched pairs, four crops and 5,475 land checks. No visible gaps from lot or overhead. |
 | 011 | [Road corner place](../studio/011-road-bend.rbxlx) and [Studio review](visual-prototypes/011/README.md) | Five matched pairs, four crops and 7,800 surface checks. Curbs, sidewalks and markings align through the turn. |
 | 012 | [Foundation place](../studio/012-foundation.rbxlx) and [Studio review](visual-prototypes/012/README.md) | Four column feet aligned with their seats within 0.001 studs on client and server. Five matched pairs and two crops reviewed. |
+| 013 | [Steel bay](../studio/013-steel-bay.rbxlx) and [Studio review](visual-prototypes/013/README.md) | Client and server checked eight brace ends across the bay and a temporary repeat. Contact gaps below 0.001 studs. Five matched pairs reviewed. |
 
 ## Handoff
 
-Use 012-foundation.rbxlx as the baseline. Column centers are 16 studs apart with cap tops at Y=11. Physical mobile and performance acceptance remain pending.
+Use 013-steel-bay.rbxlx as the baseline. One road-facing bay spans 16 studs and repeats 10 studs vertically. Physical mobile and performance acceptance remain pending.
 
-**Next eligible phase · 013 · Planned** — Await authorization to build one steel bay.
+**Next eligible phase · 014 · Planned** — Await authorization to build one glazed bay.
