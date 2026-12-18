@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 025 · Passed**
-Completed phases 000–025 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, test-driven-development, verification-loop, verification-before-completion and computer-use. Reviewed rbx-generate-animation and used procedural motion for the rigid hoist.
+**Phase 026 · Passed**
+Completed phases 000–026 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-server-authority, rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, test-driven-development, security-review, verification-loop, verification-before-completion and computer-use. Reviewed rbx-generate-animation and retained procedural hoist motion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -32,9 +32,10 @@ Completed phases 000–025 including 009a. One lead, zero subagents. Used rbx-do
 | 023 | [Floor preview](../studio/023-floor-preview.rbxlx), [cancellation regression](../tests/023-floor-preview.client.luau) and [Studio review](visual-prototypes/023/README.md) | Two keyboard cancellation cycles preserved all plot geometry and 720 cash. Server saw no preview. All four shoes met the foundation. |
 | 024 | [Office purchase](../studio/024-commit-floor.rbxlx), [tests and Studio evidence](visual-prototypes/024/README.md) | Duplicate and competing requests charged once. Server verified 25 floors and rejected floor 26 with enough cash for another floor. |
 | 025 | [Crane delivery](../studio/025-crane.rbxlx), [motion test](../tests/025-crane.client.luau) and [Studio review](visual-prototypes/025/README.md) | Mid-travel and seated cancellation returned the hook to rest. Both levels passed 210 samples each. One confirmed floor cost 120. |
+| 026 | [Manual alignment](../studio/026-alignment.rbxlx), [retry test](../tests/026-alignment.client.luau) and [Studio review](visual-prototypes/026/README.md) | Miss preserved 720 cash. Centered retry awarded 6 once, leaving 606. Standard purchase and cancellation still passed. |
 
 ## Handoff
 
-Use 025-crane.rbxlx. E delivers or cancels. F confirms after seating. The owner sees the moving crane locally. Cash and receipts remain session-only. Physical touch, observers and crane travel above level two remain unverified.
+Use 026-alignment.rbxlx. E delivers or cancels. After seating, F buys normally or G starts optional alignment and F times the drop. Scoring uses server arrival time. Cash and receipts remain session-only. Multiplayer latency, observers and physical touch remain unverified.
 
-**Next eligible phase · 026 · Planned** — Await authorization for manual alignment.
+**Next eligible phase · 027 · Planned** — Await authorization to add the material hoist.
