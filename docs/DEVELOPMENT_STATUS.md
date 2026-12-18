@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 033 · Passed**
-Completed phases 000–033 including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, ui-ux-pro-max, rbx-device-simulator-lua, test-driven-development and verification-before-completion.
+**Phase 033a · Passed**
+Completed phases 000–033a including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, ui-ux-pro-max, rbx-device-simulator-lua, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -50,9 +50,10 @@ Completed phases 000–033 including 009a and the numbered subphases, plus S01�
 | 032 | [Structural floor](../studio/032-structural.rbxlx), [test](../tests/032-structural.client.luau) and [inspection](visual-prototypes/032/README.md) | Each adds 16 WU and 32 WU capacity to the group below. Verified 160/160/128 and generator regression. |
 | 032a | [Structural quote](../studio/032a-quote.rbxlx), [test](../tests/032a-quote.client.luau) and [evidence](visual-prototypes/032a/README.md) | 120 cash, +16 WU weight and +32 WU local capacity shown together. Cancellation, stale prices, replay and 032 passed. |
 | 033 | [Exploration HUD](../studio/033-hud.rbxlx), [test](../tests/033-hud.client.luau) and [Studio evidence](visual-prototypes/033/README.md) | Cash tracked 800 → 720 → 600 → 612. Objectives followed construction and management. Desktop and simulated phone checks passed. |
+| 033a | [Risk slot](../studio/033a-risk.rbxlx), [test](../tests/033a-risk.client.luau) and [Studio evidence](visual-prototypes/033a/README.md) | Portrait slot widened from 140 to 160 px. Pending inspection fit on desktop and simulated phones. Phase 033 regression passed. |
 
 ## Handoff
 
-Use 033-hud.rbxlx. Stability displays Pending inspection. No solver rating is available. Physical handset testing remains open.
+Use 033a-risk.rbxlx. Stability displays Pending inspection. No solver rating is available. Physical handset testing remains open.
 
-**Next eligible phase · 033a · Planned** — Await authorization to reserve the HUD risk slot.
+**Next eligible phase · 034 · Planned** — Await authorization for Quick Build controls.
