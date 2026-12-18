@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 019 · Passed**
-Completed phases 000–019 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion, verification-loop and computer-use.
+**Phase 020 · Passed**
+Completed phases 000–020 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion, verification-loop and computer-use.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -26,9 +26,10 @@ Completed phases 000–019 including 009a. One lead, zero subagents. Used rbx-de
 | 017 | [Exterior lift shell](../studio/017-exterior-lift.rbxlx) and [Studio review](visual-prototypes/017/README.md) | Two R6 rigs fit side by side. Client and server cleared 47 car positions. Four matched pairs, gameplay crops and loaded view reviewed. |
 | 018 | [Daylight](../studio/018-daylight.rbxlx) and [Studio review](visual-prototypes/018/README.md) | Four matched pairs and gameplay crops reviewed. Column luma gap rose from 44 to 57 against sky and 19 to 85 against shaded concrete. Workspace unchanged. |
 | 019 | [Test tower](../studio/019-test-tower.rbxlx) and [Studio review](visual-prototypes/019/README.md) | Five enclosed floors, raised crane. All 2,784 seam rays hit on each runtime. Five matched pairs and two repeat views showed no visible gaps or flicker. |
+| 020 | [Desktop and mobile visual gate](visual-prototypes/020/README.md) | Five matched views in desktop and Galaxy A06 Studio Play sessions. All 2,784 seam rays hit on each client. No asset changes. |
 
 ## Handoff
 
-Use 019-test-tower.rbxlx as the baseline. SteelBay and GlazedBay moved under TestTower/Floor1/Front. Use Full for roof clearance because B crops the top. Physical mobile, sustained motion and performance remain unverified.
+Keep 019-test-tower.rbxlx as the baseline. B crops the roof. Use Full for tower framing and Profile for hook clearance. Thin grid lines break up in phone simulation. Physical mobile performance, touch interaction and sustained motion remain unverified.
 
-**Next eligible phase · 020 · Planned** — Await authorization for the desktop and mobile visual gate.
+**Next eligible phase · 021 · Planned** — Await authorization to assign plots.
