@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 023 · Awaiting Studio**
-Completed phases 000–022 including 009a. One lead, zero subagents. Used cloud-environment-runtime. No Roblox skills installed in this workspace.
+**Phase 023 · Passed**
+Completed phases 000–023 including 009a. One lead, zero subagents. Used cloud-environment-runtime for implementation. Studio verification used rbx-device-simulator-lua, rbx-scene-analysis, rbx-unit-test, verification-loop, verification-before-completion and computer-use.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -29,14 +29,10 @@ Completed phases 000–022 including 009a. One lead, zero subagents. Used cloud-
 | 020 | [Desktop and mobile visual gate](visual-prototypes/020/README.md) | Five matched views in desktop and Galaxy A06 Studio Play sessions. All 2,784 seam rays hit on each client. No asset changes. |
 | 021 | [Playable plots](../studio/021-plots.rbxlx), [multiplayer test](../tests/021-plots.server.luau) and [Studio review](visual-prototypes/021/README.md) | Four simultaneous clients kept four unique server claims across eight character loads. Client attribute changes left server ownership intact. |
 | 022 | [Foundation placement](../studio/022-foundation.rbxlx), [client regression](../tests/022-foundation.client.luau) and [Studio review](visual-prototypes/022/README.md) | Concurrent intents returned COMMITTED and OCCUPIED. One foundation, 720 cash and stable ownership after respawn. |
-| 023 | [Floor preview](../studio/023-floor-preview.rbxlx) and [cancellation regression](../tests/023-floor-preview.client.luau) | Luau mock passed two cancellations with the original foundation and 720 cash. Studio verification pending. |
+| 023 | [Floor preview](../studio/023-floor-preview.rbxlx), [cancellation regression](../tests/023-floor-preview.client.luau) and [Studio review](visual-prototypes/023/README.md) | Two keyboard cancellation cycles preserved all plot geometry and 720 cash. Server saw no preview. All four shoes met the foundation. |
 
 ## Handoff
 
-Started clean at 9371215. After foundation placement, use **Preview floor** at the entrance to show a translucent copy of the Phase 019 first floor. **Cancel preview** removes it. The client makes no floor purchase request.
+Use 023-floor-preview.rbxlx. Preview and cancellation are client-only. Cash and receipts remain session-only. Physical touch and a second observer client remain untested.
 
-- Parsed the place and compared Workspace, Lighting, ServerStorage and ServerScriptService with 022. All unchanged. The 214 anchored preview parts include four shoes meeting the four cap plates at Y=11.
-- Compiled all three scripts and the new test with luau-web. With mocked services, started at 800 cash, triggered foundation placement once and toggled twice per cycle for two cycles. Expected and observed one remote call total, the same foundation, 720 cash and zero live previews after each cancellation. Character removal and ownership loss also cleared the preview.
-- Actual input, client isolation, geometry restoration and visual fit remain unverified. Cash and receipts remain session-only.
-
-**Next action** — Verify 023 in Studio Play. Run the [022 regression](../tests/022-foundation.client.luau) first, then the 023 test on Client. Check the server sees no preview and capture matched [022 camera views](visual-prototypes/022/README.md) before, during and after cancellation, including gameplay distance.
+**Next eligible phase · 024 · Planned** — Await authorization to commit a floor.
