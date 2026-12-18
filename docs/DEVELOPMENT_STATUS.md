@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 035b · Passed**
-Completed phases 000–035b including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-device-simulator-lua, test-driven-development and verification-before-completion.
+**Phase 035c · Passed**
+Completed phases 000–035c including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-device-simulator-lua, rbx-server-authority, ui-ux-pro-max, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -55,9 +55,10 @@ Completed phases 000–035b including 009a and the numbered subphases, plus S01�
 | 035 | [Auto-crane](../studio/035-auto-crane.rbxlx), [client test](../tests/035-auto-crane.client.luau) and [Studio evidence](visual-prototypes/035/README.md) | A 120 cash balance funded one floor. Two stayed paused through rent. Resume completed both after a test refill. Stop and manual preview cancellation passed. |
 | 035a | [Quality record](../studio/035a-quality.rbxlx), [placement test](../tests/035a-quality.client.luau), [legacy fixture](../tests/035a-legacy.edit.luau) and [evidence](visual-prototypes/035a/README.md) | Standard, precise and three automated floors recorded 1. Only precision paid six cash. Legacy replay, Phase 026 and seven structural input checks passed. |
 | 035b | [Input trial](../tests/035b-precision.client.luau), [balance checks](../tests/035b-balance.py) and [comparison](visual-prototypes/035b/README.md) | Mouse and simulated touch each retried free and earned six cash at quality 1. Phase 035a regression passed. A 1.03 proposal changes the overload threshold at 130 WU. |
+| 035c | [Workmanship inspection](../studio/035c-workmanship.rbxlx), [fixture](../tests/035c-fixture.server.luau), [check](../tests/035c-inspect.client.luau) and [evidence](visual-prototypes/035c/README.md) | All four shoes matched plot corners. Mouse and simulated touch showed f1/se at 95% and a 30 cash quote. Balance stayed 600. Cleanup and 035a passed. |
 
 ## Handoff
 
-Keep 035a-quality.rbxlx unchanged. Strength modifiers remain off. Scripted timing does not establish human success rates or physical phone latency.
+Use 035c-workmanship.rbxlx. The provisional quote is 30 cash per joint. Only the test fixture introduces a defect. Normal placement stays at quality 1. Inspection is read-only. Aim between the HUD and build dock to see the marker.
 
-**Next eligible phase · 035c · Planned** — Await authorization to expose workmanship.
+**Next eligible phase · 035d · Planned** — Await authorization for single-joint rework.
