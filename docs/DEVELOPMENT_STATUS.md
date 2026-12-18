@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 035e · Passed**
-Completed phases 000–035e including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-device-simulator-lua, rbx-server-authority, ui-ux-pro-max, test-driven-development and verification-before-completion.
+**Phase 035f · Passed**
+Completed phases 000–035f including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-device-simulator-lua, rbx-server-authority, ui-ux-pro-max, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -58,9 +58,10 @@ Completed phases 000–035e including 009a and the numbered subphases, plus S01�
 | 035c | [Workmanship inspection](../studio/035c-workmanship.rbxlx), [fixture](../tests/035c-fixture.server.luau), [check](../tests/035c-inspect.client.luau) and [evidence](visual-prototypes/035c/README.md) | All four shoes matched plot corners. Mouse and simulated touch showed f1/se at 95% and a 30 cash quote. Balance stayed 600. Cleanup and 035a passed. |
 | 035d | [Joint rework](../studio/035d-rework.rbxlx), [replay check](../tests/035d-rework.client.luau), [touch check](../tests/035d-touch.client.luau) and [Studio evidence](visual-prototypes/035d/README.md) | Cash fell from 600 to 570 once. Only f1/se changed to quality 1. Health and three neighbors stayed unchanged. Mouse, simulated touch, 035c inspection and 035a regression passed. |
 | 035e | [Footing upgrade](../studio/035e-footing.rbxlx), [capacity check](../tests/035e-footing.client.luau), [touch check](../tests/035e-touch.client.luau) and [evidence](visual-prototypes/035e/README.md) | Four sockets went from 32 to 90 WU each. Post groups stayed 160/160/128. One debit, replay, insufficient funds, mouse, simulated touch, 022 and 032 passed. |
+| 035f | [Column installation](../studio/035f-column.rbxlx), [server fixture](../tests/035f-fixture.server.luau), [purchase check](../tests/035f-column.client.luau), [touch](../tests/035f-touch.client.luau) and [evidence](visual-prototypes/035f/README.md) | One southeast column raised f1 from 96 to 128 WU. f2 stayed 96, footing stayed 128, replay charged once. Mouse, simulated touch, 035d and seven 031a checks passed. |
 
 ## Handoff
 
-Use 035e-footing.rbxlx. The provisional upgrade costs 80 cash. Foundation.Base.Footing holds SocketCapacityWU and FootingCapacityWU independently of post reinforcement. Demand calculations remain deferred to 036f. Receipts are session-only. Physical handset testing remains open.
+Use 035f-column.rbxlx. Standard floors already occupy all four sockets. The Studio fixture creates vacancies during construction. Column price is provisionally 30 cash. Receipts are session-only. No live removal or solver change.
 
-**Next eligible phase · 035f · Planned** — Await authorization to choose supports.
+**Next eligible phase · 035g · Planned** — Await authorization for a reversible support removal preview on a test copy.
