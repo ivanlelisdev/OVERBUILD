@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 028 · Passed**
-Completed phases 000–028 including 009a. One lead, zero subagents. Used rbx-docs-search, rbx-server-authority, rbx-unit-test, test-driven-development, security-review and verification-before-completion.
+**Phase S01 · Passed**
+Completed phases 000–028 including 009a, plus S01. One lead, zero subagents. Used article-writing and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -37,9 +37,10 @@ Completed phases 000–028 including 009a. One lead, zero subagents. Used rbx-do
 | 026 | [Manual alignment](../studio/026-alignment.rbxlx), [retry test](../tests/026-alignment.client.luau) and [Studio review](visual-prototypes/026/README.md) | Miss preserved 720 cash. Centered retry awarded 6 once, leaving 606. Standard purchase and cancellation still passed. |
 | 027 | [Material hoist](../studio/027-material-hoist.rbxlx), [release test](../tests/027-hoist.client.luau) and [Studio review](visual-prototypes/027/README.md) | One pallet transferred once in 354 samples. Five concurrent requests started one delivery. Respawn preserved the job. |
 | 028 | [Office rent](../studio/028-office-rent.rbxlx), [rent regression](../tests/028-office-rent.client.luau) and [Studio evidence](visual-prototypes/028/README.md) | Preview, hoist and cancellation held 720. Aligned retry left 606. Rent and a second purchase produced 618 → 498 → 522 → 546. |
+| S01 | [Sonic palette](pre-production/S01-sonic-palette.md) | Written review against V2 and structural audible causality covered ratchet, steel, motif and exclusions. Checked pitch intervals, bar timing and the silent rent rule against 028. |
 
 ## Handoff
 
-Use 028-office-rent.rbxlx. The server pays 12 cash per completed office every 10 seconds from its purchase. These values are provisional. Cash, rent clocks and receipts remain session-only. Multiplayer rent and physical touch remain unverified.
+S01 defines the construction sounds and D4 → A4 → B4 phrase. The brief and this status file are the only changes. No assets or playback were introduced. Recognition and phone audibility remain untested. [028](../studio/028-office-rent.rbxlx) remains the playable baseline with session-only cash and rent.
 
-**Next eligible phase · S01 · Planned** — Await authorization to write the sonic palette.
+**Next eligible phase · S02 · Planned** — Await authorization to establish the asset register.
