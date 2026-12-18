@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 035 · Passed**
-Completed phases 000–035 including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, ui-ux-pro-max, rbx-device-simulator-lua, test-driven-development and verification-before-completion.
+**Phase 035a · Passed**
+Completed phases 000–035a including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -53,9 +53,10 @@ Completed phases 000–035 including 009a and the numbered subphases, plus S01�
 | 033a | [Risk slot](../studio/033a-risk.rbxlx), [test](../tests/033a-risk.client.luau) and [Studio evidence](visual-prototypes/033a/README.md) | Portrait slot widened from 140 to 160 px. Pending inspection fit on desktop and simulated phones. Phase 033 regression passed. |
 | 034 | [Quick Build](../studio/034-quick-build.rbxlx), [client check](../tests/034-quick-build.client.luau) and [Studio evidence](visual-prototypes/034/README.md) | Mouse and simulated touch each cancelled at 720 cash and bought one office for 120. Phase 033 passed through rent at 612. |
 | 035 | [Auto-crane](../studio/035-auto-crane.rbxlx), [client test](../tests/035-auto-crane.client.luau) and [Studio evidence](visual-prototypes/035/README.md) | A 120 cash balance funded one floor. Two stayed paused through rent. Resume completed both after a test refill. Stop and manual preview cancellation passed. |
+| 035a | [Quality record](../studio/035a-quality.rbxlx), [placement test](../tests/035a-quality.client.luau), [legacy fixture](../tests/035a-legacy.edit.luau) and [evidence](visual-prototypes/035a/README.md) | Standard, precise and three automated floors recorded 1. Only precision paid six cash. Legacy replay, Phase 026 and seven structural input checks passed. |
 
 ## Handoff
 
-Use 035-auto-crane.rbxlx. Auto queues up to three selected floors in the current session. Resume requires owner input. Structural risk checks remain deferred to 038b. Touch was simulated.
+Use 035a-quality.rbxlx. Server floor records and committed receipts use originalQuality. Missing legacy values default to 1 on replay. Legacy checks used fixtures because persistent saves are not integrated. Precision strength modifiers remain off.
 
-**Next eligible phase · 035a · Planned** — Await authorization to record quality.
+**Next eligible phase · 035b · Planned** — Await authorization to test optional precision effects.
