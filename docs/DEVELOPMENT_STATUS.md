@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**Phase 018 · Passed**
-Completed phases 000–018 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion, verification-loop and computer-use.
+**Phase 019 · Passed**
+Completed phases 000–019 including 009a. One lead, zero subagents. Used rbx-device-simulator-lua, rbx-scene-analysis, verification-before-completion, verification-loop and computer-use.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -25,9 +25,10 @@ Completed phases 000–018 including 009a. One lead, zero subagents. Used rbx-de
 | 016 | [Crane boom](../studio/016-crane-boom.rbxlx) and [Studio review](visual-prototypes/016/README.md) | Five matched pairs and two crops reviewed. Cab, ballast and hook distinct at gameplay distance. Client and server confirmed four seat contacts and 1.73 studs of horizontal hoist clearance. |
 | 017 | [Exterior lift shell](../studio/017-exterior-lift.rbxlx) and [Studio review](visual-prototypes/017/README.md) | Two R6 rigs fit side by side. Client and server cleared 47 car positions. Four matched pairs, gameplay crops and loaded view reviewed. |
 | 018 | [Daylight](../studio/018-daylight.rbxlx) and [Studio review](visual-prototypes/018/README.md) | Four matched pairs and gameplay crops reviewed. Column luma gap rose from 44 to 57 against sky and 19 to 85 against shaded concrete. Workspace unchanged. |
+| 019 | [Test tower](../studio/019-test-tower.rbxlx) and [Studio review](visual-prototypes/019/README.md) | Five enclosed floors, raised crane. All 2,784 seam rays hit on each runtime. Five matched pairs and two repeat views showed no visible gaps or flicker. |
 
 ## Handoff
 
-Use 018-daylight.rbxlx as the baseline. Studio loaded brightness 3.135 and exposure 0. Check these values after import. Physical mobile and performance acceptance remain pending.
+Use 019-test-tower.rbxlx as the baseline. SteelBay and GlazedBay moved under TestTower/Floor1/Front. Use Full for roof clearance because B crops the top. Physical mobile, sustained motion and performance remain unverified.
 
-**Next eligible phase · 019 · Planned** — Await authorization to assemble one five-floor test tower.
+**Next eligible phase · 020 · Planned** — Await authorization for the desktop and mobile visual gate.
