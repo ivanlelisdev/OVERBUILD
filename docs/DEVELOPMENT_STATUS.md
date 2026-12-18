@@ -1,7 +1,7 @@
 # OVERBUILD development status
 
-**18 December 2026 · Phase 007 · Passed (budget model)**
-Completed phases 000–007. One lead, zero subagents. Skills used for 007 were verification-before-completion and verification-loop.
+**18 December 2026 · Phase 008 · Passed (budget definition and desktop control capture)**
+Completed phases 000–008. One lead, zero subagents. Skills used for 008 were computer-use, verification-before-completion and verification-loop.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -13,9 +13,10 @@ Completed phases 000–007. One lead, zero subagents. Skills used for 007 were v
 | 005 | [Visual reference](pre-production/005-visual-reference.md) and [street image](pre-production/005-street-reference.png) | Checked source hash, 1672 × 941 dimensions, five pixel samples and local proportions. |
 | 006 | [UI tokens](pre-production/006-ui-tokens.md) and [legibility comparison](pre-production/006-legibility.svg) | Chrome render showed identical alert interiors over clouds and steel. Warning text measured 17.21:1 and Brace measured 11.82:1. |
 | 007 | [First ten minutes](pre-production/007-first-ten-minutes.md) | Auto-crane and structural floor funded at 06:00. 11 floors complete and 320 cash at 10:00. Reducing rent 20% stalls construction at 07:20. |
+| 008 | [Device budgets](pre-production/008-device-budgets.md) and [Studio baseline](pre-production/008-studio-baseline.json) | One empty baseplate run, 840 frames in 30.633 s. Recorded frame, memory and two-way traffic percentiles. |
 
 ## Handoff
 
-Model only. Prices, upgrade timing and build speeds are trial values. **Awaiting Studio** for actual pacing, avatar scale, matched captures, font fit and mobile safe areas. No runtime changes.
+No gameplay changes. Desktop Studio p95 of 67.94 ms and maximum of 341.39 ms exceed proposed Player targets. Repeat the empty control before performance comparisons. Physical mobile and standalone Player measurements remain pending. **Awaiting Studio** for gameplay and visual checks.
 
-**Next eligible phase · 008 · Planned** — Await authorization to record test devices, baseline frame times, memory, network and pass thresholds.
+**Next eligible phase · 009 · Planned** — Await authorization to create the Studio test lot and establish scale with a player and grid.
