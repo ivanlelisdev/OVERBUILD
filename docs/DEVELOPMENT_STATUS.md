@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 032 · Passed**
-Completed phases 000–032 including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
+**Phase 032a · Passed**
+Completed phases 000–032a including 009a, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, rbx-device-simulator-lua, security-review, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -48,9 +48,10 @@ Completed phases 000–032 including 009a, plus S01–S05. One lead, zero subage
 | 031a | [Structural input v1](pre-production/031a-structural-input.md), [adjacent bays](pre-production/031a-adjacent-bays.json) and [offline checks](../tests/031a-structural-input.py) | Seven tests passed. The 003 example retained four posts. Adding the east bay produced seven connections to six posts, including one shared post. Cosmetic and order changes preserved the digest. |
 | 031b | [T03 hand calculation](pre-production/031b-100-wu.md) and [locked values](pre-production/031b-100-wu.json) | Independent decimal checks matched all four cases, both first moments and 100 WU total. East health fell to 0.99 after one shifted step and stayed there after recentering. All seven 031a checks passed. |
 | 032 | [Structural floor](../studio/032-structural.rbxlx), [test](../tests/032-structural.client.luau) and [inspection](visual-prototypes/032/README.md) | Each adds 16 WU and 32 WU capacity to the group below. Verified 160/160/128 and generator regression. |
+| 032a | [Structural quote](../studio/032a-quote.rbxlx), [test](../tests/032a-quote.client.luau) and [evidence](visual-prototypes/032a/README.md) | 120 cash, +16 WU weight and +32 WU local capacity shown together. Cancellation, stale prices, replay and 032 passed. |
 
 ## Handoff
 
-Use 032-structural.rbxlx. Inspection reports local post ratings. Footing limits and solver behavior remain unverified.
+Use 032a-quote.rbxlx. Local margin assumes four intact starter posts. Recheck risk at 038. Physical touch and live pacing remain unverified.
 
-**Next eligible phase · 032a · Planned** — Price the structural floor and show the tradeoff before purchase.
+**Next eligible phase · 033 · Planned** — Await authorization to build the exploration HUD.
