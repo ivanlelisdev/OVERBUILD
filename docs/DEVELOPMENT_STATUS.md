@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase S03 · Passed**
-Completed phases 000–028 including 009a, plus S01–S03. One lead, zero subagents. Used rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test, test-driven-development, computer-use and verification-before-completion.
+**Phase S04 · Passed**
+Completed phases 000–028 including 009a, plus S01–S04. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -40,9 +40,10 @@ Completed phases 000–028 including 009a, plus S01–S03. One lead, zero subage
 | S01 | [Sonic palette](pre-production/S01-sonic-palette.md) | Written review against V2 and structural audible causality covered ratchet, steel, motif and exclusions. Checked pitch intervals, bar timing and the silent rent rule against 028. |
 | S02 | [Audio asset register](pre-production/S02-audio-asset-register.md) | Starting from S01, checked tracked files, 19 place XMLs and Luau for audio. Expected and found zero clips or playback references. All 13 unique cue rows have six required fields and remain blocked. |
 | S03 | [Client mix](../studio/S03-mix.rbxlx), [probe](../tests/S03-mix.client.luau) and [Studio evidence](visual-prototypes/S03/README.md) | Five connected faders. Master stayed at zero across scene replacement and restored four voices at 0.15822 peak. Music mute survived respawn. |
+| S04 | [Crane audio](../studio/S04-crane-audio.rbxlx), [test](../tests/S04-crane.client.luau), [register](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/S04/README.md) | Start, loop and brake heard in isolated capture. Two cancellations measured zero on return and idle. Paid return stopped at home. |
 
 ## Handoff
 
-Use S03-mix.rbxlx. Audio settings last for the client session. All production cues remain blocked. The system capture included unrelated audio, so only isolated Studio measurements are recorded. Listening quality and physical touch remain unverified.
+Use S04-crane-audio.rbxlx. Three Creator Store sounds verified in local Studio. Published access and manual alignment audio remain unverified. Ten cues remain blocked.
 
-**Next eligible phase · S04 · Planned** — Await authorization to score crane motion.
+**Next eligible phase · S05 · Planned** — Await authorization to score slab contact.
