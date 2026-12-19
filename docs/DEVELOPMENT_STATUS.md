@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 037f · Passed**
-Completed phases 000–037f including 009a and the numbered subphases, plus S01–S05. 037f–038a used one lead and two subagents in parallel under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 038 · Passed**
+Completed phases 000–038 including 009a and the numbered subphases, plus S01–S05. 037f–038a used one lead and two subagents in parallel under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -79,7 +79,8 @@ Completed phases 000–037f including 009a and the numbered subphases, plus S01�
 | 037d | [Edge loads](../studio/037d-edges.rbxlx) and [server fixture](../tests/037d-edges.server.luau) | [Before](visual-prototypes/037d/before.jpg), [after](visual-prototypes/037d/after.jpg) and [gameplay](visual-prototypes/037d/gameplay.jpg). Baseline lacked OverloadedEdges. Mirroring switched east/west and north/south on the lower bay and foundation. A diagonal shift isolated one corner. T17 and 037 passed. |
 | 037e | [Combined place](../studio/037e-tipping.rbxlx) and [T06 fixture](../tests/037e-tipping.server.luau) | [Before](visual-prototypes/037e/before.jpg), [after](visual-prototypes/037e/after.jpg) and [gameplay](visual-prototypes/037e/gameplay.jpg). Baseline lacked Tipping. Counterweights of 0, 4 and 8 WU reduced the residual to 6, 2 and 0 WU-cells and the ratio to 1.5, 0.5 and 0. External moment reversal and zero resistance passed. |
 | 037f | [Stability](../studio/037f-stability.rbxlx) and [server test](../tests/037f-stability.server.luau) | [Before](visual-prototypes/037f/before.jpg), [after](visual-prototypes/037f/after.jpg) and [gameplay](visual-prototypes/037f/gameplay.jpg). Baseline lacked Stability. After 022 and 036 generator, 80% gave Caution, 95–100% Critical and 100.0001% Overloaded with damage predicted. Disconnection, restoration and T06 passed. |
+| 038 | [Owner warning](../studio/038-risk-preview.rbxlx), [weakened supports](../tests/038a-risk.server.luau) and [touch test](../tests/038-warning.client.luau) | [Before](visual-prototypes/038/before.jpg), [after](visual-prototypes/038/after.jpg) and [gameplay](visual-prototypes/038/gameplay.jpg). The baseline offered Buy without warning. East demand rose from 12 to 18 WU against 14.72 WU of capacity. Ordinary confirm was blocked. Cancel left 480 cash and two floors. Build Anyway left 360 and three. The 032a price and reinforcement regression passed. |
 
 ## Handoff
 
-037f passed. Instantaneous classification leaves health untouched. 038 and 038a are active.
+038 passed after 022, 035h-setup, the weakened-support fixture and touch test. Reinforce routes to existing actions when available. A lower group out of reach offers a lighter office or free cancellation. 038a integration is active.
