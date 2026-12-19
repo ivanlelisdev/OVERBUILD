@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 035i · Passed**
-Completed phases 000–035i including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-device-simulator-lua, rbx-server-authority, ui-ux-pro-max, test-driven-development and verification-before-completion.
+**Phase 035j · Passed**
+Completed phases 000–035j including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -62,9 +62,10 @@ Completed phases 000–035i including 009a and the numbered subphases, plus S01�
 | 035g | [Studio preview](../tests/035g-preview.client.luau), [reversal check](../tests/035g-reverse.client.luau), [server check](../tests/035g-isolation.server.luau) and [evidence](visual-prototypes/035g/README.md) | Copy only, 128 to 96 to 128 WU. Two touch cycles restored identical parts and transforms. Server retained f1/se, 128 WU, 600 cash and revision 1. Phase 035f passed. |
 | 035h | [Floor shift](../studio/035h-shift.rbxlx), [contacts](../tests/035h-contacts.client.luau), [touch](../tests/035h-touch.client.luau), [covered floor](../tests/035h-covered.client.luau) and [Studio evidence](visual-prototypes/035h/README.md) | Four upper contacts moved east by 1/32 cell and reset. Lower bay and foundation stayed fixed. Mouse, simulated touch, 035f and seven 031a checks passed. |
 | 035i | [Edge extension](../studio/035i-edge.rbxlx), [geometry check](../tests/035i-edge.client.luau), [touch](../tests/035i-touch.client.luau) and [Studio evidence](visual-prototypes/035i/README.md) | Three-stud east balcony followed the shifted floor. A proposed 32.7-stud outer edge was rejected at the 32-stud limit. Mouse, simulated touch and 035h passed. |
+| 035j | [Connection validation](../studio/035j-connections.rbxlx), [bridge fixture](../tests/035j-bridge.server.luau), [client check](../tests/035j-connections.client.luau) and [Studio evidence](visual-prototypes/035j/README.md) | A bridge with copied socket metadata left both bays disconnected. One real post connected them. Zero health broke the path on revalidation. Phase 035i and seven 031a checks passed. |
 
 ## Handoff
 
-Use 035i-edge.rbxlx. One top floor can extend east by three studs for free. Retraction remains available after building above it. Stability remains pending inspection. Custom footprints and balance calculations are outside this checkpoint. Physical handset testing remains open.
+Use 035j-connections.rbxlx. HasGroundPath and GroundedPostCount describe the current single-bay stack at support revisions. They do not predict stability. Standalone health edits need a subsequent validation. Live removal stays disabled.
 
-**Next eligible phase · 035j · Planned** — Await authorization to validate connections.
+**Next eligible phase · 036 · Planned** — Await authorization to calculate vertical load.
