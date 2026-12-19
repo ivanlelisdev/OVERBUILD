@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 036b · Passed**
-Completed phases 000–036b including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 036c · Passed**
+Completed phases 000–036c including 009a and the numbered subphases, plus S01–S05. One lead and one subagent for 036c–036d under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -66,13 +66,10 @@ Completed phases 000–036b including 009a and the numbered subphases, plus S01�
 | 036 | [Vertical load](../studio/036-vertical-load.rbxlx), [comparison](../tests/036-vertical-load.client.luau), [mixed tower](../tests/036-mixed.client.luau), [gap](../tests/036-gap.client.luau) and [Studio evidence](visual-prototypes/036/README.md) | Lower total rose from 26 to 40 WU with a generator instead of an office. Five-use totals survived a shift. Phase 035j passed with no supported readings across a gap. |
 | 036a | [Frame weights](../studio/036a-frame-weights.rbxlx) and [server test](../tests/036a-frame-weights.server.luau) | Solo Studio passed 45 combinations and the default office. [Before](visual-prototypes/036a/before.jpg), [after](visual-prototypes/036a/after.jpg) and [gameplay distance](visual-prototypes/036a/gameplay.jpg) show unchanged geometry. |
 | 036b | [Equipment mass](../studio/036b-equipment-mass.rbxlx) and [server test](../tests/036b-equipment-mass.server.luau) | [Baseline](visual-prototypes/036b/before.jpg), [east shift](visual-prototypes/036b/after.jpg) and [gameplay view](visual-prototypes/036b/gameplay.jpg). The floor stays still while its local centroid moves. |
+| 036c | [Support graph](../studio/036c-support-graph.rbxlx) and [server fixture](../tests/036c-support-graph.server.luau) | [Before](visual-prototypes/036c/before.jpg), [after](visual-prototypes/036c/after.jpg) and [gameplay](visual-prototypes/036c/gameplay.jpg). The baseline lacked SupportGraph. Two independent bays stayed grounded after decoration removal. Removing the east post isolated only east and its roof. A rigid joint restored the path. Upward routing was rejected. |
 
 ## Handoff
 
-036b passed with one lead and zero subagents. Skills used were rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+036c passed in Studio. The lead verified the two-bay case with server records. The live builder still creates a single stack. Run 022 and 036-vertical-load with a generator, then 036b on Server. Moving and resetting equipment preserved the expected 24 and 40 WU readings. The views show unchanged geometry.
 
-In solo Studio run 022 and 036-vertical-load with generator above structural, then 036b on Server. The baseline lacked EquipmentWU. Moving 18 of 24 WU east by 0.25 cells predicted a local shift of 0.1875 cells. The client confirmed (0.1875, 0), 24 WU own and 40 WU below. The second offset and reset passed with a fixed pivot. Non-generator and out-of-cell requests failed as expected. All 45 cases and the default office in 036a passed.
-
-MoveGeneratorMass is server-only and limited to connected generators within the owned bay. EquipmentOffsetCells uses floor-relative X/Z. LocalCentroidCells includes the floor shift relative to the unshifted bay center and excludes incoming loads. No equipment mesh or player controls were added. The captures check unchanged geometry.
-
-**Next eligible phase · 036c · Planned** — Await authorization to build the support graph.
+**036d · Active** — The subagent is verifying transfer to the foundation.
