@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 036g · Passed**
-Completed phases 000–036g including 009a and the numbered subphases, plus S01–S05. 036g ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 036h · Passed**
+Completed phases 000–036h including 009a and the numbered subphases, plus S01–S05. 036h ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -71,13 +71,14 @@ Completed phases 000–036g including 009a and the numbered subphases, plus S01�
 | 036e | [Post reactions](../studio/036e-post-reactions.rbxlx) and [server fixture](../tests/036e-post-reactions.server.luau) | [Before](visual-prototypes/036e/before.jpg), [after](visual-prototypes/036e/after.jpg) and [gameplay](visual-prototypes/036e/gameplay.jpg). Baseline lacked PostReactions. T03 returned 25 WU per post centered and 12.5 west / 37.5 east shifted, unchanged by capacity metadata. Reset restored 25. |
 | 036f | [Footing demand](../studio/036f-footing-demand.rbxlx), [server fixture](../tests/036f-footing-demand.server.luau) and [upgrade check](../tests/036f-upgrade.client.luau) | [Before](visual-prototypes/036f/before.jpg), [after](visual-prototypes/036f/after.jpg) and [gameplay](visual-prototypes/036f/gameplay.jpg). Baseline lacked FootingDemand. T01 and T02 both delivered 250 WU across 50 samples and 62.5 WU per socket. Only T02 predicted footing overload. |
 | 036g | [Capacity modifiers](../studio/036g-capacity.rbxlx) and [server fixture](../tests/036g-capacity.server.luau) | [Before](visual-prototypes/036g/before.jpg), [after](visual-prototypes/036g/after.jpg) and [gameplay](visual-prototypes/036g/gameplay.jpg). Baseline lacked Capacity. A reinforced post at 0.95 quality and 0.5 health measured 26.6 WU, 32.984 WU braced and 26.6 WU after expiry. |
+| 036h | [Verified solver](../studio/036h-solver.rbxlx) and [T10 server fixture](../tests/036h-solver.server.luau) | [Before](visual-prototypes/036h/before.jpg), [after](visual-prototypes/036h/after.jpg) and [gameplay](visual-prototypes/036h/gameplay.jpg). The baseline lacked VerifyLoads. Six unique posts became five after removing both references to one shared post. Four samples delivered 34 WU and X/Z first moments of 41 and 17.5 WU-cells before and after. |
 
 ## Handoff
 
-036g passed. In disposable solo Play run 022 and 032-structural on Client, then 036g on Server. Replay left nominal groups at 160/160/128. Each post starts from 32 WU. The weaker of shoe and shaft health applies once. The structural floor immediately above adds 0.25 and a server BraceStartedAt timestamp adds 0.30 for 20 seconds, capped together at 1.55. The fixture checked the exact cutoff and backdated the live start by 19 seconds to observe scheduled expiry. Resetting quality left damage intact at 28 WU. A broken post retained zero capacity and no reaction. Client confirmed three remaining braced posts totaling 148.8 WU. A half-health footing column measured 22.4 WU while its neighbor stayed at 32.
+036h passed. Run 036h on Server in solo Play. Two rigidly joined bays use solver records. The live builder remains single-bay. The gate reconstructs incoming loads, checks both first moments including geometric projection residuals, and checks foundation sample IDs, amounts and total. Absolute and relative bounds use the larger of 0.001 and 0.01% in the quantity's units. Probes on both sides passed. Duplicate mass, NaN, excess weight and independent moment drift were rejected.
 
-Fresh 022 and 036-vertical-load with a generator, then 036f server and client upgrade checks passed. T01/T02 remained distinct. The upgrade preserved 10 WU demand per socket and the 128 WU nominal post group. Captures show unchanged geometry.
+A missing center during integration triggered the warning and withheld the first reading. Restored the inputs and repeated in fresh Play. Run 022 and 036-vertical-load with generator. The client confirmed SolverVerified and 40 WU. T03, T01 and T02 passed, including a separate verification of the 25-floor transfer. Fresh 022, 032-structural and 036g passed. Removing one live post left three grounded and verified 42 WU. Captures show the unchanged two-floor view.
 
-EffectiveCapacityWU is separate from nominal PostCapacityWU. The builder still uses one bay per level and default quality 1. Brace input is server-only. No brace controls, automatic wear or irreversible damage enabled.
+Solver errors mark SolverVerified false and log the plot, revision and error before replacing load readings. Automatic damage stays disabled. Projection residuals support verification only. Tipping risk is deferred.
 
-**Next eligible phase · 036h · Planned** — Await authorization to verify the solver.
+**Next eligible phase · 037 · Planned** — Await authorization to calculate imbalance.
