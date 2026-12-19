@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 037 · Passed**
-Completed phases 000–037 including 009a and the numbered subphases, plus S01–S05. 037 ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 037a · Passed**
+Completed phases 000–037a including 009a and the numbered subphases, plus S01–S05. 037a ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -73,11 +73,12 @@ Completed phases 000–037 including 009a and the numbered subphases, plus S01�
 | 036g | [Capacity modifiers](../studio/036g-capacity.rbxlx) and [server fixture](../tests/036g-capacity.server.luau) | [Before](visual-prototypes/036g/before.jpg), [after](visual-prototypes/036g/after.jpg) and [gameplay](visual-prototypes/036g/gameplay.jpg). Baseline lacked Capacity. A reinforced post at 0.95 quality and 0.5 health measured 26.6 WU, 32.984 WU braced and 26.6 WU after expiry. |
 | 036h | [Verified solver](../studio/036h-solver.rbxlx) and [T10 server fixture](../tests/036h-solver.server.luau) | [Before](visual-prototypes/036h/before.jpg), [after](visual-prototypes/036h/after.jpg) and [gameplay](visual-prototypes/036h/gameplay.jpg). The baseline lacked VerifyLoads. Six unique posts became five after removing both references to one shared post. Four samples delivered 34 WU and X/Z first moments of 41 and 17.5 WU-cells before and after. |
 | 037 | [Imbalance](../studio/037-imbalance.rbxlx) and [server test](../tests/037-imbalance.server.luau) | [Before](visual-prototypes/037/before.jpg), [east shift](visual-prototypes/037/after.jpg) and [gameplay](visual-prototypes/037/gameplay.jpg). The baseline lacked ImbalanceWU. A quarter-cell shift of 18 WU produced the expected 9 WU difference on both floors with 40 WU reaching the foundation. |
+| 037a | [Load centroid](../studio/037a-centroid.rbxlx) and [server fixture](../tests/037a-centroid.server.luau) | [Before](visual-prototypes/037a/before.jpg), [after](visual-prototypes/037a/after.jpg) and [gameplay](visual-prototypes/037a/gameplay.jpg). The baseline lacked a stored group centroid. Swapping 10 and 24 WU across two rigidly joined bays mirrored X from 41/34 to 27/34 about X=1. The base received the load at the sole contact (1,0). |
 
 ## Handoff
 
-037 passed. In fresh solo Play run 022 and 036-vertical-load with generator over structural, then 037 on Server. Centered posts tied. East, west, north, south and diagonal shifts changed the vulnerable side and reset restored the tie. The client confirmed East and 9.00000095 WU below, 9 WU above, with SolverVerified true. Four samples stayed at 40 WU. Halving southwest joint health moved peak utilization southwest without shifting centered load. Disconnecting both floors cleared their readings and restoration recovered them. T10 and T03 passed.
+037a passed. In fresh solo Play run 022 and 036-vertical-load with a generator over structural, then 037a on Server. Floors and foundation expose LoadCentroidCells in plot grid X/Z, including incoming reactions at contact positions before projecting onto the current supports. LocalCentroidCells remains the floor-only offset. Empty or disconnected groups have no load centroid. The verification gate checks both centroid moments. Read results when SolverVerified is true.
 
-For the current single-bay stack, each loaded floor publishes ImbalanceWU as a Vector2 in grid X/Z order, east minus west and south minus north. VulnerableSide compares the highest post utilization on opposing sides with a 0.000001 tie tolerance. It indicates relative vulnerability even below capacity. Check SolverVerified before using the readings. Captures show unchanged geometry. No HUD, tipping, damage or overload classification changes.
+Mirroring the generator offset from (0.25, -0.125) to (-0.25, -0.125) gave the expected client X readings of 0.6875 and 0.3125 on top, 0.6125 and 0.3875 below and at the foundation within 0.000001 cells. Z stayed fixed. Both axis mirrors and reset passed with 40 WU. The 037 imbalance and 036h T10 regressions passed. Multi-bay tests use solver records. The live builder remains single-bay and the captures show unchanged geometry.
 
-**Next eligible phase · 037a · Planned** — Await authorization to compute the centroid.
+**Next eligible phase · 037b · Planned** — Await authorization to calculate support margins.
