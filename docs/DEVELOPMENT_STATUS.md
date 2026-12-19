@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 037b · Passed**
-Completed phases 000–037b including 009a and the numbered subphases, plus S01–S05. 037b ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 037c · Passed**
+Completed phases 000–037c including 009a and the numbered subphases, plus S01–S05. 037c ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -75,11 +75,12 @@ Completed phases 000–037b including 009a and the numbered subphases, plus S01�
 | 037 | [Imbalance](../studio/037-imbalance.rbxlx) and [server test](../tests/037-imbalance.server.luau) | [Before](visual-prototypes/037/before.jpg), [east shift](visual-prototypes/037/after.jpg) and [gameplay](visual-prototypes/037/gameplay.jpg). The baseline lacked ImbalanceWU. A quarter-cell shift of 18 WU produced the expected 9 WU difference on both floors with 40 WU reaching the foundation. |
 | 037a | [Load centroid](../studio/037a-centroid.rbxlx) and [server fixture](../tests/037a-centroid.server.luau) | [Before](visual-prototypes/037a/before.jpg), [after](visual-prototypes/037a/after.jpg) and [gameplay](visual-prototypes/037a/gameplay.jpg). The baseline lacked a stored group centroid. Swapping 10 and 24 WU across two rigidly joined bays mirrored X from 41/34 to 27/34 about X=1. The base received the load at the sole contact (1,0). |
 | 037b | [Support margins](../studio/037b-support-margins.rbxlx) and [server fixture](../tests/037b-support-margins.server.luau) | [Before](visual-prototypes/037b/before.jpg), [after](visual-prototypes/037b/after.jpg) and [gameplay](visual-prototypes/037b/gameplay.jpg). The baseline returned no margin. All 15 geometry cases passed after deduplicating contacts by coordinate value. |
+| 037c | [Overhang](../studio/037c-overhang.rbxlx), [T17](../tests/037c-overhang.server.luau) and [edge test](../tests/037c-edge.client.luau) | [Before](visual-prototypes/037c/before.jpg), [after](visual-prototypes/037c/after.jpg) and [gameplay](visual-prototypes/037c/gameplay.jpg). T17 conserved 44 WU in six samples. Moving the generator from center to east reduced the narrow support margin from 0.5 to 0.181818 cells. Full-width support retained 0.5. |
 
 ## Handoff
 
-037b passed. In fresh solo Play run 022 and 036-vertical-load with generator above structural, then 037b on Server. Removing the upper posts in sequence gave the expected margins of 0.5, 0, −0.5 and about −0.707107 cells for four through one contacts. Zero contacts cleared the upper reading. Restoration recovered 0.5. A quarter-cell generator shift east gave client readings of 0.3125 above and 0.3875 below and at the foundation within 0.000001 cells. The foundation received 40 WU. The 037a centroid and 036h T10 regressions passed.
+037c passed. Run T17 on Server in solo Play. Three rigidly joined bay records span three cells. Only the middle cell has supports in the narrow case. The centered posts each carried 11 WU. Swapping the generator and east office changed west/east demand to 4/18 WU per post. The test uses an offset load. No gust simulation or custom footprint editor was added.
 
-Floors and foundation expose SupportMarginCells when loaded and grounded. Read with SolverVerified true. The signed distance from the load centroid to the grounded convex hull boundary is positive inside and negative outside. A point or segment has zero margin on the support. The solver checks exterior distance against the residual moment. Captures show unchanged geometry. This geometric reading does not classify tipping or damage.
+For the live single-bay prototype run 022, 035h-setup, 035i-edge and 037c-edge on Client. The baseline extension left the top margin at 0.5. No separate extension weight is specified, so the model spreads the existing frame mass uniformly across the widened slab and leaves equipment in place. A three-stud east extension moved the six-WU frame center 1.5 studs. The client confirmed 0.4765625 cells above and 0.48828125 below, 48 WU total and four upper posts. Retraction restored 0.5. The matched views show unchanged geometry. The 035i edge regression and fresh 037b margin regression passed.
 
-**Next eligible phase · 037c · Planned** — Await authorization to resolve overhang.
+**Next eligible phase · 037d · Planned** — Await authorization to identify overloaded edges.
