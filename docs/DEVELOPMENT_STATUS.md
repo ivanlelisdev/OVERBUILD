@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 036f · Passed**
-Completed phases 000–036f including 009a and the numbered subphases, plus S01–S05. 036f ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 036g · Passed**
+Completed phases 000–036g including 009a and the numbered subphases, plus S01–S05. 036g ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -70,13 +70,14 @@ Completed phases 000–036f including 009a and the numbered subphases, plus S01�
 | 036d | [Load transfer](../studio/036d-load-transfer.rbxlx) and [server fixture](../tests/036d-load-transfer.server.luau) | [Baseline](visual-prototypes/036c/after.jpg), [after](visual-prototypes/036d/after.jpg) and [gameplay](visual-prototypes/036d/gameplay.jpg). The baseline lacked LoadTransfer. Two, one and zero roof paths delivered the expected 36, 36 and 12 WU from 4, 4 and 2 distinct samples. Disconnected mass stayed out. |
 | 036e | [Post reactions](../studio/036e-post-reactions.rbxlx) and [server fixture](../tests/036e-post-reactions.server.luau) | [Before](visual-prototypes/036e/before.jpg), [after](visual-prototypes/036e/after.jpg) and [gameplay](visual-prototypes/036e/gameplay.jpg). Baseline lacked PostReactions. T03 returned 25 WU per post centered and 12.5 west / 37.5 east shifted, unchanged by capacity metadata. Reset restored 25. |
 | 036f | [Footing demand](../studio/036f-footing-demand.rbxlx), [server fixture](../tests/036f-footing-demand.server.luau) and [upgrade check](../tests/036f-upgrade.client.luau) | [Before](visual-prototypes/036f/before.jpg), [after](visual-prototypes/036f/after.jpg) and [gameplay](visual-prototypes/036f/gameplay.jpg). Baseline lacked FootingDemand. T01 and T02 both delivered 250 WU across 50 samples and 62.5 WU per socket. Only T02 predicted footing overload. |
+| 036g | [Capacity modifiers](../studio/036g-capacity.rbxlx) and [server fixture](../tests/036g-capacity.server.luau) | [Before](visual-prototypes/036g/before.jpg), [after](visual-prototypes/036g/after.jpg) and [gameplay](visual-prototypes/036g/gameplay.jpg). Baseline lacked Capacity. A reinforced post at 0.95 quality and 0.5 health measured 26.6 WU, 32.984 WU braced and 26.6 WU after expiry. |
 
 ## Handoff
 
-036f passed. The Studio server fixture stacked 25 centered office records with 80 WU posts. At 90 WU per socket the posts were limiting at 78.125% and the feet were at 69.44%. At 32 WU the feet reached 195.31% with unchanged post demand. Both predictions matched. Checks allow 0.001 WU and 0.000001 in utilization for rounding.
+036g passed. In disposable solo Play run 022 and 032-structural on Client, then 036g on Server. Replay left nominal groups at 160/160/128. Each post starts from 32 WU. The weaker of shoe and shaft health applies once. The structural floor immediately above adds 0.25 and a server BraceStartedAt timestamp adds 0.30 for 20 seconds, capped together at 1.55. The fixture checked the exact cutoff and backdated the live start by 19 seconds to observe scheduled expiry. Resetting quality left damage intact at 28 WU. A broken post retained zero capacity and no reaction. Client confirmed three remaining braced posts totaling 148.8 WU. A half-health footing column measured 22.4 WU while its neighbor stayed at 32.
 
-In solo Play run 022 then 036-vertical-load with a generator over structural. Run 036f on Server, the 036e regression on Server and 036f-upgrade on Client. Moving equipment east by 0.25 cells produced 7.75 west and 12.25 east per socket, totaling 40 WU. Reset restored 10 per socket. The 32 to 90 upgrade preserved all four demands and the lower 128 WU post group rating. T03 and 25/75 routing passed. Captures show unchanged geometry.
+Fresh 022 and 036-vertical-load with a generator, then 036f server and client upgrade checks passed. T01/T02 remained distinct. The upgrade preserved 10 WU demand per socket and the 128 WU nominal post group. Captures show unchanged geometry.
 
-Socket folders expose DemandWU and Utilization. Base.Footing reports peak post and socket utilization, LimitingComponent and Overloaded. The live comparison assumes uniform ratings within each single-bay post group. It predicts overload without applying damage. The 25-floor comparison used solver records, while the live upgrade used two built floors.
+EffectiveCapacityWU is separate from nominal PostCapacityWU. The builder still uses one bay per level and default quality 1. Brace input is server-only. No brace controls, automatic wear or irreversible damage enabled.
 
-**Next eligible phase · 036g · Planned** — Await authorization to apply capacity modifiers.
+**Next eligible phase · 036h · Planned** — Await authorization to verify the solver.
