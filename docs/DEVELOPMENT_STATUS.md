@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 037a · Passed**
-Completed phases 000–037a including 009a and the numbered subphases, plus S01–S05. 037a ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 037b · Passed**
+Completed phases 000–037b including 009a and the numbered subphases, plus S01–S05. 037b ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -74,11 +74,12 @@ Completed phases 000–037a including 009a and the numbered subphases, plus S01�
 | 036h | [Verified solver](../studio/036h-solver.rbxlx) and [T10 server fixture](../tests/036h-solver.server.luau) | [Before](visual-prototypes/036h/before.jpg), [after](visual-prototypes/036h/after.jpg) and [gameplay](visual-prototypes/036h/gameplay.jpg). The baseline lacked VerifyLoads. Six unique posts became five after removing both references to one shared post. Four samples delivered 34 WU and X/Z first moments of 41 and 17.5 WU-cells before and after. |
 | 037 | [Imbalance](../studio/037-imbalance.rbxlx) and [server test](../tests/037-imbalance.server.luau) | [Before](visual-prototypes/037/before.jpg), [east shift](visual-prototypes/037/after.jpg) and [gameplay](visual-prototypes/037/gameplay.jpg). The baseline lacked ImbalanceWU. A quarter-cell shift of 18 WU produced the expected 9 WU difference on both floors with 40 WU reaching the foundation. |
 | 037a | [Load centroid](../studio/037a-centroid.rbxlx) and [server fixture](../tests/037a-centroid.server.luau) | [Before](visual-prototypes/037a/before.jpg), [after](visual-prototypes/037a/after.jpg) and [gameplay](visual-prototypes/037a/gameplay.jpg). The baseline lacked a stored group centroid. Swapping 10 and 24 WU across two rigidly joined bays mirrored X from 41/34 to 27/34 about X=1. The base received the load at the sole contact (1,0). |
+| 037b | [Support margins](../studio/037b-support-margins.rbxlx) and [server fixture](../tests/037b-support-margins.server.luau) | [Before](visual-prototypes/037b/before.jpg), [after](visual-prototypes/037b/after.jpg) and [gameplay](visual-prototypes/037b/gameplay.jpg). The baseline returned no margin. All 15 geometry cases passed after deduplicating contacts by coordinate value. |
 
 ## Handoff
 
-037a passed. In fresh solo Play run 022 and 036-vertical-load with a generator over structural, then 037a on Server. Floors and foundation expose LoadCentroidCells in plot grid X/Z, including incoming reactions at contact positions before projecting onto the current supports. LocalCentroidCells remains the floor-only offset. Empty or disconnected groups have no load centroid. The verification gate checks both centroid moments. Read results when SolverVerified is true.
+037b passed. In fresh solo Play run 022 and 036-vertical-load with generator above structural, then 037b on Server. Removing the upper posts in sequence gave the expected margins of 0.5, 0, −0.5 and about −0.707107 cells for four through one contacts. Zero contacts cleared the upper reading. Restoration recovered 0.5. A quarter-cell generator shift east gave client readings of 0.3125 above and 0.3875 below and at the foundation within 0.000001 cells. The foundation received 40 WU. The 037a centroid and 036h T10 regressions passed.
 
-Mirroring the generator offset from (0.25, -0.125) to (-0.25, -0.125) gave the expected client X readings of 0.6875 and 0.3125 on top, 0.6125 and 0.3875 below and at the foundation within 0.000001 cells. Z stayed fixed. Both axis mirrors and reset passed with 40 WU. The 037 imbalance and 036h T10 regressions passed. Multi-bay tests use solver records. The live builder remains single-bay and the captures show unchanged geometry.
+Floors and foundation expose SupportMarginCells when loaded and grounded. Read with SolverVerified true. The signed distance from the load centroid to the grounded convex hull boundary is positive inside and negative outside. A point or segment has zero margin on the support. The solver checks exterior distance against the residual moment. Captures show unchanged geometry. This geometric reading does not classify tipping or damage.
 
-**Next eligible phase · 037b · Planned** — Await authorization to calculate support margins.
+**Next eligible phase · 037c · Planned** — Await authorization to resolve overhang.
