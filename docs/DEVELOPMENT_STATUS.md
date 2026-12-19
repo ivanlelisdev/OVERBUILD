@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 035j · Passed**
-Completed phases 000–035j including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 036 · Passed**
+Completed phases 000–036 including 009a and the numbered subphases, plus S01–S05. One lead, zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -63,9 +63,10 @@ Completed phases 000–035j including 009a and the numbered subphases, plus S01�
 | 035h | [Floor shift](../studio/035h-shift.rbxlx), [contacts](../tests/035h-contacts.client.luau), [touch](../tests/035h-touch.client.luau), [covered floor](../tests/035h-covered.client.luau) and [Studio evidence](visual-prototypes/035h/README.md) | Four upper contacts moved east by 1/32 cell and reset. Lower bay and foundation stayed fixed. Mouse, simulated touch, 035f and seven 031a checks passed. |
 | 035i | [Edge extension](../studio/035i-edge.rbxlx), [geometry check](../tests/035i-edge.client.luau), [touch](../tests/035i-touch.client.luau) and [Studio evidence](visual-prototypes/035i/README.md) | Three-stud east balcony followed the shifted floor. A proposed 32.7-stud outer edge was rejected at the 32-stud limit. Mouse, simulated touch and 035h passed. |
 | 035j | [Connection validation](../studio/035j-connections.rbxlx), [bridge fixture](../tests/035j-bridge.server.luau), [client check](../tests/035j-connections.client.luau) and [Studio evidence](visual-prototypes/035j/README.md) | A bridge with copied socket metadata left both bays disconnected. One real post connected them. Zero health broke the path on revalidation. Phase 035i and seven 031a checks passed. |
+| 036 | [Vertical load](../studio/036-vertical-load.rbxlx), [comparison](../tests/036-vertical-load.client.luau), [mixed tower](../tests/036-mixed.client.luau), [gap](../tests/036-gap.client.luau) and [Studio evidence](visual-prototypes/036/README.md) | Lower total rose from 26 to 40 WU with a generator instead of an office. Five-use totals survived a shift. Phase 035j passed with no supported readings across a gap. |
 
 ## Handoff
 
-Use 035j-connections.rbxlx. HasGroundPath and GroundedPostCount describe the current single-bay stack at support revisions. They do not predict stability. Standalone health edits need a subsequent validation. Live removal stays disabled.
+Use 036-vertical-load.rbxlx. The server recalculates whole-floor weights and vertical totals on support revisions in the single-bay stack. Disconnected floors retain their own weight and have no supported-load readings. No post reactions, capacity comparison or damage yet.
 
-**Next eligible phase · 036 · Planned** — Await authorization to calculate vertical load.
+**Next eligible phase · 036a · Planned** — Await authorization for frame weights.
