@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 036h · Passed**
-Completed phases 000–036h including 009a and the numbered subphases, plus S01–S05. 036h ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 037 · Passed**
+Completed phases 000–037 including 009a and the numbered subphases, plus S01–S05. 037 ran solo with one lead and zero subagents. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -72,13 +72,12 @@ Completed phases 000–036h including 009a and the numbered subphases, plus S01�
 | 036f | [Footing demand](../studio/036f-footing-demand.rbxlx), [server fixture](../tests/036f-footing-demand.server.luau) and [upgrade check](../tests/036f-upgrade.client.luau) | [Before](visual-prototypes/036f/before.jpg), [after](visual-prototypes/036f/after.jpg) and [gameplay](visual-prototypes/036f/gameplay.jpg). Baseline lacked FootingDemand. T01 and T02 both delivered 250 WU across 50 samples and 62.5 WU per socket. Only T02 predicted footing overload. |
 | 036g | [Capacity modifiers](../studio/036g-capacity.rbxlx) and [server fixture](../tests/036g-capacity.server.luau) | [Before](visual-prototypes/036g/before.jpg), [after](visual-prototypes/036g/after.jpg) and [gameplay](visual-prototypes/036g/gameplay.jpg). Baseline lacked Capacity. A reinforced post at 0.95 quality and 0.5 health measured 26.6 WU, 32.984 WU braced and 26.6 WU after expiry. |
 | 036h | [Verified solver](../studio/036h-solver.rbxlx) and [T10 server fixture](../tests/036h-solver.server.luau) | [Before](visual-prototypes/036h/before.jpg), [after](visual-prototypes/036h/after.jpg) and [gameplay](visual-prototypes/036h/gameplay.jpg). The baseline lacked VerifyLoads. Six unique posts became five after removing both references to one shared post. Four samples delivered 34 WU and X/Z first moments of 41 and 17.5 WU-cells before and after. |
+| 037 | [Imbalance](../studio/037-imbalance.rbxlx) and [server test](../tests/037-imbalance.server.luau) | [Before](visual-prototypes/037/before.jpg), [east shift](visual-prototypes/037/after.jpg) and [gameplay](visual-prototypes/037/gameplay.jpg). The baseline lacked ImbalanceWU. A quarter-cell shift of 18 WU produced the expected 9 WU difference on both floors with 40 WU reaching the foundation. |
 
 ## Handoff
 
-036h passed. Run 036h on Server in solo Play. Two rigidly joined bays use solver records. The live builder remains single-bay. The gate reconstructs incoming loads, checks both first moments including geometric projection residuals, and checks foundation sample IDs, amounts and total. Absolute and relative bounds use the larger of 0.001 and 0.01% in the quantity's units. Probes on both sides passed. Duplicate mass, NaN, excess weight and independent moment drift were rejected.
+037 passed. In fresh solo Play run 022 and 036-vertical-load with generator over structural, then 037 on Server. Centered posts tied. East, west, north, south and diagonal shifts changed the vulnerable side and reset restored the tie. The client confirmed East and 9.00000095 WU below, 9 WU above, with SolverVerified true. Four samples stayed at 40 WU. Halving southwest joint health moved peak utilization southwest without shifting centered load. Disconnecting both floors cleared their readings and restoration recovered them. T10 and T03 passed.
 
-A missing center during integration triggered the warning and withheld the first reading. Restored the inputs and repeated in fresh Play. Run 022 and 036-vertical-load with generator. The client confirmed SolverVerified and 40 WU. T03, T01 and T02 passed, including a separate verification of the 25-floor transfer. Fresh 022, 032-structural and 036g passed. Removing one live post left three grounded and verified 42 WU. Captures show the unchanged two-floor view.
+For the current single-bay stack, each loaded floor publishes ImbalanceWU as a Vector2 in grid X/Z order, east minus west and south minus north. VulnerableSide compares the highest post utilization on opposing sides with a 0.000001 tie tolerance. It indicates relative vulnerability even below capacity. Check SolverVerified before using the readings. Captures show unchanged geometry. No HUD, tipping, damage or overload classification changes.
 
-Solver errors mark SolverVerified false and log the plot, revision and error before replacing load readings. Automatic damage stays disabled. Projection residuals support verification only. Tipping risk is deferred.
-
-**Next eligible phase · 037 · Planned** — Await authorization to calculate imbalance.
+**Next eligible phase · 037a · Planned** — Await authorization to compute the centroid.
