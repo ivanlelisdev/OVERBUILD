@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 037d · Passed**
-Completed phases 000–037d including 009a and the numbered subphases, plus S01–S05. 037d and 037e used one lead and one subagent in parallel under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 037e · Passed**
+Completed phases 000–037e including 009a and the numbered subphases, plus S01–S05. 037d and 037e used one lead and one subagent in parallel under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -77,9 +77,14 @@ Completed phases 000–037d including 009a and the numbered subphases, plus S01�
 | 037b | [Support margins](../studio/037b-support-margins.rbxlx) and [server fixture](../tests/037b-support-margins.server.luau) | [Before](visual-prototypes/037b/before.jpg), [after](visual-prototypes/037b/after.jpg) and [gameplay](visual-prototypes/037b/gameplay.jpg). The baseline returned no margin. All 15 geometry cases passed after deduplicating contacts by coordinate value. |
 | 037c | [Overhang](../studio/037c-overhang.rbxlx), [T17](../tests/037c-overhang.server.luau) and [edge test](../tests/037c-edge.client.luau) | [Before](visual-prototypes/037c/before.jpg), [after](visual-prototypes/037c/after.jpg) and [gameplay](visual-prototypes/037c/gameplay.jpg). T17 conserved 44 WU in six samples. Moving the generator from center to east reduced the narrow support margin from 0.5 to 0.181818 cells. Full-width support retained 0.5. |
 | 037d | [Edge loads](../studio/037d-edges.rbxlx) and [server fixture](../tests/037d-edges.server.luau) | [Before](visual-prototypes/037d/before.jpg), [after](visual-prototypes/037d/after.jpg) and [gameplay](visual-prototypes/037d/gameplay.jpg). Baseline lacked OverloadedEdges. Mirroring switched east/west and north/south on the lower bay and foundation. A diagonal shift isolated one corner. T17 and 037 passed. |
+| 037e | [Combined place](../studio/037e-tipping.rbxlx) and [T06 fixture](../tests/037e-tipping.server.luau) | [Before](visual-prototypes/037e/before.jpg), [after](visual-prototypes/037e/after.jpg) and [gameplay](visual-prototypes/037e/gameplay.jpg). Baseline lacked Tipping. Counterweights of 0, 4 and 8 WU reduced the residual to 6, 2 and 0 WU-cells and the ratio to 1.5, 0.5 and 0. External moment reversal and zero resistance passed. |
 
 ## Handoff
 
 037d passed. In fresh solo Play run 022 and 035h-setup on Client then 037d on Server. At 48 WU, a quarter-cell shift raised demand on each affected post from 12 to 14.25 WU. Healthy supports remained within capacity. At 13.76 WU capacity only the expected side overloaded. Reset cleared the reading. The upper bay stayed within capacity.
 
-037e is active pending combined verification.
+037e passed. The lead integrated 037d and the subagent’s tipping work into 037e-tipping. In fresh solo Play run 022 and 036-vertical-load with generator then 037e on Server. Removing the east supports left 6.4 WU-cells of west edge resistance. Moving equipment west reduced the residual from 12 to 3 WU-cells and the ratio from 1.875 to 0.46875, clearing the overload at 40 WU. Removing east footing contacts produced 20 WU-cells and a west overload. Restoration cleared it. The combined place passed 037d, 037b and T10. Captures show unchanged geometry after reset.
+
+OverloadedEdges lists a side when both endpoints exceed capacity and names isolated corners separately. PeakEdgeUtilization includes compression and applicable tipping. Resistance uses 0.10 times the sum of active edge capacities. Positive residual with zero resistance sets NoTippingResistance and leaves TippingRatio unset. External moments are solver inputs only. No weather, HUD, wear or damage was enabled.
+
+**Next eligible phase · 037f · Planned** — Await authorization to verify stability classification.
