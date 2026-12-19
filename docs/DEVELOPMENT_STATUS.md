@@ -2,8 +2,8 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 036c · Passed**
-Completed phases 000–036c including 009a and the numbered subphases, plus S01–S05. One lead and one subagent for 036c–036d under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
+**Phase 036d · Passed**
+Completed phases 000–036d including 009a and the numbered subphases, plus S01–S05. One lead and one subagent for 036c–036d under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
 | --- | --- | --- |
@@ -67,9 +67,14 @@ Completed phases 000–036c including 009a and the numbered subphases, plus S01�
 | 036a | [Frame weights](../studio/036a-frame-weights.rbxlx) and [server test](../tests/036a-frame-weights.server.luau) | Solo Studio passed 45 combinations and the default office. [Before](visual-prototypes/036a/before.jpg), [after](visual-prototypes/036a/after.jpg) and [gameplay distance](visual-prototypes/036a/gameplay.jpg) show unchanged geometry. |
 | 036b | [Equipment mass](../studio/036b-equipment-mass.rbxlx) and [server test](../tests/036b-equipment-mass.server.luau) | [Baseline](visual-prototypes/036b/before.jpg), [east shift](visual-prototypes/036b/after.jpg) and [gameplay view](visual-prototypes/036b/gameplay.jpg). The floor stays still while its local centroid moves. |
 | 036c | [Support graph](../studio/036c-support-graph.rbxlx) and [server fixture](../tests/036c-support-graph.server.luau) | [Before](visual-prototypes/036c/before.jpg), [after](visual-prototypes/036c/after.jpg) and [gameplay](visual-prototypes/036c/gameplay.jpg). The baseline lacked SupportGraph. Two independent bays stayed grounded after decoration removal. Removing the east post isolated only east and its roof. A rigid joint restored the path. Upward routing was rejected. |
+| 036d | [Load transfer](../studio/036d-load-transfer.rbxlx) and [server fixture](../tests/036d-load-transfer.server.luau) | [Baseline](visual-prototypes/036c/after.jpg), [after](visual-prototypes/036d/after.jpg) and [gameplay](visual-prototypes/036d/gameplay.jpg). The baseline lacked LoadTransfer. Two, one and zero roof paths delivered the expected 36, 36 and 12 WU from 4, 4 and 2 distinct samples. Disconnected mass stayed out. |
 
 ## Handoff
 
-036c passed in Studio. The lead verified the two-bay case with server records. The live builder still creates a single stack. Run 022 and 036-vertical-load with a generator, then 036b on Server. Moving and resetting equipment preserved the expected 24 and 40 WU readings. The views show unchanged geometry.
+036c and 036d passed sequentially with one lead on 036c and one subagent on 036d. Both used the skills listed above. Open 036d-load-transfer. The two-bay and branching tests use server records. The live builder still creates a single stack.
 
-**036d · Active** — The subagent is verifying transfer to the foundation.
+In solo Studio run 022 and 036-vertical-load with a generator over structural, then the phase server fixtures. The 036b movement regression on 036c preserved 24 and 40 WU. The 036c graph regression passed on 036d. Before, during and after a quarter-cell equipment shift, Foundation.TransferredWU stayed at 40 and MassSampleCount at 4 as expected. Captures show unchanged geometry.
+
+The server tracks each frame and contents or equipment sample through grounded groups. Multiple posts to one destination count as one route. Distinct destinations share weight equally for provisional accounting. These shares cannot predict individual post demand or failure.
+
+**Next eligible phase · 036e · Planned** — Await authorization to resolve post reactions.
