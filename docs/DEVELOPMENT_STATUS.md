@@ -2,13 +2,21 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase S12 · Passed**
+**046 · Passed · 046a · Passed**
+
+Solo from S12 d52c1f3, one worker and zero subagents. Sequential exception authorized. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority.
+
+[046](../studio/046-emergency.rbxlx) adds a persistent forecast and evacuation button with server-assigned landing and velocity reset. Solo Studio 022, 038a-safe and 045-build then [client check](../tests/046-escape.client.luau) armed asynchronously before quake 4501. The first synchronous observer timed out waiting for the server command. Replay after resetting SE health saw QUAKE at health 1, rejected foreign arguments and immediate retry, and landed 2.50 studs from ScaleSpawn. Separate 045-quake matched 34.8 WU and 0.992908 health. [Idle](visual-prototypes/046/before.jpg) · [Warning](visual-prototypes/046/warning.jpg) · [Gameplay](visual-prototypes/046/gameplay.jpg). Tested remote directly from spawn vicinity. Button activation, seated evacuation (rejected), multiplayer and other screen sizes remain unchecked. Studio migrated lighting in memory only.
+
+[046a](../studio/046a-protection.rbxlx) adds server-only RunScheduledGust and RunScheduledQuake. After 022 and 038a-safe the [server trial](../tests/046a-protection.server.luau) rejected both before CompleteOnboarding and accepted quake after it. Fresh protected 038a-risk rejected unquoted and stale requests and confirmed 18 WU with one debit on retry. Protection defaults on each session. No automatic scheduler or onboarding caller yet. Existing RunGust and RunQuake bypass protection for manual server trials only.
+
+**Next · 047 · Planned** — Snapshot the blueprint pending authorization.
+
+### S12 · Passed
 
 Solo, one worker and zero subagents from 045 at 0d7ceb8. Used test-driven-development, verification-before-completion, rbx-unit-test, rbx-server-authority and computer-use. [S12 place](../studio/S12-quake.rbxlx) adds two forecast taps and a protected action cue over acceleration-driven rumble. [Listening fixture and event log](visual-prototypes/S12/README.md) · [Asset register](pre-production/S02-audio-asset-register.md).
 
 Solo Studio measured 1.000 s warning lead and action peak 0.174 versus rumble 0.007 during overlap. Muted HUD, 045 weak footing and S11 spaced gusts passed. Back-to-back wind observer timing remains a limitation. Saved lighting unchanged. The follow-up solo Studio recording confirmed two distinct warning taps followed by a clear ratchet over the quieter rumble. The S12 prerequisite for 046 is satisfied.
-
-**Next · 046 · Planned** — Add emergency controls and verify warning before damage and safe evacuation.
 
 ### 045 · Passed
 
