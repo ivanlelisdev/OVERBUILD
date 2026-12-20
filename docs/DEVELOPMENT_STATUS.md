@@ -2,6 +2,16 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
+**050a · Blocked**
+
+Solo prerequisite check at a60355c, one worker and zero subagents. Skills consulted were test-driven-development and verification-before-completion. Only this handoff changed.
+
+[Development Bible V2](references/development-bible-v2.md#dedicated-sound-and-music-production) requires S13 immediately after 050. The previous handoff skipped that insertion. Local and remote master matched. The status, audio register and Git history showed no verified S13 pass. The user confirmed the required order.
+
+No gameplay changes or tests ran. Phase 050 remains Passed for same-session recovery. [T12](references/structural-engineering-and-destruction-bible.md) still needs a session reload after salvage, a claim retry and one paid rebuild. Duplicate credit across reload remains unverified.
+
+**Next · S13 · Planned** — Await separate authorization to verify distinct salvage and reconstruction sounds with no duplicate playback on retries.
+
 **047 · Passed · 047a · Passed · 048 · Passed · 049 · Passed · 050 · Passed**
 
 Started from 046a at 37655a9. One worker, zero subagents, sequential exception authorized. Skills used were test-driven-development, verification-before-completion, rbx-server-authority and rbx-unit-test. [Combined recovery place](../studio/050-recovery.rbxlx) updates CommitFloor, ExplorationHUD and AssignPlots.
@@ -11,8 +21,6 @@ Started from 046a at 37655a9. One worker, zero subagents, sequential exception a
 - 049 and 050. [Report and restore test](../tests/050-section.client.luau) matched the first server failure ID and replacement advice. Quoting intact floor 2 and unsupported floor 4 failed. Stale and duplicate restores failed. Paying the quoted 120 for floor 3 returned four residents and three operating levels with four models and unchanged floor 2 identity. Repeating the floor 3 loss earned only 30. [Before rebuilding](visual-prototypes/050/cut.jpg) · [After rebuilding](visual-prototypes/050/rebuilt.jpg) · [Gameplay](visual-prototypes/050/restored.jpg).
 
 Recovery is session-only and bottom-up, one disconnected bay per purchase. The server retains the hidden bay and replaces its columns. Tests used direct remotes and a forced post cut. Physical button input, narrow screens, multiplayer, rebuilding over a failed foundation and persistent reload remain unverified. Studio migrated lighting in memory only.
-
-**Next · 050a · Planned** — Run T12 on a session fixture pending authorization.
 
 ### 046 · Passed · 046a · Passed
 
