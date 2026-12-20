@@ -2,7 +2,27 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 042 · Active · 042a–042c Passed**
+**Phase 042 · Active · 042a–042f Passed**
+
+Solo, one worker and zero subagents. The user authorized sequential children 042d through 042f in this run. Started from 04091a2. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. [Cumulative place](../studio/042-local-loss.rbxlx). All checks used disposable solo Studio sessions beginning with 022-foundation on Client.
+
+### 042d · Passed
+
+[Build](../tests/042d-build.client.luau) four floors, [cut](../tests/042d-cut.server.luau) the third on Server and [toggle](../tests/042d-use.client.luau) the first generator on Client. One event took floors 3 and 4 together. Floors 1 and 2 stayed grounded with 34 WU, an unchanged second deck and working power off/on. The HUD previously offered floor 5 and now identifies floors 1–2 as usable. T11 passed. [Before](visual-prototypes/042f/before.jpg), [after](visual-prototypes/042f/after.jpg), [gameplay](visual-prototypes/042f/gameplay.jpg) and [midsection clip](visual-prototypes/042f/midsection.mp4).
+
+### 042e · Passed
+
+Server inventory membership follows verified grounding. Floor management filters by membership and activation waits for the solve. With the same cut, [client controls](../tests/042e-controls.client.luau) returned DISCONNECTED on both upper floors. [Server inventory](../tests/042e-inventory.server.luau) held two operating floors through another solve and returned to four after restoration. Four design slots and one drop event persisted. Restored generators and residences stayed off. The 031 generator regression passed.
+
+### 042f · Passed
+
+[Six offices](../tests/042f-build.client.luau) on plot-1 faced a [four-floor witness](../tests/042f-neighbor.server.luau) on plot-2. Arm the [client observer](../tests/042f-cross.client.luau), run the [server impact](../tests/042f-impact.server.luau), then rerun the observer. Slabs were already noninteractive but cast shadows. Shadow casting is now disabled before parenting. A visible slab center crossed 15.08 studs inside the neighboring deck. All six slabs shared one eastward event. No server debris or neighbor events appeared and 4,446 monitored signals recorded zero changes. The 042c east case passed. [Before](visual-prototypes/042f/neighbor-before.jpg), [after](visual-prototypes/042f/neighbor-after.jpg) and [crossing clip](visual-prototypes/042f/crossing.mp4).
+
+The neighboring structure was a stationary clone on an unoccupied plot. Live multiplayer behavior remains unverified. Saved Lighting XML matched 042c despite possible Compatibility-to-Voxel viewport migration. Parent 042 remains active through 042i.
+
+**Next · 042g · Planned** — Verify settlement of affected income and occupancy while preserving unaffected balances.
+
+### 042a–042c · Passed
 
 Solo, one worker and zero subagents. The user authorized sequential children in this run through 042c. Started from 041m at 6acd197. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. [Cumulative place](../studio/042-collapse.rbxlx) retains the design and records up to 25 recent drop groups per plot. All checks below used disposable solo Studio sessions beginning with 022-foundation on Client.
 
@@ -19,8 +39,6 @@ For both motion tests build two standard offices. Run the client observer before
 [Mirror](../tests/042c-mirror.server.luau) and [observer](../tests/042c-observe.client.luau) with matching signs +1 and -1 in fresh sessions. The last loaded moment selects the weak edge. Intermediate same-frame corner states are excluded so symmetric cuts stay vertical. Moments +10 and −10 WU-cells produced pivots X −28 and −44. The client sampled upper slab travel +4.34 and −4.73 studs while maintaining 10 studs between slabs. [East](visual-prototypes/042/east.mp4) and [west](visual-prototypes/042/west.mp4). The 041m T11 and 041k cascade regressions passed.
 
 The adjacent plot was unoccupied. Clips show cosmetic slabs. Multiplayer agreement, gap recovery and frame-rate determinism remain unverified. Parent 042 requires all children through 042i.
-
-**Next · 042d · Planned** — Verify midsection separation and continued use of the lower structure.
 
 ### 041 · Passed · 041m Passed
 
