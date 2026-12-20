@@ -2,13 +2,25 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · S08 Passed**
+**Phase 041 · Active · 041j Passed**
+
+Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from remote S08 at 5d1f845.
+
+[041j place](../studio/041j-redistribution.rbxlx) excludes failed physical IDs before merging contact references. Removal previews use the same graph rule. Replacement clears current damage while preserving first-break history. A grounded zero-load contact remains distinct from an absent support.
+
+In solo Studio run [shared T10](../tests/041j-shared.server.luau) on Server. Both bay references stay in the input. Baseline kept six posts instead of five. The corrected solve transferred all 6.0625 WU from the failed post to the survivors. Four samples totaled 34 WU with X/Z moments 41 and 17.5 before and after. Repeat and restoration passed, as did 036c and 036h.
+
+After 022 and 038a-safe on Client, [live wear](../tests/041j-live.server.luau) on Server broke the lower southeast post. Both client and server showed SW/NE 24 WU each, NW zero, SE absent. The upper four posts carried 6 each. The foundation retained 48 WU across four samples on the next solve and 0.6 s later. Shared bays were tested in the solver fixture. Live building remains one bay per level.
+
+Fresh 022, 035g-setup and 041i removal and replacement passed. [Before](visual-prototypes/041j/before.jpg), [after](visual-prototypes/041j/after.jpg) and [gameplay](visual-prototypes/041j/gameplay.jpg) show the confirmed removal regression. Same Studio session at 60° FOV, 749 × 388, 14:00 and brightness 3.13515. Saved lighting matched S08. No multiplayer or cascade verification.
+
+**Next · 041k · Planned** — Compare local damage and propagation under sustained demand in a separate run.
+
+### S08 · Passed
 
 Solo, one worker and zero subagents. Used computer-use, test-driven-development, verification-before-completion, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from remote 041i at 87e0eda.
 
 [S08 place](../studio/S08-priority.rbxlx) gives the first broken post one spatial strike and one owner alarm, with one second of machinery attenuation and a five-second location and cause notice. [Playback log and tests](visual-prototypes/S08/README.md) record the stereo capture and [registered sources](pre-production/S02-audio-asset-register.md). After 022 and 035g-setup, confirmed removal sounded over the crane. Ten alternating cracks and a confirmation replay caused no restart. Muting Warnings kept the caption and full machinery gain. S03, S07 and 041i regressions passed. Saved lighting unchanged. Published access and multiplayer remain unverified.
-
-**Next · 041j · Planned** — Verify load redistribution and T10 in a separate run.
 
 ### 041i · Passed
 
