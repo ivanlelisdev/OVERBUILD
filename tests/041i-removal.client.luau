@@ -1,0 +1,37 @@
+-- Solo Client after 022 and 035g-setup. One centered 24 WU generator.
+local p=game.Players.LocalPlayer
+local id=p:GetAttribute("PlotId")
+local plot=workspace.Plots[id]
+local f=plot.f1
+local r=assert(game.ReplicatedStorage:FindFirstChild("RemovePost"),"missing confirmed removal")
+local revision=plot:GetAttribute("SupportRevision")
+local cash=p:GetAttribute("Cash")
+local function call(action,corner,token,...)
+    return r:InvokeServer(action,id,"f1/"..corner,token,...)
+end
+assert(r:InvokeServer("Preview","foreign","f1/se").code=="FORBIDDEN")
+assert(call("Confirm","se","invented").code=="STALE")
+assert(call("Preview","se",nil,true).code=="INVALID")
+local q=call("Preview","se")
+assert(q.code=="QUOTED" and q.remaining==3 and q.peak==.375,q.code)
+assert(call("Cancel","se",q.token).code=="CANCELLED")
+assert(call("Confirm","se",q.token).code=="STALE")
+local old=call("Preview","se")
+local nextQuote=call("Preview","se")
+assert(call("Confirm","se",old.token).code=="STALE")
+assert(call("Confirm","nw",nextQuote.token).code=="STALE")
+assert(f.Front.SteelBay.East and plot:GetAttribute("SupportRevision")==revision)
+local result=call("Confirm","se",nextQuote.token)
+assert(result.code=="COMMITTED" and result.componentId=="post/1/1/0",result.code)
+assert(call("Confirm","se",nextQuote.token).code=="COMMITTED")
+assert(call("Confirm","nw",nextQuote.token).code=="REQUEST_CONFLICT")
+task.wait(.5)
+assert(plot:GetAttribute("SupportRevision")==revision+1 and plot:GetAttribute("SolverVerified"))
+assert(not f.Front.SteelBay:FindFirstChild("East") and f.Deck.Deck:FindFirstChild("Vacant_se"))
+assert(f:GetAttribute("GroundedPostCount")==3 and f:GetAttribute("HasGroundPath"))
+assert(f:GetAttribute("PostCapacityWU")==96 and f:GetAttribute("PeakUtilization")==q.peak)
+assert(f:GetAttribute("ReactionWU_sw")==12 and f:GetAttribute("ReactionWU_ne")==12)
+assert((f:GetAttribute("ReactionWU_nw") or 0)==0 and not f:GetAttribute("ReactionWU_se"))
+assert(plot.Foundation:GetAttribute("TransferredWU")==24 and p:GetAttribute("Cash")==cash)
+assert(plot:GetAttribute("FirstBrokenPost")==result.componentId)
+return "PASS T04 SW + NE 12 each, 24 WU grounded, one revision, unchanged cash"

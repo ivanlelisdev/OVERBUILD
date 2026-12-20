@@ -2,13 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041h Passed**
+**Phase 041 · Active · 041i Passed**
+
+Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, security-review, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from remote 041h at 11af7f5.
+
+[041i place](../studio/041i-first-post.rbxlx) adds Inspect → Remove with corner review, cancellation and server confirmation. Timed wear also removes an exhausted post. [Tests and Studio evidence](visual-prototypes/041i/README.md) cover both paths. On the centered 24 WU generator, T04 kept three contacts and 12 WU on each surviving diagonal endpoint. Forecast and actual peak were 37.5%. One confirmation revision, no cash change, no collapse. Stale and replay checks, column replacement, 038a-safe and 041h passed. Saved lighting unchanged. Solo only, without multiplayer or cascade verification.
+
+**Next · S08 · Planned** — Verify first-break audio priority in a separate run before 041j.
+
+### 041h · Passed
 
 Solo, one worker and zero subagents. Skills used were test-driven-development, verification-before-completion, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from verified remote 041g at e7ef5e5.
 
 [041h place](../studio/041h-lean.rbxlx) publishes signed residual moment and tilts the overloaded section around the loaded shoes. [Studio evidence and test steps](visual-prototypes/041h/README.md) cover the [client assertions](../tests/041h-lean.client.luau) and [server fixture](../tests/041h-moment.server.luau). Baseline had no lean. Mirrored 32 WU-cell pushes conserved 48 WU and shifted the upper deck ±0.550 studs at 3°. Safe, 95% and restored poses remained upright. Live generator shifts reversed the lean and 041g passed. Saved lighting unchanged. Client visuals diverge from upright collision during tilt. Full-height cost and multiplayer remain unmeasured.
-
-**Next · 041i · Planned** — Verify redundant paths and activate confirmed support removal in a separate run.
 
 ### 041g · Passed
 
