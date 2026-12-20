@@ -2,7 +2,27 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Passed · 041m Passed**
+**Phase 042 · Active · 042a–042c Passed**
+
+Solo, one worker and zero subagents. The user authorized sequential children in this run through 042c. Started from 041m at 6acd197. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. [Cumulative place](../studio/042-collapse.rbxlx) retains the design and records up to 25 recent drop groups per plot. All checks below used disposable solo Studio sessions beginning with 022-foundation on Client.
+
+### 042a · Passed
+
+[T05 server](../tests/042a-t05.server.luau) after an office and a residence. Removing the last column originally left 22 WU. Ancestry changes now refresh verified support paths and completed rent periods settle before graph changes. One support retained four residents. Losing it dropped load to zero and cleared occupancy once. A repeat solve and 10.6 seconds left cash at 480 and plot-2 revision and descendant count unchanged. Reduced motion suppressed the visual drop while the server recorded one group. [Before](visual-prototypes/042/before.jpg), [after](visual-prototypes/042/after.jpg) and [gameplay](visual-prototypes/042/gameplay.jpg). Saved Lighting XML matched 041m despite possible viewport migration to Voxel.
+
+### 042b · Passed
+
+For both motion tests build two standard offices. Run the client observer before and after the server fixture. [Stack](../tests/042b-stack.server.luau) and [observer](../tests/042b-observe.client.luau) verified two vertical drops, f2 then f1. Seed 7919, ticks 8988779454 and 8988779458, 0.716 s apart. The client uses recorded time, anchored noninteractive slabs and no damage commands. Simultaneous loss produced one two-slab event in 042c. [Stack clip](visual-prototypes/042/stack.mp4).
+
+### 042c · Passed
+
+[Mirror](../tests/042c-mirror.server.luau) and [observer](../tests/042c-observe.client.luau) with matching signs +1 and -1 in fresh sessions. The last loaded moment selects the weak edge. Intermediate same-frame corner states are excluded so symmetric cuts stay vertical. Moments +10 and −10 WU-cells produced pivots X −28 and −44. The client sampled upper slab travel +4.34 and −4.73 studs while maintaining 10 studs between slabs. [East](visual-prototypes/042/east.mp4) and [west](visual-prototypes/042/west.mp4). The 041m T11 and 041k cascade regressions passed.
+
+The adjacent plot was unoccupied. Clips show cosmetic slabs. Multiplayer agreement, gap recovery and frame-rate determinism remain unverified. Parent 042 requires all children through 042i.
+
+**Next · 042d · Planned** — Verify midsection separation and continued use of the lower structure.
+
+### 041 · Passed · 041m Passed
 
 Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from 041l at ac41c71. All children 041a through 041m have passed per the workspace handoffs.
 
@@ -13,8 +33,6 @@ Solo, one worker and zero subagents. Used test-driven-development, verification-
 For the [live test](../tests/041m-live.server.luau), run 022 on Client and commit two standard offices at 120 each. Zeroing the four upper post health values on Server left 10 WU and only the lower office visible. Cash rose from 492 to 504. The [owner touch test](../tests/041m-owner.client.luau) read FLOOR 2 BAY LOST and opened floor 2. Restoring health cleared the label and restored 20 WU. The 041k cascade and 041h mirrored lean regression passed.
 
 [Before](visual-prototypes/041m/before.jpg), [after](visual-prototypes/041m/after.jpg), [gameplay](visual-prototypes/041m/gameplay.jpg) and [inspection](visual-prototypes/041m/inspect.jpg) use the Studio viewport. Saved Lighting XML matched 041l despite possible Compatibility-to-Voxel migration. The live builder has one bay per level. Side-by-side bays were verified in the server fixture. No multiplayer or human playtest.
-
-**Next · 042a · Planned** — Verify T05 foundation loss in a separate run.
 
 ### 041l · Passed
 
