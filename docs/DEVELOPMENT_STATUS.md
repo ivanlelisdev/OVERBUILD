@@ -2,7 +2,27 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 042 · Active · 042a–042f Passed**
+**Phase 042 · Passed · 042a–042i Passed**
+
+Solo, one worker and zero subagents. The user authorized sequential children 042g through 042i in one run. Started from b909386. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Consulted computer-use before finding the native StudioTestService route. [Cumulative place](../studio/042-gate.rbxlx) and [gate fixtures, reproduction steps and evidence](visual-prototypes/042i/README.md).
+
+### 042g · Passed
+
+[Six-floor build](../tests/042g-build.client.luau) and [settlement](../tests/042g-income.server.luau). Cutting floor 4 originally published two occupancy changes. The server now closes affected homes in one batch after settling prior income. Residents went from 12 to 4 once. The owner kept 48 and earned 12 from the remaining office and 8 from retail, ending at 68 even after a repeated solve. [Before](visual-prototypes/042i/before.jpg), [after](visual-prototypes/042i/after.jpg), [gameplay](visual-prototypes/042i/gameplay.jpg).
+
+### 042h · Passed
+
+[Studio session](../tests/042h-session.server.luau) and [observer](../tests/042h-observer.client.luau) matched the same four failed posts and sole survivor f1 on the owner, second client and late joiner. The first setup timed out before spawn. Waiting for entrance proximity passed twice, including the final build. The server publishes sorted failures and survivors in drop events and a complete replicated snapshot. Restoring the 042d cut cleared failures and returned all four floors.
+
+### 042i · Passed
+
+T01–T11 and T15–T16 passed in Studio. T06 now samples the initial resistance before wear. [Hazards](../tests/042i-hazards.server.luau) used synthetic moment curves, reducing both peaks from 15 to 13.5 WU. [Quality](../tests/042i-quality.client.luau) retained 32 WU with the six-cash precision reward. [Client rate](../tests/042i-rate.client.luau) and [server tick](../tests/042i-tick.server.luau) exposed wall time in the tick field. Separate simulation steps now yield identical step 6, seed 7919 and component IDs at 59.88 and 19.76 FPS.
+
+Saved Lighting XML matched 042f. Studio may migrate Compatibility to Voxel in the viewport. The slower frame rate used synthetic client load on the same desktop. Live weather, forced network gaps and physical device tests remain unverified.
+
+**Next · 043 · Planned** — Render bounded debris and check the break point with two clients.
+
+### 042a–042f · Passed
 
 Solo, one worker and zero subagents. The user authorized sequential children 042d through 042f in this run. Started from 04091a2. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. [Cumulative place](../studio/042-local-loss.rbxlx). All checks used disposable solo Studio sessions beginning with 022-foundation on Client.
 
@@ -19,8 +39,6 @@ Server inventory membership follows verified grounding. Floor management filters
 [Six offices](../tests/042f-build.client.luau) on plot-1 faced a [four-floor witness](../tests/042f-neighbor.server.luau) on plot-2. Arm the [client observer](../tests/042f-cross.client.luau), run the [server impact](../tests/042f-impact.server.luau), then rerun the observer. Slabs were already noninteractive but cast shadows. Shadow casting is now disabled before parenting. A visible slab center crossed 15.08 studs inside the neighboring deck. All six slabs shared one eastward event. No server debris or neighbor events appeared and 4,446 monitored signals recorded zero changes. The 042c east case passed. [Before](visual-prototypes/042f/neighbor-before.jpg), [after](visual-prototypes/042f/neighbor-after.jpg) and [crossing clip](visual-prototypes/042f/crossing.mp4).
 
 The neighboring structure was a stationary clone on an unoccupied plot. Live multiplayer behavior remains unverified. Saved Lighting XML matched 042c despite possible Compatibility-to-Voxel viewport migration. Parent 042 remains active through 042i.
-
-**Next · 042g · Planned** — Verify settlement of affected income and occupancy while preserving unaffected balances.
 
 ### 042a–042c · Passed
 
