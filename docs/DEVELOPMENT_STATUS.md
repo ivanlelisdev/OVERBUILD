@@ -2,7 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041k Passed**
+**Phase 041 · Active · 041l Passed**
+
+Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from 041k at 92dc5c8.
+
+[041l place](../studio/041l-rescue.rbxlx) shows whether wear stops or continues under a temporary brace. A baseline request returned STALE during live wear. The client retries once on a newer revision while the same grounded bay remains selected and visible. Server checks remain unchanged.
+
+T09 in solo Studio passed. For each fresh 022-foundation and 038a-safe session, arm the [client touch test](../tests/041l-rescue.client.luau), run the [server fixture](../tests/041l-rescue.server.luau) and run the client test again. SE failed and SW took 24 WU. With late false, the brace held health at 0.51787 for the two-second check, with 81.2% utilization and 48 WU transferred. After natural expiry health fell to 0.51336. With late true, health 0.25662 left utilization at 104.1%. The initial seven-second observation ended before failure. A fresh run confirmed SW broke during the active brace and retained the SE first-break ID. Both panel assertions and the unbraced 041k cascade passed.
+
+[Before](visual-prototypes/041l/before.jpg), [early](visual-prototypes/041l/after.jpg), [gameplay](visual-prototypes/041l/gameplay.jpg) and [late](visual-prototypes/041l/late.jpg) show the inspection panel. Saved Lighting XML matched 041k. Studio may migrate Compatibility to Voxel in the viewport. Multiplayer latency and forced retry coverage remain unverified.
+
+**Next · 041m · Planned** — Check T11 local failure and owner identification in a separate run.
+
+### 041k · Passed
 
 Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from 041j at bab4faa.
 
@@ -11,8 +23,6 @@ Solo, one worker and zero subagents. Used test-driven-development, verification-
 In separate solo Studio sessions run 022-foundation and 038a-safe on Client, then the [propagation test](../tests/041k-propagation.server.luau) on Server with cascade false and true. Both started at 48 WU and lost the lower SE post to overload. SW and NE took 24 WU each. As expected, healthy supports held for three seconds with power 2. At 0.1 starting health both wore through together, NW took 48 WU and failed, and both floors lost grounding. Counts went 4 → 3 → 1 → 0. The first failure ID persisted. Client saw zero power and SetGeneratorEnabled returned DISCONNECTED. 041j shared redistribution and 031 generator controls passed.
 
 [Before](visual-prototypes/041k/before.jpg), [after](visual-prototypes/041k/after.jpg) and [gameplay](visual-prototypes/041k/gameplay.jpg) show the cascade in Studio. Saved Lighting XML matched 041j despite possible Compatibility-to-Voxel migration in the viewport. Detached geometry remains in place. Multiplayer and detached rent and occupancy were not exercised.
-
-**Next · 041l · Planned** — Verify T09 brace rescue in a separate run.
 
 ### 041j · Passed
 
