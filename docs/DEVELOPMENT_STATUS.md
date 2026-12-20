@@ -2,15 +2,25 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**046 · Passed · 046a · Passed**
+**047 · Passed · 047a · Passed · 048 · Passed · 049 · Passed · 050 · Passed**
+
+Started from 046a at 37655a9. One worker, zero subagents, sequential exception authorized. Skills used were test-driven-development, verification-before-completion, rbx-server-authority and rbx-unit-test. [Combined recovery place](../studio/050-recovery.rbxlx) updates CommitFloor, ExplorationHUD and AssignPlots.
+
+- 047 and 047a. Fresh solo Studio 022 and 042d-build followed by [pre-break check](../tests/047a-design.server.luau). Server ReadBlueprint returned independent grid, support and use records before zeroing floor 3 posts. Floors 3 and 4 stayed in the design while only floors 1 and 2 operated. Expected and observed 34 WU transferred, zero residents and one power.
+- 048. [Salvage test](../tests/048-salvage.client.luau) rejected a supplied amount and paid 60 once for two losses. Retry paid zero. Provisional rate is 25% of net paid floor price rounded down.
+- 049 and 050. [Report and restore test](../tests/050-section.client.luau) matched the first server failure ID and replacement advice. Quoting intact floor 2 and unsupported floor 4 failed. Stale and duplicate restores failed. Paying the quoted 120 for floor 3 returned four residents and three operating levels with four models and unchanged floor 2 identity. Repeating the floor 3 loss earned only 30. [Before rebuilding](visual-prototypes/050/cut.jpg) · [After rebuilding](visual-prototypes/050/rebuilt.jpg) · [Gameplay](visual-prototypes/050/restored.jpg).
+
+Recovery is session-only and bottom-up, one disconnected bay per purchase. The server retains the hidden bay and replaces its columns. Tests used direct remotes and a forced post cut. Physical button input, narrow screens, multiplayer, rebuilding over a failed foundation and persistent reload remain unverified. Studio migrated lighting in memory only.
+
+**Next · 050a · Planned** — Run T12 on a session fixture pending authorization.
+
+### 046 · Passed · 046a · Passed
 
 Solo from S12 d52c1f3, one worker and zero subagents. Sequential exception authorized. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority.
 
 [046](../studio/046-emergency.rbxlx) adds a persistent forecast and evacuation button with server-assigned landing and velocity reset. Solo Studio 022, 038a-safe and 045-build then [client check](../tests/046-escape.client.luau) armed asynchronously before quake 4501. The first synchronous observer timed out waiting for the server command. Replay after resetting SE health saw QUAKE at health 1, rejected foreign arguments and immediate retry, and landed 2.50 studs from ScaleSpawn. Separate 045-quake matched 34.8 WU and 0.992908 health. [Idle](visual-prototypes/046/before.jpg) · [Warning](visual-prototypes/046/warning.jpg) · [Gameplay](visual-prototypes/046/gameplay.jpg). Tested remote directly from spawn vicinity. Button activation, seated evacuation (rejected), multiplayer and other screen sizes remain unchecked. Studio migrated lighting in memory only.
 
 [046a](../studio/046a-protection.rbxlx) adds server-only RunScheduledGust and RunScheduledQuake. After 022 and 038a-safe the [server trial](../tests/046a-protection.server.luau) rejected both before CompleteOnboarding and accepted quake after it. Fresh protected 038a-risk rejected unquoted and stale requests and confirmed 18 WU with one debit on retry. Protection defaults on each session. No automatic scheduler or onboarding caller yet. Existing RunGust and RunQuake bypass protection for manual server trials only.
-
-**Next · 047 · Planned** — Snapshot the blueprint pending authorization.
 
 ### S12 · Passed
 
