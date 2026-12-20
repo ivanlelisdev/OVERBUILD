@@ -2,7 +2,17 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 044 · Passed · S11 Passed**
+**Phase 045 · Passed**
+
+Solo, one worker and zero subagents. Started from S11 at e3b848d. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. [Quake place](../studio/045-quake.rbxlx) applies signed mass moments at each cut every 0.2 s after a one-second forecast. The footing upgrade includes a 30% acceleration damper. Overloaded foundation columns take damage during quakes.
+
+T08 in solo Studio Play used fresh 022 and 038a-safe sessions, [four generators](../tests/045-build.client.luau) and the [server trial](../tests/045-quake.server.luau), repeated with the [upgrade](../tests/045-upgrade.client.luau). Seed 4501 at 0.12 g east then west reversed reactions. Expected and observed peak socket demand was 34.8 WU on starter and 31.56 WU reinforced. Starter SE health fell to 0.992908. All upgraded columns retained 1. Both returned to 24 WU per tested socket with 96 WU transferred. Overlapping gusts were rejected.
+
+T07 repeated 044-gust before and after 044-brace on two generators. East and west matched 17 WU exposed and 15.5 WU braced, returning to 12 WU. [Before](visual-prototypes/045/before.jpg) · [Forecast](visual-prototypes/045/forecast.jpg) · [East peak](visual-prototypes/045/peak.jpg) · [Gameplay reversal](visual-prototypes/045/gameplay.jpg). Saved Lighting XML matches S11 despite the Studio Compatibility-to-Voxel caveat. Trials cover a single vertical stack and server-triggered events. Automatic weather remains off. Multiplayer and foundation failure at zero health remain untested in 045.
+
+**Next · S12 · Planned** — Verify a distinct quake warning before rumble and an intelligible action cue.
+
+### 044 · Passed · S11 Passed
 
 Solo, one worker and zero subagents. Started from 042i at 2925ad7. User authorized one sequential run in V2 order. Used test-driven-development, verification-before-completion, rbx-unit-test, rbx-server-authority and computer-use. [Verification, fixtures and listening logs](visual-prototypes/043/README.md) · [Audio register](pre-production/S02-audio-asset-register.md).
 
@@ -25,8 +35,6 @@ Solo, one worker and zero subagents. Started from 042i at 2925ad7. User authoriz
 ### S11 · Passed
 
 [Cumulative wind audio place](../studio/S11-wind.rbxlx) follows the owner’s push. Stereo dominance reversed and calm restored ambient gain. Saved lighting matched 042i despite Studio viewport migration. Published asset permissions, physical devices and production mix budgets remain unverified.
-
-**Next · 045 · Planned** — Test a quake against reinforced and weak foundations.
 
 ### 042 · Passed · 042a–042i Passed
 
