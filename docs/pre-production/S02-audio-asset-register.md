@@ -1,6 +1,6 @@
 # S02 · Audio asset register
 
-**S05 · Five Creator Store references verified in solo Studio.** The other eight cues remain blocked. The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
+**S08 · Five Creator Store recordings cover seven registered cues in solo Studio.** The other six cues remain blocked. The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
 
 ## Cue inventory
 
@@ -16,11 +16,11 @@ Each row reserves a cue ID. **Blocked** means exclude the clip from the build an
 | music.construction-motif | Unassigned | No recording | Blocked | None | Pending loop | Silence, retain independent effects and warnings |
 | structure.strain | Unassigned | No recording | Blocked | None | One-shot | Mark stressed joint and direction, caption severity |
 | structure.crack | Unassigned | No recording | Blocked | None | One-shot | Show damage band and affected support |
-| structure.first-break | Unassigned | No recording | Blocked | None | One-shot | Mark failed joint, caption cause and side |
+| structure.first-break | ProSoundEffects | [Heavy Clunking Hits 1](https://create.roblox.com/store/asset/9116673678) | [S05 source](../visual-prototypes/S05/README.md), [S08 local](../visual-prototypes/S08/README.md) | 2024-11-04T21:58:05.007Z | One-shot 0–460 ms at 0.65× | Show failed floor, corner and cause |
 | structure.impact | Unassigned | No recording | Blocked | None | One-shot | Show contact at the impact site |
 | structure.rumble | Unassigned | No recording | Blocked | None | Pending loop | Show extent of collapse without extra camera shake |
 | structure.settling-tail | Unassigned | No recording | Blocked | None | One-shot | Show settled debris and affected area |
-| warning.owner-emergency | Unassigned | No recording | Blocked | None | One-shot | Keep direction, location, severity and action visible |
+| warning.owner-emergency | ProSoundEffects | [Ratchet Wrench 5](https://create.roblox.com/store/asset/9118046636) | [S04 source](../visual-prototypes/S04/README.md), [S08 local](../visual-prototypes/S08/README.md) | 2024-11-04T23:49:27.423Z | One-shot 40–380 ms at 0.45× | Post lost · Inspect |
 
 The preview ghost, recurring rent and replayed receipts stay silent by design. Cancelling a lift ends its motor without a seating cue. An accidental collapse never substitutes the construction motif for a warning.
 

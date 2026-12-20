@@ -2,13 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041i Passed**
+**Phase 041 · Active · S08 Passed**
+
+Solo, one worker and zero subagents. Used computer-use, test-driven-development, verification-before-completion, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from remote 041i at 87e0eda.
+
+[S08 place](../studio/S08-priority.rbxlx) gives the first broken post one spatial strike and one owner alarm, with one second of machinery attenuation and a five-second location and cause notice. [Playback log and tests](visual-prototypes/S08/README.md) record the stereo capture and [registered sources](pre-production/S02-audio-asset-register.md). After 022 and 035g-setup, confirmed removal sounded over the crane. Ten alternating cracks and a confirmation replay caused no restart. Muting Warnings kept the caption and full machinery gain. S03, S07 and 041i regressions passed. Saved lighting unchanged. Published access and multiplayer remain unverified.
+
+**Next · 041j · Planned** — Verify load redistribution and T10 in a separate run.
+
+### 041i · Passed
 
 Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, security-review, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from remote 041h at 11af7f5.
 
 [041i place](../studio/041i-first-post.rbxlx) adds Inspect → Remove with corner review, cancellation and server confirmation. Timed wear also removes an exhausted post. [Tests and Studio evidence](visual-prototypes/041i/README.md) cover both paths. On the centered 24 WU generator, T04 kept three contacts and 12 WU on each surviving diagonal endpoint. Forecast and actual peak were 37.5%. One confirmation revision, no cash change, no collapse. Stale and replay checks, column replacement, 038a-safe and 041h passed. Saved lighting unchanged. Solo only, without multiplayer or cascade verification.
-
-**Next · S08 · Planned** — Verify first-break audio priority in a separate run before 041j.
 
 ### 041h · Passed
 
