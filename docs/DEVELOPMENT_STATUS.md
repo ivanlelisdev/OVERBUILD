@@ -2,7 +2,15 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041g Passed**
+**Phase 041 · Active · 041h Passed**
+
+Solo, one worker and zero subagents. Skills used were test-driven-development, verification-before-completion, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from verified remote 041g at e7ef5e5.
+
+[041h place](../studio/041h-lean.rbxlx) publishes signed residual moment and tilts the overloaded section around the loaded shoes. [Studio evidence and test steps](visual-prototypes/041h/README.md) cover the [client assertions](../tests/041h-lean.client.luau) and [server fixture](../tests/041h-moment.server.luau). Baseline had no lean. Mirrored 32 WU-cell pushes conserved 48 WU and shifted the upper deck ±0.550 studs at 3°. Safe, 95% and restored poses remained upright. Live generator shifts reversed the lean and 041g passed. Saved lighting unchanged. Client visuals diverge from upright collision during tilt. Full-height cost and multiplayer remain unmeasured.
+
+**Next · 041i · Planned** — Verify redundant paths and activate confirmed support removal in a separate run.
+
+### 041g · Passed
 
 Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-docs-search. Verified origin/master at efab58e contained the self-contained 041f place, setup tests and strain regression.
 
@@ -11,8 +19,6 @@ Solo, one worker and zero subagents. Used test-driven-development, verification-
 Run 022 and 038a-safe on Client in fresh solo Play, then [041g](../tests/041g-vibration.client.luau) and 041f-strain.client. Expected a bounded pulse, no drift and a readable silent warning with zero reduced motion. Baseline lacked the warning. Reopened build measured 0.04259 studs normal camera travel and zero reduced travel with Master muted. Switching during a critical pulse cleared 0.04034 studs to zero. Native GuiService.ReducedMotionEnabled was read-only and false. Tested the shared suppression path via the client opt-out. Native settings interaction and multiplayer remain unverified. The strain regression counted four starts without chatter.
 
 [Stable](visual-prototypes/041g/before.jpg), [southeast](visual-prototypes/041g/after.jpg), [southwest](visual-prototypes/041g/mirrored.jpg) and [gameplay](visual-prototypes/041g/gameplay.jpg) show the muted client. On Server set front east shoe OriginalQuality to 0.375/0.82, then apply that quality to west and restore east to 1. The first version retained the old side. The corrected HUD followed both 82% peaks. Same Studio 0.751.0.7511598 session, 60° FOV, 749 × 388, 14:00 and brightness 3.13515. Saved Lighting XML matched 041f. Comparisons cover current rendering only after the reported Compatibility-to-Voxel migration.
-
-**Next · 041h · Planned** — Show leaning in a separate run.
 
 ### 041f · Passed
 
