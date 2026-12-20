@@ -2,13 +2,21 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**050a · Passed · T12 session fixture**
+**051 · Passed · 052 · Passed · 053 · Blocked**
+
+Started after 050a at 8fdfdc0. One worker, zero subagents. Sequential exception authorized. Used test-driven-development, verification-before-completion, rbx-server-authority, rbx-unit-test, rbx-docs-search and computer-use. [Fixtures, Studio evidence and limitations](visual-prototypes/052/README.md).
+
+[051 construction lift](../studio/051-lift.rbxlx) adds TowerLift and LiftControls. Solo riders exited on F2 or returned unanchored to spawn on evacuation and destination loss. [052 passenger elevator](../studio/052-passenger.rbxlx) adds floor selection, shared boarding and immediate evacuation release in AssignPlots. Two Studio clients reached F2 of three together twice. Solo touch selection and the construction regression passed. The rigs transfer riders through sealed glazing at stops. Walk-through doors, 25-floor travel and physical-device input remain unverified.
+
+Per user confirmation, defer the industrial façade until the required S14–S17 sequence passes. No 053 changes made.
+
+**Next · S14 · Planned** — Score lift travel pending separate authorization.
+
+### 050a · Passed · T12 session fixture
 
 Solo from S13 at bffa181, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test, rbx-server-authority and computer-use. [Studio procedure and results](../tests/050a-T12.md) · [Disposable adapter](../tests/050a-session.edit.luau) · [Retry test](../tests/050a-retry.client.luau). S13 remains the playable place.
 
 Fresh solo Play reloaded the claimed checkpoint with 510 cash and zero due. Retry returned EMPTY. One 120 rebuild restored both generators and 48 WU. The duplicate returned STALE at 390 cash. An unclaimed control paid 30 once. The four-floor 050 regression passed. This fixed session fixture uses JSON between Play runs. Repeat T12 with real persistence at 056–059.
-
-**Next · 051 · Planned** — Operate the construction lift pending authorization.
 
 ### S13 · Passed
 
