@@ -2,7 +2,33 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 042 · Passed · 042a–042i Passed**
+**Phase 044 · Passed · S11 Passed**
+
+Solo, one worker and zero subagents. Started from 042i at 2925ad7. User authorized one sequential run in V2 order. Used test-driven-development, verification-before-completion, rbx-unit-test, rbx-server-authority and computer-use. [Verification, fixtures and listening logs](visual-prototypes/043/README.md) · [Audio register](pre-production/S02-audio-asset-register.md).
+
+### 043 · Passed
+
+[Bounded debris](../studio/043-debris.rbxlx) uses one seeded burst per tower. After synchronizing readiness, both Studio clients observed the same break point and eight noninteractive fragments each. The adjacent witness remained unchanged despite a 15.18-stud slab crossing.
+
+### S09 · Passed
+
+[Collapse playback](../studio/S09-collapse.rbxlx) follows recorded fracture, impact and settling times. Only full tower loss adds the rumble. Foreground stereo peaks were 1179 for a bay and 3068 for the tower. Muted first-break regression passed.
+
+### S10 · Passed
+
+[Island ambience](../studio/S10-island.rbxlx) crossfades three persistent loops. Shore, worksite, interior and return played without duplication. Muting the bus measured zero.
+
+### 044 · Passed
+
+[Wind](../studio/044-wind.rbxlx) forecasts and applies cardinal gusts from the server. Matching east and west trials peaked at 17 WU exposed and 15.5 WU braced, returning to 12 WU. Automatic weather stays off. Exposure assumes one fully exposed bay per level.
+
+### S11 · Passed
+
+[Cumulative wind audio place](../studio/S11-wind.rbxlx) follows the owner’s push. Stereo dominance reversed and calm restored ambient gain. Saved lighting matched 042i despite Studio viewport migration. Published asset permissions, physical devices and production mix budgets remain unverified.
+
+**Next · 045 · Planned** — Test a quake against reinforced and weak foundations.
+
+### 042 · Passed · 042a–042i Passed
 
 Solo, one worker and zero subagents. The user authorized sequential children 042g through 042i in one run. Started from b909386. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Consulted computer-use before finding the native StudioTestService route. [Cumulative place](../studio/042-gate.rbxlx) and [gate fixtures, reproduction steps and evidence](visual-prototypes/042i/README.md).
 
@@ -19,8 +45,6 @@ Solo, one worker and zero subagents. The user authorized sequential children 042
 T01–T11 and T15–T16 passed in Studio. T06 now samples the initial resistance before wear. [Hazards](../tests/042i-hazards.server.luau) used synthetic moment curves, reducing both peaks from 15 to 13.5 WU. [Quality](../tests/042i-quality.client.luau) retained 32 WU with the six-cash precision reward. [Client rate](../tests/042i-rate.client.luau) and [server tick](../tests/042i-tick.server.luau) exposed wall time in the tick field. Separate simulation steps now yield identical step 6, seed 7919 and component IDs at 59.88 and 19.76 FPS.
 
 Saved Lighting XML matched 042f. Studio may migrate Compatibility to Voxel in the viewport. The slower frame rate used synthetic client load on the same desktop. Live weather, forced network gaps and physical device tests remain unverified.
-
-**Next · 043 · Planned** — Render bounded debris and check the break point with two clients.
 
 ### 042a–042f · Passed
 

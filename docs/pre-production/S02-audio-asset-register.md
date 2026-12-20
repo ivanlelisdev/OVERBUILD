@@ -1,6 +1,6 @@
 # S02 · Audio asset register
 
-**S08 · Five Creator Store recordings cover seven registered cues in solo Studio.** The other six cues remain blocked. The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
+**S11 · Studio playback verified for the newly registered collapse, island and wind cues.** The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
 
 ## Cue inventory
 
@@ -17,9 +17,14 @@ Each row reserves a cue ID. **Blocked** means exclude the clip from the build an
 | structure.strain | Unassigned | No recording | Blocked | None | One-shot | Mark stressed joint and direction, caption severity |
 | structure.crack | Unassigned | No recording | Blocked | None | One-shot | Show damage band and affected support |
 | structure.first-break | ProSoundEffects | [Heavy Clunking Hits 1](https://create.roblox.com/store/asset/9116673678) | [S05 source](../visual-prototypes/S05/README.md), [S08 local](../visual-prototypes/S08/README.md) | 2024-11-04T21:58:05.007Z | One-shot 0–460 ms at 0.65× | Show failed floor, corner and cause |
-| structure.impact | Unassigned | No recording | Blocked | None | One-shot | Show contact at the impact site |
-| structure.rumble | Unassigned | No recording | Blocked | None | Pending loop | Show extent of collapse without extra camera shake |
-| structure.settling-tail | Unassigned | No recording | Blocked | None | One-shot | Show settled debris and affected area |
+| structure.fracture | ProSoundEffects | [Rock Cracks 6](https://create.roblox.com/store/asset/9125869504) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-11-05T00:50:10.137Z | One-shot 0–280 ms | Break point and chips |
+| structure.impact | ProSoundEffects | [Heavy Clunking Hits 1](https://create.roblox.com/store/asset/9116673678) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-11-04T21:58:05.007Z | One-shot 0–460 ms | Slab contact |
+| structure.rumble | ProSoundEffects | [Hollow Rumble 1](https://create.roblox.com/store/asset/9112795463) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-10-31T17:54:56.793Z | One-shot 1000–2150 ms | Tower loss HUD |
+| structure.settling-tail | ProSoundEffects | [Metal Click 8](https://create.roblox.com/store/asset/9116544969) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-11-04T21:49:32.287Z | One-shot 0–150 ms | Settling fade |
+| island.shore | ProSoundEffects | [Zuma Beach 4](https://create.roblox.com/store/asset/9119677305) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-11-05T00:19:55.89Z | Loop 0–40200 ms | Visible shoreline |
+| island.worksite | ProSoundEffects | [Oil Refinery Ambience 3](https://create.roblox.com/store/asset/9112840131) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-10-31T17:58:12.103Z | Loop 0–36000 ms | Visible construction |
+| island.interior | ProSoundEffects | [Command Room Tone 2](https://create.roblox.com/store/asset/9125446564) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-11-05T00:45:02.86Z | Loop 0–34600 ms | Enclosed bay |
+| wind.gust | ProSoundEffects | [Desert Wind Whistley Light Gusts 1](https://create.roblox.com/store/asset/9114057104) | [Studio playback only](../visual-prototypes/043/README.md) | 2024-10-31T20:06:29.877Z | Loop 18000–28000 ms | HUD push and strength |
 | warning.owner-emergency | ProSoundEffects | [Ratchet Wrench 5](https://create.roblox.com/store/asset/9118046636) | [S04 source](../visual-prototypes/S04/README.md), [S08 local](../visual-prototypes/S08/README.md) | 2024-11-04T23:49:27.423Z | One-shot 40–380 ms at 0.45× | Post lost · Inspect |
 
 The preview ghost, recurring rent and replayed receipts stay silent by design. Cancelling a lift ends its motor without a seating cue. An accidental collapse never substitutes the construction motif for a warning.
