@@ -14,4 +14,6 @@ The original 045 failed the missing-warning assertion. Seed 4501 on four generat
 
 On two generators 044-gust matched 17 WU east and west. S11-listen timed out on back-to-back gusts. Allowing one second between server trials exposed the calm interval to the client. Both directions passed with gain 0.130 to 0.991 and ambient restoration. No wind code changed.
 
-Desktop recording was deferred because a call window was open and silence was unconfirmed. Action intelligibility still requires a real playback sample.
+## Listening follow-up · Passed
+
+Solo Play at 494da18, default mix, camera near (−28, 5.43, −31.18). Recorded 10.499 s of 24 kHz stereo system output during the four-generator trial. Two distinct metallic taps preceded the low rumble. The ratchet remained clear over it. From first tap the second sounded at 0.433 s, action and rumble started at 1.000 s, rumble gain was 0.018 at onset and released at 1.467 s. Cleanup passed at 2.900 s. The 045 regression reproduced 34.8 WU and SE health 0.992908. WAV kept outside the repository. SHA-256 1813576FB9B9E9DC0B20E63478AA809C0252D01A3FEC8EED64A5D8F2F269EBD3.
