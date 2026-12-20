@@ -1,6 +1,6 @@
 # S02 · Audio asset register
 
-**S11 · Studio playback verified for the newly registered collapse, island and wind cues.** The [S01 palette](S01-sonic-palette.md) supplies creative direction. Its D4 → A4 → B4 phrase has no recording or asset ID.
+**S11 · Studio playback verified for the newly registered collapse, island and wind cues.** The [S01 palette](S01-sonic-palette.md) supplies creative direction. S15 now sequences its D4 → A4 → B4 phrase in Studio.
 
 ## Cue inventory
 
@@ -13,7 +13,13 @@ Each row reserves a cue ID. **Blocked** means exclude the clip from the build an
 | crane.stop | ProSoundEffects | [Metal Latches 2](https://create.roblox.com/store/asset/9116728376) | [Cleared in Studio](../visual-prototypes/S04/README.md) | 2024-11-04T22:01:40.85Z | One-shot 0–420 ms | Silent stop, show stationary hook |
 | slab.steel-impact | ProSoundEffects | [Heavy Clunking Hits 1](https://create.roblox.com/store/asset/9116673678) | [Cleared in Studio](../visual-prototypes/S05/README.md) | 2024-11-04T21:58:05.007Z | One-shot 0–340 ms | Silent contact, show seated slab |
 | slab.settle-click | ProSoundEffects | [Metal Click 8](https://create.roblox.com/store/asset/9116544969) | [Cleared in Studio](../visual-prototypes/S05/README.md) | 2024-11-04T21:49:32.287Z | One-shot 0–150 ms | Silent latch, keep placement confirmation |
-| music.construction-motif | Unassigned | No recording | Blocked | None | Pending loop | Silence, retain independent effects and warnings |
+| lift.motor | ProSoundEffects | [Electric Whir](https://create.roblox.com/store/asset/9125699809) | [Studio only](../visual-prototypes/S16/README.md) | 2024-11-05T00:48:06.043Z | 1860–2380 ms | Car movement |
+| lift.door | ProSoundEffects | [Metal Latches 2](https://create.roblox.com/store/asset/9116728376) | [Studio only](../visual-prototypes/S16/README.md) | 2024-11-04T22:01:40.85Z | One-shot 0–420 ms | Visible stop |
+| lift.bell | ProSoundEffects | [Elevator Bell Synth Chimes 11](https://create.roblox.com/store/asset/9114302479) | [Studio only](../visual-prototypes/S16/README.md) | 2024-11-04T20:09:39.11Z | One-shot 0–1050 ms | Landing and release |
+| music.construction-motif | OVERBUILD score, ProSoundEffects sample | [Music Box Swan Lake Single Notes 1](https://create.roblox.com/store/asset/9117040377) | [Studio only](../visual-prototypes/S16/README.md) | 2024-11-04T22:22:26.307Z | Single strike from 109 ms, score 0–9600 ms | Silent build, retain warnings |
+| music.mallet | ProSoundEffects | [Aluminum Pipe Rubber Mallet Hits Hollow 5](https://create.roblox.com/store/asset/9113100200) | [Studio only](../visual-prototypes/S16/README.md) | 2024-10-31T18:19:10.317Z | One-shot, 240 ms gate | Silent beat |
+| music.tap | ProSoundEffects | [Metal Click 8](https://create.roblox.com/store/asset/9116544969) | [Studio only](../visual-prototypes/S16/README.md) | 2024-11-04T21:49:32.287Z | One-shot, 130 ms gate | Silent beat |
+| music.tension | OVERBUILD score, ProSoundEffects sample | [Music Box Swan Lake Single Notes 1](https://create.roblox.com/store/asset/9117040377) | [Studio only](../visual-prototypes/S16/README.md) | 2024-11-04T22:22:26.307Z | Single strike from 109 ms, score 0–9600 ms | Stability label and inspection |
 | structure.strain | Unassigned | No recording | Blocked | None | One-shot | Mark stressed joint and direction, caption severity |
 | structure.crack | Unassigned | No recording | Blocked | None | One-shot | Show damage band and affected support |
 | structure.first-break | ProSoundEffects | [Heavy Clunking Hits 1](https://create.roblox.com/store/asset/9116673678) | [S05 source](../visual-prototypes/S05/README.md), [S08 local](../visual-prototypes/S08/README.md) | 2024-11-04T21:58:05.007Z | One-shot 0–460 ms at 0.65× | Show failed floor, corner and cause |
