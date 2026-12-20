@@ -2,7 +2,21 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041l Passed**
+**Phase 041 · Passed · 041m Passed**
+
+Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from 041l at ac41c71. All children 041a through 041m have passed per the workspace handoffs.
+
+[041m place](../studio/041m-local.rbxlx) hides disconnected parts and disables collision, touch and queries after a verified solve. The server retains the hierarchy for restoration and reports the lowest disconnected floor. The HUD and Inspect identify the loss. Baseline left the upper steel frame visible. Reading the floor from the client on a plot revision also missed the label until another refresh.
+
+[T11](../tests/041m-t11.server.luau) passed in solo Studio. Two independently supported upper offices use the live graph, geometry and rent functions. Cutting west left east and the deck intact. Income went from 24 to 12, repeat settlement paid zero, the next period paid 12 and restoration returned 24.
+
+For the [live test](../tests/041m-live.server.luau), run 022 on Client and commit two standard offices at 120 each. Zeroing the four upper post health values on Server left 10 WU and only the lower office visible. Cash rose from 492 to 504. The [owner touch test](../tests/041m-owner.client.luau) read FLOOR 2 BAY LOST and opened floor 2. Restoring health cleared the label and restored 20 WU. The 041k cascade and 041h mirrored lean regression passed.
+
+[Before](visual-prototypes/041m/before.jpg), [after](visual-prototypes/041m/after.jpg), [gameplay](visual-prototypes/041m/gameplay.jpg) and [inspection](visual-prototypes/041m/inspect.jpg) use the Studio viewport. Saved Lighting XML matched 041l despite possible Compatibility-to-Voxel migration. The live builder has one bay per level. Side-by-side bays were verified in the server fixture. No multiplayer or human playtest.
+
+**Next · 042a · Planned** — Verify T05 foundation loss in a separate run.
+
+### 041l · Passed
 
 Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from 041k at 92dc5c8.
 
@@ -11,8 +25,6 @@ Solo, one worker and zero subagents. Used test-driven-development, verification-
 T09 in solo Studio passed. For each fresh 022-foundation and 038a-safe session, arm the [client touch test](../tests/041l-rescue.client.luau), run the [server fixture](../tests/041l-rescue.server.luau) and run the client test again. SE failed and SW took 24 WU. With late false, the brace held health at 0.51787 for the two-second check, with 81.2% utilization and 48 WU transferred. After natural expiry health fell to 0.51336. With late true, health 0.25662 left utilization at 104.1%. The initial seven-second observation ended before failure. A fresh run confirmed SW broke during the active brace and retained the SE first-break ID. Both panel assertions and the unbraced 041k cascade passed.
 
 [Before](visual-prototypes/041l/before.jpg), [early](visual-prototypes/041l/after.jpg), [gameplay](visual-prototypes/041l/gameplay.jpg) and [late](visual-prototypes/041l/late.jpg) show the inspection panel. Saved Lighting XML matched 041k. Studio may migrate Compatibility to Voxel in the viewport. Multiplayer latency and forced retry coverage remain unverified.
-
-**Next · 041m · Planned** — Check T11 local failure and owner identification in a separate run.
 
 ### 041k · Passed
 
