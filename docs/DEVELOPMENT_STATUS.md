@@ -2,7 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041f Passed**
+**Phase 041 · Active · 041g Passed**
+
+Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-docs-search. Verified origin/master at efab58e contained the self-contained 041f place, setup tests and strain regression.
+
+[041g place](../studio/041g-vibration.rbxlx) adds a 0.42 s decaying camera pulse on rising 041f warnings. The HUD shows floor, side, severity and Inspect even when muted. Roblox Reduce Motion or the local ReduceMotion player attribute suppresses the pulse, including during playback. No solver edits.
+
+Run 022 and 038a-safe on Client in fresh solo Play, then [041g](../tests/041g-vibration.client.luau) and 041f-strain.client. Expected a bounded pulse, no drift and a readable silent warning with zero reduced motion. Baseline lacked the warning. Reopened build measured 0.04259 studs normal camera travel and zero reduced travel with Master muted. Switching during a critical pulse cleared 0.04034 studs to zero. Native GuiService.ReducedMotionEnabled was read-only and false. Tested the shared suppression path via the client opt-out. Native settings interaction and multiplayer remain unverified. The strain regression counted four starts without chatter.
+
+[Stable](visual-prototypes/041g/before.jpg), [southeast](visual-prototypes/041g/after.jpg), [southwest](visual-prototypes/041g/mirrored.jpg) and [gameplay](visual-prototypes/041g/gameplay.jpg) show the muted client. On Server set front east shoe OriginalQuality to 0.375/0.82, then apply that quality to west and restore east to 1. The first version retained the old side. The corrected HUD followed both 82% peaks. Same Studio 0.751.0.7511598 session, 60° FOV, 749 × 388, 14:00 and brightness 3.13515. Saved Lighting XML matched 041f. Comparisons cover current rendering only after the reported Compatibility-to-Voxel migration.
+
+**Next · 041h · Planned** — Show leaning in a separate run.
+
+### 041f · Passed
 
 Solo, one worker and zero subagents. Skills used were computer-use, test-driven-development, verification-before-completion, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from locally passed S07. Earlier local intermediate files remain separate.
 
@@ -11,8 +23,6 @@ Solo, one worker and zero subagents. Skills used were computer-use, test-driven-
 Fresh solo Play ran 022 and 038a-safe followed by the [client test](../tests/041f-strain.client.luau). Baseline produced zero starts at 80%. Updated test counted exactly four starts including a single multi-band jump and no chatter. [Server fixture](../tests/041f-strain.server.luau) drove front east then west at 82%, 79%, 81%, 37.5% each. Expect one start per side. Four consecutive cycles added eight starts. S07 material regression played and stopped all four events.
 
 First 24 kHz stereo loopback captured two distinct metallic warnings. The actual gameplay camera at (−28,3.50,−31.2) faced +Z. East was centered at 3.2 s and west right-dominant at 4.4 s (left/right sample norms 35718/35717 and 2992/39475 over 200 ms). Later loopbacks were silent, including the fixed midpoint attempt. A temporary AudioAnalyzer on the OverbuildStrain listener independently measured two peaks of 0.0352 and 0.0581 on replay. Repeat system output, mirrored midpoint balance and multiplayer remain unverified. Saved Lighting XML matches S07 despite the previously reported Compatibility-to-Voxel migration.
-
-**Next · 041g · Planned** — Add vibration with a reduced-motion warning in a separate run.
 
 ### 041a · Passed
 
