@@ -2,15 +2,21 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 045 · Passed**
+**Phase S12 · Awaiting Studio**
+
+Solo, one worker and zero subagents from 045 at 0d7ceb8. Used test-driven-development, verification-before-completion, rbx-unit-test, rbx-server-authority and computer-use. [S12 place](../studio/S12-quake.rbxlx) adds two forecast taps and a protected action cue over acceleration-driven rumble. [Listening fixture and event log](visual-prototypes/S12/README.md) · [Asset register](pre-production/S02-audio-asset-register.md).
+
+Solo Studio measured 1.000 s warning lead and action peak 0.174 versus rumble 0.007 during overlap. Muted HUD, 045 weak footing and S11 spaced gusts passed. Back-to-back wind observer timing remains a limitation. Saved lighting unchanged. Desktop recording was deferred because a call window was open and silence was unconfirmed. Action intelligibility still requires a real playback sample.
+
+**Next** — Capture and listen to the S12 trial with other desktop audio silent before advancing.
+
+### 045 · Passed
 
 Solo, one worker and zero subagents. Started from S11 at e3b848d. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. [Quake place](../studio/045-quake.rbxlx) applies signed mass moments at each cut every 0.2 s after a one-second forecast. The footing upgrade includes a 30% acceleration damper. Overloaded foundation columns take damage during quakes.
 
 T08 in solo Studio Play used fresh 022 and 038a-safe sessions, [four generators](../tests/045-build.client.luau) and the [server trial](../tests/045-quake.server.luau), repeated with the [upgrade](../tests/045-upgrade.client.luau). Seed 4501 at 0.12 g east then west reversed reactions. Expected and observed peak socket demand was 34.8 WU on starter and 31.56 WU reinforced. Starter SE health fell to 0.992908. All upgraded columns retained 1. Both returned to 24 WU per tested socket with 96 WU transferred. Overlapping gusts were rejected.
 
 T07 repeated 044-gust before and after 044-brace on two generators. East and west matched 17 WU exposed and 15.5 WU braced, returning to 12 WU. [Before](visual-prototypes/045/before.jpg) · [Forecast](visual-prototypes/045/forecast.jpg) · [East peak](visual-prototypes/045/peak.jpg) · [Gameplay reversal](visual-prototypes/045/gameplay.jpg). Saved Lighting XML matches S11 despite the Studio Compatibility-to-Voxel caveat. Trials cover a single vertical stack and server-triggered events. Automatic weather remains off. Multiplayer and foundation failure at zero health remain untested in 045.
-
-**Next · S12 · Planned** — Verify a distinct quake warning before rumble and an intelligible action cue.
 
 ### 044 · Passed · S11 Passed
 
