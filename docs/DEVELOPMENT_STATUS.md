@@ -2,13 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**S13 · Passed**
+**050a · Passed · T12 session fixture**
+
+Solo from S13 at bffa181, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test, rbx-server-authority and computer-use. [Studio procedure and results](../tests/050a-T12.md) · [Disposable adapter](../tests/050a-session.edit.luau) · [Retry test](../tests/050a-retry.client.luau). S13 remains the playable place.
+
+Fresh solo Play reloaded the claimed checkpoint with 510 cash and zero due. Retry returned EMPTY. One 120 rebuild restored both generators and 48 WU. The duplicate returned STALE at 390 cash. An unclaimed control paid 30 once. The four-floor 050 regression passed. This fixed session fixture uses JSON between Play runs. Repeat T12 with real persistence at 056–059.
+
+**Next · 051 · Planned** — Operate the construction lift pending authorization.
+
+### S13 · Passed
 
 Solo from 050 at 1f372aa, one worker and zero subagents. Used rbx-server-authority, rbx-unit-test, test-driven-development, verification-before-completion and computer-use. [S13 place](../studio/S13-recovery.rbxlx) adds owner-only recovery receipts in CommitFloor and sequence filtering in ExplorationHUD. [Listening fixture and event log](visual-prototypes/S13/README.md) · [Audio register](pre-production/S02-audio-asset-register.md).
 
 Solo Studio playback confirmed one bright click for +30 and one low impact for a 120 rebuild. Retries and replayed receipts added no starts. Cash moved from 480 to 390. Muted Effects passed 048 and 050. Lighting XML matches 050. Published audio permissions, multiplayer and reload remain unverified.
-
-**Next · 050a · Planned** — Run T12 on a session fixture after authorization. The S13 prerequisite is satisfied.
 
 **047 · Passed · 047a · Passed · 048 · Passed · 049 · Passed · 050 · Passed**
 
