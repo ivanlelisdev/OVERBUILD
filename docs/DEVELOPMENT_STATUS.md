@@ -2,7 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041j Passed**
+**Phase 041 · Active · 041k Passed**
+
+Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from 041j at bab4faa.
+
+[041k place](../studio/041k-propagation.rbxlx) uses the existing fixed-step wear and redistribution loop. Baseline lost all ground paths yet still supplied two power units. After a verified solve the server shuts down detached generators and closes detached residences. Detached floors cannot restart or earn rent. Design and mass remain intact.
+
+In separate solo Studio sessions run 022-foundation and 038a-safe on Client, then the [propagation test](../tests/041k-propagation.server.luau) on Server with cascade false and true. Both started at 48 WU and lost the lower SE post to overload. SW and NE took 24 WU each. As expected, healthy supports held for three seconds with power 2. At 0.1 starting health both wore through together, NW took 48 WU and failed, and both floors lost grounding. Counts went 4 → 3 → 1 → 0. The first failure ID persisted. Client saw zero power and SetGeneratorEnabled returned DISCONNECTED. 041j shared redistribution and 031 generator controls passed.
+
+[Before](visual-prototypes/041k/before.jpg), [after](visual-prototypes/041k/after.jpg) and [gameplay](visual-prototypes/041k/gameplay.jpg) show the cascade in Studio. Saved Lighting XML matched 041j despite possible Compatibility-to-Voxel migration in the viewport. Detached geometry remains in place. Multiplayer and detached rent and occupancy were not exercised.
+
+**Next · 041l · Planned** — Verify T09 brace rescue in a separate run.
+
+### 041j · Passed
 
 Solo, one worker and zero subagents. Used test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. Started from remote S08 at 5d1f845.
 
@@ -13,8 +25,6 @@ In solo Studio run [shared T10](../tests/041j-shared.server.luau) on Server. Bot
 After 022 and 038a-safe on Client, [live wear](../tests/041j-live.server.luau) on Server broke the lower southeast post. Both client and server showed SW/NE 24 WU each, NW zero, SE absent. The upper four posts carried 6 each. The foundation retained 48 WU across four samples on the next solve and 0.6 s later. Shared bays were tested in the solver fixture. Live building remains one bay per level.
 
 Fresh 022, 035g-setup and 041i removal and replacement passed. [Before](visual-prototypes/041j/before.jpg), [after](visual-prototypes/041j/after.jpg) and [gameplay](visual-prototypes/041j/gameplay.jpg) show the confirmed removal regression. Same Studio session at 60° FOV, 749 × 388, 14:00 and brightness 3.13515. Saved lighting matched S08. No multiplayer or cascade verification.
-
-**Next · 041k · Planned** — Compare local damage and propagation under sustained demand in a separate run.
 
 ### S08 · Passed
 
