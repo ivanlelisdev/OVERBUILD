@@ -2,7 +2,15 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 038a · Passed**
+**Phase 041 · Active · 041a Passed**
+
+One worker, zero subagents. Skills used were test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. The starting point was the locally passed 040a place. Its intermediate history since 038a remains outside this commit.
+
+[041a place](../studio/041a-health.rbxlx) initializes missing support health and keeps existing damage. The server applies supplied loss only above capacity. In fresh solo Play run 022 and 038a-safe on Client, then [041a](../tests/041a-health.server.luau) on Server. Expected one debit, accurate previews and no healing or extra loss after unloading. The baseline failed on missing initial health. Reopened build passed one foundation debit and 6/12 WU quotes. A controlled 40 WU sample reduced one post to 0.875 and capacity to 29.6 WU. At capacity, 12 and 0 WU it stayed at 0.875. Shoe and adjacent post stayed intact. Live reaction remained 12 WU. Demand changes were test inputs. No automatic wear, break activation or visual changes.
+
+**Next · 041b · Planned** — Wait for authorization to apply timed wear.
+
+## Previous progress
 Completed phases 000–038a including 009a and the numbered subphases, plus S01–S05. 037f–038a used one lead and two subagents in parallel under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
 
 | Phase | Deliverable | Evidence |
@@ -82,10 +90,8 @@ Completed phases 000–038a including 009a and the numbered subphases, plus S01�
 | 038 | [Owner warning](../studio/038-risk-preview.rbxlx), [weakened supports](../tests/038a-risk.server.luau) and [touch test](../tests/038-warning.client.luau) | [Before](visual-prototypes/038/before.jpg), [after](visual-prototypes/038/after.jpg) and [gameplay](visual-prototypes/038/gameplay.jpg). The baseline offered Buy without warning. East demand rose from 12 to 18 WU against 14.72 WU of capacity. Ordinary confirm was blocked. Cancel left 480 cash and two floors. Build Anyway left 360 and three. The 032a price and reinforcement regression passed. |
 | 038a | [Combined place](../studio/038a-real-previews.rbxlx), [office](../tests/038a-office.client.luau), [safe quotes](../tests/038a-safe.client.luau) and [risk confirmation](../tests/038a-risk.client.luau) | [Before](visual-prototypes/038a/before.jpg), [after](visual-prototypes/038a/after.jpg) and [gameplay](visual-prototypes/038a/gameplay.jpg). The baseline had no safe demand readout. Office displayed and delivered 2.5 WU per support. Generator previews matched 6, 12 and 18 WU with unchanged inputs. Stale, unquoted risky and conflicting requests failed. Retry charged once. |
 
-## Handoff
+## Previous handoff
 
 038 passed after 022, 035h-setup, the weakened-support fixture and touch test. Reinforce routes to existing actions when available. A lower group out of reach offers a lighter office or free cancellation. 038a passed. Open 038a-real-previews. In fresh Play run 022, 038a-safe, 038a-risk on Server then 038a-risk on Client. The server simulates the next floor on detached copies, checks ownership and compares the latest quote, revision and support readings again on purchase. Safe and risky manual previews use quote tokens. Changing geometry invalidated the old quote without a debit. Separate fresh sessions passed the office and touch tests. The combined place also passed 037f after 022 and 036-vertical-load with a generator.
 
 The lead handled 038 and integration. Two parallel workers handled 037f and 038a server logic. Tests used solo Studio and simulated touch. Forecasts assume calm weather. No wear, weather simulation, live support removal or new automation controls were enabled. Preview performance at the tower limit and multiplayer latency remain unmeasured.
-
-**Next eligible phase · 038b · Planned** — Await authorization to guard automation.
