@@ -2,13 +2,23 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**Phase 041 · Active · 041a Passed**
+**Phase 041 · Active · 041f Passed**
+
+Solo, one worker and zero subagents. Skills used were computer-use, test-driven-development, verification-before-completion, rbx-unit-test, rbx-docs-search and rbx-server-authority. Started from locally passed S07. Earlier local intermediate files remain separate.
+
+[041f place](../studio/041f-strain.rbxlx) reuses the S06 joint emitter and single Warnings voice on verified owner peak transitions at 80%, 95% and above 100%. A three-point retreat rearms each band. One jump produces one cue. Existing inspection remains available. No solver or lighting changes.
+
+Fresh solo Play ran 022 and 038a-safe followed by the [client test](../tests/041f-strain.client.luau). Baseline produced zero starts at 80%. Updated test counted exactly four starts including a single multi-band jump and no chatter. [Server fixture](../tests/041f-strain.server.luau) drove front east then west at 82%, 79%, 81%, 37.5% each. Expect one start per side. Four consecutive cycles added eight starts. S07 material regression played and stopped all four events.
+
+First 24 kHz stereo loopback captured two distinct metallic warnings. The actual gameplay camera at (−28,3.50,−31.2) faced +Z. East was centered at 3.2 s and west right-dominant at 4.4 s (left/right sample norms 35718/35717 and 2992/39475 over 200 ms). Later loopbacks were silent, including the fixed midpoint attempt. A temporary AudioAnalyzer on the OverbuildStrain listener independently measured two peaks of 0.0352 and 0.0581 on replay. Repeat system output, mirrored midpoint balance and multiplayer remain unverified. Saved Lighting XML matches S07 despite the previously reported Compatibility-to-Voxel migration.
+
+**Next · 041g · Planned** — Add vibration with a reduced-motion warning in a separate run.
+
+### 041a · Passed
 
 One worker, zero subagents. Skills used were test-driven-development, verification-before-completion, rbx-unit-test and rbx-server-authority. The starting point was the locally passed 040a place. Its intermediate history since 038a remains outside this commit.
 
 [041a place](../studio/041a-health.rbxlx) initializes missing support health and keeps existing damage. The server applies supplied loss only above capacity. In fresh solo Play run 022 and 038a-safe on Client, then [041a](../tests/041a-health.server.luau) on Server. Expected one debit, accurate previews and no healing or extra loss after unloading. The baseline failed on missing initial health. Reopened build passed one foundation debit and 6/12 WU quotes. A controlled 40 WU sample reduced one post to 0.875 and capacity to 29.6 WU. At capacity, 12 and 0 WU it stayed at 0.875. Shoe and adjacent post stayed intact. Live reaction remained 12 WU. Demand changes were test inputs. No automatic wear, break activation or visual changes.
-
-**Next · 041b · Planned** — Wait for authorization to apply timed wear.
 
 ## Previous progress
 Completed phases 000–038a including 009a and the numbered subphases, plus S01–S05. 037f–038a used one lead and two subagents in parallel under the approved exception. Used rbx-docs-search, rbx-unit-test, rbx-server-authority, test-driven-development and verification-before-completion.
