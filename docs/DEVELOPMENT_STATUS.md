@@ -1,14 +1,22 @@
 # OVERBUILD development status
 
-Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
+Use [Development Bible V3](references/development-bible-v3.md) for sequencing and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for simulation. Earlier development bibles are historical.
 
-**055 | First-session guidance | Awaiting Studio**
+**055 | First-session overhaul | Active · Owner validation failed**
+
+Foundation placement worked. The owner built an office but found the interface and purchase path unclear, noticed rent only through cash and could not interpret structural risk. Bracing felt temporary, footing upgrades appeared ineffective and overload felt terminal. The next goal was unclear. [All eight findings and retest criteria](references/055-overhaul.md). The unfamiliar-player check remains outstanding. Prior walkthroughs establish behavior only.
+
+**055a–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass. No corrective child has started. The [055 place](../studio/055-guidance.rbxlx) remains the comparison build.
+
+Documentation revision from 3fa9c21, one worker and zero subagents. Used docs-governance and verification-before-completion. Updated AGENTS, V3, the 055 brief, structural requirements, UI and sound references and this handoff. Checked register continuity, acceptance rows, links and staged scope. No runtime changes or new playtest evidence.
+
+**Next action** Await authorization for 055a, the gameplay, progression, UX and recovery audit.
+
+### Historical 055 evidence before owner validation
 
 One worker, zero subagents from d749c5b. Used verification-before-completion, UI/UX Pro Max, rbx-docs-search, rbx-device-simulator-lua and computer-use. [Playable checkpoint](../studio/055-guidance.rbxlx) adds a foundation button and staged objectives through rent, inspection and temporary bracing. [Client observer](../tests/055-guide.client.luau) and [Studio evidence](visual-prototypes/055/README.md) verified a 12-cash payment, risk display and confirmed brace. Simulated phone overload fell from 122.3% to 94.1% and returned after expiry. No uncoached player, physical-device or multiplayer result yet.
 
 **055 playtest | Blocked** One worker, zero subagents at aea957a. Used verification-before-completion. The owner confirmed no first-time player was available. The place and client observer match the pushed checkpoint. No Studio session ran and no new acceptance evidence was collected. Only this status file changed. The [uncoached protocol](visual-prototypes/055/README.md#acceptance-still-open) remains open.
-
-**Next action** Observe one new player in 055 from spawn through first rent, warning recognition and independent reinforcement before advancing.
 
 **054 | Eco-modern facade | Passed in solo Studio**
 

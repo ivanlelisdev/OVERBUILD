@@ -47,7 +47,7 @@ The preview ghost, recurring rent and replayed receipts stay silent by design. C
 3. Identify the exact export in **Version** with a revision and file hash. For hosted references with no exported file, record the asset ID and the provider’s update timestamp. Recheck changed sources before use. For loops, replace **Pending loop** with start and end in milliseconds, start inclusive and end exclusive. Require 0 ≤ start < end ≤ clip duration. Keep **One-shot** for unlooped clips.
 4. Mark **Cleared** only when the row is complete and the evidence matches the export. If permission changes or playback fails, use the fallback. An alternate clip needs its own cleared entry.
 
-Before release, match every shipped audio ID and version to a cleared row. An unknown ID, blocked row or unresolved loop excludes that clip. Preserve the [structural warning and T14 requirements](../references/structural-engineering-and-destruction-bible.md) during silence. The [V2 sound chapter](../references/development-bible-v2.md) schedules published playback checks separately.
+Before release, match every shipped audio ID and version to a cleared row. An unknown ID, blocked row or unresolved loop excludes that clip. Preserve the [structural warning and T14 requirements](../references/structural-engineering-and-destruction-bible.md) during silence. The [V3 sound chapter](../references/development-bible-v3.md) schedules published playback checks separately.
 
 ## S15 and S16 recomposition · archived v1 audition
 

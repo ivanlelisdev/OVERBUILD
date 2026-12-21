@@ -113,6 +113,29 @@ A lateral brace reduces its group's wind coefficient. A foundation damper reduce
 | Evacuate | Move avatars to a safe spawn | No inventory loss or structural healing |
 | Request assistance | Authorize a limited repair job | No general demolition permission |
 
+### Lasting intervention and recoverability · V3 requirements
+
+These requirements govern [055g–055j](development-bible-v3.md) and the isolated tutorial. Keep the current solver, damage law, quality, reinforcement cap and break rules until an authorized change passes comparison tests. Owner reports that overload feels terminal are a reason to investigate. They do not establish a faulty equation.
+
+**Diagnose first.** Name the governing floor, side, component and cause. Show demand, available capacity and utilization together. At 100% demand equals capacity. Distinguish a missing path from a finite overload. Show existing damage, time remaining on temporary measures and the predicted worst location after each intervention. Never present a forecast as a guaranteed failure time.
+
+**Compare real options.** Run the same authoritative solver on a copy of the current revision, including added weight, demand transfer, moments, all active effects and their expiry. Show current, immediate and post-expiry results, price, duration, work time and any remaining overload. Reject stale quotes and recheck ownership, connection, resources and current damage at commitment and completion. Cancel without charge before commitment. Retry must produce one charge and one physical change. Block repeated stacking beyond the approved cap.
+
+| Option | What to verify |
+|---|---|
+| Emergency brace | Local temporary relief for 20 seconds under section 3. Show the original risk returning unless other work changed it. Never repair health by waiting. |
+| Permanent column reinforcement or material replacement | Change only the eligible members and recompute the whole path. A stronger member may move the bottleneck. |
+| Structural floor | State the supported level, added self-weight and net effect. Do not promise a benefit to unrelated posts. |
+| Footing upgrade | Increase eligible base capacity only. Warn before spending if the governing upper bay remains overloaded. |
+| Repair or replacement | Repair eligible connected damage under the existing rules. A missing member requires an explicit replacement and a verified connection. |
+| Reduce or redistribute load | Preview removal, equipment moves or layout changes only where supported. Include costs, displaced demand and lost rent. |
+
+Evaluate these candidates during the audit. Implement the targeted lasting remedies required by V3. Hide unsupported actions. A permanent intervention survives brace expiry and subsequent solves until altered, damaged or removed. It is recorded against stable component IDs separately from temporary effects and cosmetic finish. Preserve original design intent and account for paid cost once. Verify durable reload separately at 056.
+
+**Rescue window.** For a designated recoverable starter case, provide at least one affordable path that a player can complete before the next irreversible loss. Measure warning lead, selection time, construction time and remaining margin under continuing wear. A successful rescue requires a connected tower, no remaining overload anywhere under the tested load after all temporary relief ends and no continuing overload wear. Check the unbraced result for a further 20 simulated seconds. A weaker component may still require repair.
+
+When rescue is physically impossible, explain why, offer evacuation, identify the first break and direct the player to salvage and selective rebuild. Preserve surviving operations, design knowledge and earned milestones. Do not reset the whole property, pause live damage to guarantee success or generate free replacement capacity. Keep practice failures in isolated fixtures.
+
 ## 8 · Destruction presentation and recovery
 
 | Observed cause | Result and presentation |
@@ -156,6 +179,9 @@ Run pure solver fixtures before Studio scenes. Log fixture version, seed, before
 | T16 | Run fixed inputs at different render rates | Matching break tick and component IDs |
 | T17 | Fit a wide upper platform over a narrow base | Centered gravity can pass. Offset or gust exposes the smaller margin |
 | T18 | Time a four-player collapse and repeated resets | Meet phase 008 budgets and recover steady memory. No leaked emitters |
+| T19 | Compare matched column and footing overloads, wrong-target upgrade, temporary brace and lasting fix | Quote and actual result agree for identical inputs. Wrong target leaves the bottleneck visible. Both valid rescues meet the rescue window after expiry. |
+| T20 | Repeat with severe damage, stale revision, foreign actor, insufficient funds and duplicate requests | No invalid mutation or duplicate debit. Late loss preserves survivors and the T12 recovery path. |
+| T21 | Compare pre-work, in-progress, completed and removed reinforcement on the same sockets | Geometry and warnings follow committed state. Temporary visuals expire, lasting work remains and cosmetic changes leave solver inputs unchanged. |
 
 ## 10 · Scale and release gate
 

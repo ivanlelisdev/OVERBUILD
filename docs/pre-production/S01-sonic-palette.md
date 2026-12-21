@@ -36,4 +36,4 @@ Keep the rising fifth, then whole step, and the short–short–long rhythm when
 
 Can a listener tap the ratchet rhythm back after hearing the melody once? Can they distinguish a secure seat from a failing joint at equal loudness? Can they locate the first break while a neighboring crane runs? These questions require playable audio.
 
-Based on the [V2 sound chapter](../references/development-bible-v2.md), [structural audible causality and T14](../references/structural-engineering-and-destruction-bible.md) and [warning example](006-ui-tokens.md).
+Based on the [V3 sound chapter](../references/development-bible-v3.md), [structural audible causality and T14](../references/structural-engineering-and-destruction-bible.md) and [warning example](006-ui-tokens.md).
