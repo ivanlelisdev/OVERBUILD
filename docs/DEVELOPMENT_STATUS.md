@@ -14,13 +14,15 @@ One worker, zero subagents from ac43dae. Used verification-before-completion, UI
 
 One worker, zero subagents from c2df4ff. Used UI/UX Pro Max, frontend-design, verification-before-completion, rbx-docs-search and computer-use. [Rivet R1 review and comparisons](visual-prototypes/055b/README.md) include an offline HTML study and 15 exports over a Studio capture. Five states passed layout checks at four browser sizes. These mockups do not establish Roblox input, accessibility or gameplay acceptance. No changes to the playable baseline.
 
-**055c | Reusable UI components | Active · Reopened**
+**055c | Reusable UI components | Passed**
 
-Owner rejected the Studio implementation against the approved R1 direction. The earlier 055c and 055d1 results below establish functional behavior only. G1 art direction stands. [Studio visual acceptance](references/055-overhaul.md#studio-visual-acceptance) now requires matched evidence and explicit owner decisions at 055c2, 055d1 and 055d2.
+Owner rejected the initial Studio implementation against the approved R1 direction. The earlier 055c and 055d1 results below establish functional behavior only. G1 art direction stands. [Studio visual acceptance](references/055-overhaul.md#studio-visual-acceptance) now requires matched evidence and explicit owner decisions at 055c2, 055d1 and 055d2.
 
-**055c1 | Component reconstruction | Passed** · **055c2 | Studio fidelity review | Planned**
+**055c1 | Component reconstruction | Passed** · **055c2 | Studio fidelity review | Passed**
 
-One worker, zero subagents from 12d4d2b. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer use. [Studio captures, source, checkpoint and checks](visual-prototypes/055c1/README.md). Rebuilt shared panels, headers, catalogue cards, icons, type, meters and button states using R1 art. Compact gallery passed four sizes and live spawn passed. Simplified fallback art and published image availability remain risks. No owner visual approval or HUD layout pass.
+One worker, zero subagents. Owner approved f1ed3ae for the component kit only after [seven Studio comparisons](visual-prototypes/055c2/README.md). Accepted differences include phone spacing, type scale, close glyphs, illustration proportions, simpler rent and emergency panels, triangle marker, missing perimeter and hazard trim, and catalogue backdrop omissions. [Review fixture](../tests/055c2-review.client.luau) passed seven text and target checks. Focus, press, live spawn and foundation retry verified. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer use. No production edits. Small mobile details and actual emergency access require separate HUD and navigation reviews.
+
+One worker, zero subagents from 12d4d2b. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer use. [Studio captures, source, checkpoint and checks](visual-prototypes/055c1/README.md). Rebuilt shared panels, headers, catalogue cards, icons, type, meters and button states using R1 art. Compact gallery passed four sizes and live spawn passed. Simplified fallback art and published image availability remain risks. 055c1 alone did not approve the kit or HUD.
 
 Documentation correction from 12d4d2b, one worker, zero subagents. Updated V3, the overhaul contract and this status. Checked all seven owner images against the tracked exports by decoded pixel comparison. No gameplay changes or new Studio approval. Existing evidence follows.
 
@@ -28,9 +30,9 @@ Documentation correction from 12d4d2b, one worker, zero subagents. Updated V3, t
 
 One worker, zero subagents from 3b89bba. Used UI/UX Pro Max, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [Studio evidence](visual-prototypes/055c/README.md) links the 055c checkpoint, Rivet module, gallery, checks and updated 006 tokens. Desktop, both phone orientations and Xbox fit passed. Mouse, simulated touch and Generic Gamepad confirmed activation. Legacy start passed. The isolated kit leaves gameplay intact. The test sheet overlaps legacy phone UI and pending selection can move to legacy controls. Verify focus return and evacuation in the HUD phase.
 
-**055d | HUD and navigation | Blocked pending 055c**
+**055d | HUD and navigation | Planned**
 
-**055d1 | Live Rivet HUD | Blocked · Reopened for layout reconstruction after 055c2 approval**
+**055d1 | Live Rivet HUD | Planned · Reopened for layout reconstruction**
 
 One worker, zero subagents from 916a7a6. V3 split the readout and menu integration before implementation. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, configs, unit testing and computer use. [Checkpoint, observer and Studio evidence](visual-prototypes/055d1/README.md). Published recurring rent and foundation price. Displayed balance, rent, five-floor progress, objective and peak load. Verified first rent, 122.3% overload and disconnected state. Fixed phone overlap. Four Studio sizes passed warning fit. Menu focus and evacuation while panels are open remain unresolved.
 
@@ -38,7 +40,7 @@ One worker, zero subagents from 916a7a6. V3 split the readout and menu integrati
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055c2, seven-view Studio comparison and owner review.
+**Next action** Await authorization for 055d1, live HUD reconstruction.
 
 ### Historical 055 evidence before owner validation
 

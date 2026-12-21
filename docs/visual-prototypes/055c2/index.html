@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OVERBUILD · 055c2 review</title>
+<style>
+*{box-sizing:border-box}body{margin:3vw;background:#151523;color:white;font:16px/1.5 system-ui}h1{font-size:clamp(22px,3vw,38px);margin:0}h2{margin:0;font-size:19px}p{margin:8px 0 20px;color:#d4d4ec}nav{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0}button{font:inherit;font-weight:650;background:#33334e;color:white;border:none;padding:9px 15px;cursor:pointer;border-radius:9px;min-height:44px}button[aria-pressed=true]{background:#ffdc40;color:#151523}button:focus-visible{outline:3px solid #49caff}section{display:grid;grid-template-columns:1fr 1fr;gap:14px}img{width:100%;display:block;border-radius:9px;margin-top:7px}a{color:#8afa58}small{color:#49caff;font-weight:bold;letter-spacing:2px}@media(max-width:800px){section{grid-template-columns:1fr}}</style>
+<small>OVERBUILD · 055c2 · f1ed3ae</small>
+<h1>Rivet component review</h1>
+<p>Choose a view and open either image for full resolution. Studio samples use fixed values and have no gameplay actions.</p>
+<nav></nav>
+<section><div><h2>Approved R1</h2><a><img alt="Approved reference"></a></div><div><h2>Studio sample</h2><a><img alt="Studio component arrangement"></a></div></section>
+<p id="note" aria-live="polite"></p>
+<a href="../055c1/Old.jpg">Previous kit</a> · <a href="../055c1/New.jpg">Rebuilt kit</a> · <a href="../055c1/States.jpg">Focus and press</a>
+<script>
+const views=[
+['DesktopHUD','Tower','Check the tool stack, cash, milestone, load meter and construction button.'],
+['DesktopMenu','Floor plans','Compare the six illustrations, selection rim, locked card and preview action.'],
+['DesktopRent','Rent','Check the header, operating labels and payment rows.'],
+['DesktopRisk','Overload','Compare the red warning, affected location and proposed brace. The marker is illustrative.'],
+['DesktopBrace','Temporary relief','Compare the amber warning, remaining time and projected load after expiry.'],
+['WideHUD','Landscape tower','Check thumb clearance and spacing around the cash display.'],
+['WideMenu','Landscape plans','Check card proportions, close control and preview legibility.']]
+for(const [key,title,note] of views){
+ const b=document.createElement('button')
+ b.textContent=title
+ document.querySelector('nav').append(b)
+ b.onclick=()=>{
+  document.querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',el===b))
+  document.querySelectorAll('img').forEach((img,i)=>{img.parentNode.href=img.src=(i?'./':'../055b/')+key+'.jpg';img.alt=(i?'Studio ':'Approved ')+title})
+  document.querySelector('#note').textContent=note
+ }
+}
+document.querySelector('button').click()
+</script></html>
