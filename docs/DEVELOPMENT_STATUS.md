@@ -2,11 +2,17 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
+**053a | Starter footprint study | Passed in solo Studio**
+
+One worker, zero subagents. Used verification-before-completion and computer-use. [Generator](../tests/053a-scale.py), [study place](../studio/053a-scale.rbxlx) and [matched views, playtest and risks](visual-prototypes/053a/README.md). Compared 17.4, 34.8 and 43.5 stud frames at unchanged story height. Recommend 34.8 for review. Both wider options conflict with the crane pad. Spawn landed on the mannequin before walking clear. No production or simulation changes.
+
+**Next action** Review the 2× proposal before authorizing integration or resuming 054.
+
 **053 | Industrial facade | Passed in solo Studio**
 
 One worker, zero subagents from 71b927b. Used verification-before-completion, rbx-docs-search and computer-use. [Studio baseline](../studio/053-industrial.rbxlx) adds an owner-only finish switch in Inspect. [053 test](../tests/053-facade.client.luau) and [matched views and regression](visual-prototypes/053/README.md) verified 10 WU and 12 cash per office payment through both swaps. The two-generator regression retained 12 WU southwest. Multiplayer, physical devices and persistence remain unverified.
 
-**Next | 054 | Planned** Eco-modern facade, pending authorization.
+**054 | Planned** Eco-modern facade, pending authorization.
 
 **S17 | Settle | Passed in solo Studio**
 
