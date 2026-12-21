@@ -1,6 +1,6 @@
 # 055b · Rivet R1
 
-**Active · G1 owner review pending.** Review this revision by name. Approve the hierarchy, lettering, palette, icon style and emergency treatment, or identify the screen and change needed. Agreement with the four references alone does not pass G1. No production components or changes to the place.
+**055b and G1 passed.** The owner approved Rivet R1 as presented in [f75a156](https://github.com/ivanlelisdev/OVERBUILD/commit/f75a156f1f21774f918468eb2482bcfeecf74144). This establishes the visual reference for 055c. Gameplay, reward proposals and production UI remain outside this approval.
 
 Open [index.html](index.html) locally with its sibling files. The dark top bar is for review only. Select Tower, Catalogue, Earnings or Overload. Try a floor card, a rent row or Brace. The brace switches to a frozen 15-second example. Esc closes a dialog or returns to Tower. Purchases, evacuation and repair show review notes only.
 
