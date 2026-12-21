@@ -63,3 +63,6 @@ Original Rivet Line arrangement, version 1, D major, 96 BPM, 4/4. Music cycles s
 [Score, installation and playback checks](../../audio/Daylight/README.md) · [Source versions and bank hashes](../../audio/Daylight/sources.json) · [Ogg file hashes](../../audio/Daylight/SHA256SUMS).
 
 The original arrangement uses VCSL b15, VSCO b5 and MS Basic as above, including harp and pizzicato. Only rendered music and original score code are packaged. No private effects recordings. D major, 100 BPM, 48 bars. Four local Music voices share [0, 115200) ms in stereo Vorbis quality 6. Normal uses S15-Rivet-Line-Reimagined, Concern uses S16-Structural-Concern, Confirmed uses Confirmed and Critical uses S16-Critical-Danger. Each is a .ogg file. Source and runtime checks cover local Studio only. No published IDs or experience permissions. Earlier S15 and S16 cue rows describe the original checkpoints.
+
+## S17 Settle v1
+Original Daylight salvage resolution in Settle.ogg using the same pinned VCSL CC0 harp and piano. Local Studio only, no published ID or experience permission verified. [Source, mix, trigger, fallback and evidence](../../audio/Daylight/S17.md).

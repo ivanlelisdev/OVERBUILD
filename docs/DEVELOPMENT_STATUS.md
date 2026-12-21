@@ -2,13 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
+**S17 | Settle | Passed in solo Studio**
+
+One worker, zero subagents from f05f24f. Used music-production, verification-before-completion, computer-use, rbx-unit-test and rbx-server-authority. [Studio baseline](../studio/S17-settle.rbxlx) and [render, test and event log](../audio/Daylight/S17.md). Updated Daylight engine, installer, checksums and audio register. Collapse stayed unrewarded. Paid salvage played once, retry stayed silent and bracing still restored Normal. Published audio, multiplayer and interruption during playback remain unverified.
+
+**S18 and S19 | Blocked** until the Phase 059 four-player acceptance gate passes.
+
+**Next | 053 | Planned** Industrial facade, pending authorization.
+
 **S15–S16 · Daylight v2 · Passed in solo Studio**
 
 One worker, zero subagents from 111b1cf. Used music-production, verification-before-completion, rbx-unit-test and rbx-server-authority. [Daylight](../studio/S16-Daylight.rbxlx) is the new Studio baseline. [Installation, source, tests and measured results](../audio/Daylight/README.md) · [Audio register](pre-production/S02-audio-asset-register.md).
 
-Four approved 115.2 s mixes matched a clean render after decoding. Natural loop drift peaked at 22 ms and mute measured zero. Verified Normal, Concern, Confirmed and Critical on live solver states. Bracing restored Normal without seeking. Local Studio files only. Published audio, multiplayer, respawn and device budgets remain unverified. Phase 053 awaits S17.
-
-**Next · S17 · Planned** — Write the recovery cue against Daylight pending authorization.
+Four approved 115.2 s mixes matched a clean render after decoding. Natural loop drift peaked at 22 ms and mute measured zero. Verified Normal, Concern, Confirmed and Critical on live solver states. Bracing restored Normal without seeking. Local Studio files only. Published audio, multiplayer, respawn and device budgets remain unverified.
 
 ### S14–S16 · Original Studio checkpoints
 

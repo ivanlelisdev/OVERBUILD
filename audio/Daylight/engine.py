@@ -21,7 +21,7 @@ def load(name):
  with wave.open(name+'.wav') as f:
   assert f.getframerate()==R and f.getnchannels()==2 and f.getnframes()==N
   return np.frombuffer(f.readframes(N),'<i2').reshape(-1,2).astype('f')/32767
-def render(name,notes,bank,patch,level,pan,hp,wet=.16):
+def render(name,notes,bank,patch,level,pan,hp,wet=.16,*,loop=True):
  c=9 if bank=='brush' else 0
  b=bytes.fromhex('00ff51030927c0')+(bytes([0,176,0,1]) if name=="Skip" else b"")+bytes([0,192+c,patch])
  events=[]
@@ -31,13 +31,14 @@ def render(name,notes,bank,patch,level,pan,hp,wet=.16):
  last=0
  for pos,v,p in sorted(events):
   b+=vl(pos-last)+bytes([144+c,p,v]);last=pos
- b+=vl(200*960-last)+b'\xff/\0'
+ b+=vl((200 if loop else 10)*960-last)+b'\xff/\0'
  Path(name+'.mid').write_bytes(chunk(b'MThd',struct.pack('>HHH',0,1,960))+chunk(b'MTrk',b))
  sf=cfg['soundfont']['path'] if c else str(next((m/'runtime/build').glob(bank+'-b*.sf2')))
  sp.run([cfg['fluidsynth']['path'],'-ni','-q','-r',str(R),'-g','.36','-C','0','-R','1','-o','synth.reverb.room-size=0.54','-o','synth.reverb.level='+str(wet),'-F','temp.wav','-O','float',sf,name+'.mid'],check=True)
  raw=sp.check_output([ff,'-v','error','-i','temp.wav','-af',f'highpass=f={hp},lowpass=f=10500','-f','f32le','-'])
  y=np.frombuffer(raw,'f').reshape(-1,2)
- x=y[:N].copy();x[:len(y)-N]+=y[N:]
+ x=y[:N].copy()
+ if loop: x[:len(y)-N]+=y[N:]
  x*=np.array([1-pan,1+pan])
  rms=np.sqrt((x.reshape(-1,26460*2)**2).mean(1))
  x*=10**(level/20)/np.percentile(rms[rms>rms.max()*.1],75)

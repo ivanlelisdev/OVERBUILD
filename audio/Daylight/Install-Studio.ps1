@@ -22,7 +22,7 @@ $files = foreach ($line in Get-Content -LiteralPath (Join-Path $PSScriptRoot 'SH
     }
     [pscustomobject]@{Source=$src; Destination=$dst; Hash=$hash}
 }
-if ($files.Count -ne 4) { throw 'Expected four mixes.' }
+if ($files.Count -ne 5) { throw 'Expected five audio files.' }
 if (-not (Test-Path -LiteralPath $target)) { New-Item -ItemType Directory -Path $target | Out-Null }
 foreach ($file in $files) {
     if (-not (Test-Path -LiteralPath $file.Destination)) {
@@ -30,4 +30,4 @@ foreach ($file in $files) {
     }
     if ((Get-FileHash -LiteralPath $file.Destination).Hash -ne $file.Hash) { throw 'Verification failed.' }
 }
-Write-Output "Verified four Daylight mixes in $target"
+Write-Output "Verified five Daylight files in $target"

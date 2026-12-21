@@ -1,12 +1,14 @@
 # Daylight v2 · S15 and S16
 
-[Open the Studio baseline](../../studio/S16-Daylight.rbxlx). On Windows, leave Studio open in Edit and run this from the repository root in PowerShell.
+For the current Studio baseline see [S17 Settle](S17.md).
+
+[Open the S16 checkpoint](../../studio/S16-Daylight.rbxlx). On Windows, leave Studio open in Edit and run this from the repository root in PowerShell.
 
 ```powershell
 ./audio/Daylight/Install-Studio.ps1
 ```
 
-The script verifies the four [checksums](SHA256SUMS) and copies missing Ogg files under the active Studio version’s content/sounds/OVERBUILD-Daylight directory. It refuses to overwrite a different mix. Repeat after Studio updates. Alternatively copy [the whole folder](OVERBUILD-Daylight) to content/sounds. Start a fresh Play session. No Python or instrument banks are required for playback.
+The script verifies the five [checksums](SHA256SUMS) and copies missing Ogg files under the active Studio version’s content/sounds/OVERBUILD-Daylight directory. It refuses to overwrite a different mix. Repeat after Studio updates. Alternatively copy [the whole folder](OVERBUILD-Daylight) to content/sounds. Start a fresh Play session. No Python or instrument banks are required for playback.
 
 ConstructionScore runs only in Studio. All four stereo voices loop together on the local Music bus without spatial attenuation. Missing files leave music silent. Structural warnings, effects and the inspection readout are separate. Published playback still requires authorized assets, experience permissions and a runtime integration.
 
