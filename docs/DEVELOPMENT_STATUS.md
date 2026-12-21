@@ -2,13 +2,17 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**053b | Production footprint integration | Active**
+**053b | Production footprint integration | Passed in solo Studio**
+
+**053b.2 and 053b.3 | Passed sequentially** One worker, zero subagents under the approved exception. Skills used were verification-before-completion, computer-use and rbx-docs-search. [Playable baseline](../studio/053b-wide.rbxlx) and [matched views, tests and risks](visual-prototypes/053b/README.md).
+
+053b.2 integrated a 34.8 square frame, 37.4 foundation, unchanged ten-stud pitch, both finishes, wider payload, relocated access and spawn. Tests 053b2-delivery and 053b2-wide passed alongside facade, crane and lift checks. 053b.3 verified 32-stud spacing with 053b3-contacts and 053b3-balance. Physical support loss, neighbor isolation, salvage and partial recovery passed. Multiplayer, physical devices and persistence remain unverified.
+
+**Next action** Await authorization for 054, eco-modern facade on the widened baseline.
 
 **053b.1 | Crane clearance | Passed in solo Studio**
 
-One worker, zero subagents. Skills used were verification-before-completion, computer-use and rbx-docs-search. [Playable checkpoint](../studio/053b1-crane.rbxlx), [clearance test](../tests/053b1-crane.client.luau) and [child plan and Studio evidence](visual-prototypes/053b1/README.md). Moved the mast seven studs west. The projected foundation clears by 0.8 studs. Existing delivery and cancellation passed. The building still has the 17.4 frame. Wide payload and structural behavior remain unverified.
-
-**Next action** Await authorization for 053b.2 to integrate the 34.8 frame and foundation.
+One worker, zero subagents. Skills used were verification-before-completion, computer-use and rbx-docs-search. [Playable checkpoint](../studio/053b1-crane.rbxlx), [clearance test](../tests/053b1-crane.client.luau) and [child plan and Studio evidence](visual-prototypes/053b1/README.md). Moved the mast seven studs west. The projected foundation clears by 0.8 studs. Existing delivery and cancellation passed. This earlier checkpoint used the 17.4 frame.
 
 **053a | Starter footprint study | Passed in solo Studio**
 
