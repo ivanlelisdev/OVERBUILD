@@ -151,6 +151,7 @@ Run 055a through 055r in order, one authorized child per run, one worker and zer
 | Gate | After | Evidence required |
 |---|---|---|
 | G1 Art direction | 055b | Owner signs off the original visual direction. Agreement on references alone does not approve a mockup. |
+| G1 implementation review | 055c2, 055d1 and 055d2 | Require explicit owner approval of each Studio revision under the [visual acceptance contract](055-overhaul.md#studio-visual-acceptance). Stop before the next row until recorded. Original G1 art approval remains valid. |
 | G2 Construction | 055f | Owner can build, identify a payment and explain income using the new interface. Record what felt clear or unrewarding. |
 | G3 Engineering | 055j | Demonstrate a lasting rescue, a wrong-target warning and a recoverable partial loss under the structural contract. |
 | G4 Progression | 055k | A tester identifies the next objective, its benefit and the tradeoff between expansion and investment without prompting. |
@@ -300,10 +301,12 @@ Rows 000–027 retain their original acceptance wording. Phase 009a is included 
 | 055 | H | Rebuild the first session and recovery loop | Pass 055a–055r and G1–G6. After graduation a new player earns rent, reads risk and reinforces without outside coaching. |
 | 055a | H | Audit the journey from spawn to recovery | Trace a fresh office, an overload and a partial loss on the 055 checkpoint. Map all eight owner observations to evidence, severity, corrective row and retest. Distinguish missing controls from ineffective mechanics. |
 | 055b | H | Establish art direction | Compare original HUD, menu and emergency mockups at phone and desktop sizes against all four references. Record owner approval of a specific revision for G1. |
-| 055c | H | Build reusable UI components | Demonstrate typography, iconography, buttons, cards, progress and warnings in default, focused, pressed, disabled and pending states. Pass contrast, input and fit checks in the brief. |
+| 055c | H | Reconstruct reusable UI components | Pass 055c1 and 055c2. Prior functional checks remain regression evidence only. Demonstrate typography, iconography, buttons, cards, progress and warnings in default, focused, pressed, disabled and pending states. Pass contrast, input and fit checks in the brief. |
+| 055c1 | H | Reconstruct Rivet components | Match R1 lettering, illustrated icons, textured surfaces, outlines, highlights, depth and interaction states in Studio. Capture matched views and rerun component checks. |
+| 055c2 | H | Validate component fidelity | Compare the actual Studio kit against all seven R1 references using the contract checklist. Resolve mismatches and record owner approval before reopening HUD work. |
 | 055d | H | Replace HUD and navigation | At spawn, during construction and under warning, verify cash, income, next action and capacity against live state. Reach every menu and return without losing input or obscuring evacuation. |
-| 055d1 | H | Live Rivet readout | Check server balance, recurring rent, progress, priced objective and peak utilization at spawn, construction and warning. Check fit across safe areas. |
-| 055d2 | H | Navigation and evacuation | Integrate menu entry and return, preserve controls, restore focus and keep evacuation reachable in every menu. Repeat integrated 055d acceptance before passing parent. |
+| 055d1 | H | Reconstruct the live Rivet HUD | Restore the approved spatial layout and visual hierarchy. Preserve server bindings. Obtain owner approval of matched Studio views. Check server balance, recurring rent, progress, priced objective and peak utilization at spawn, construction and warning. Check fit across safe areas. |
+| 055d2 | H | Navigation and evacuation | Integrate menu entry and return, preserve controls, restore focus and keep evacuation reachable in every menu. Repeat integrated 055d acceptance and obtain owner approval of Studio navigation and emergency views before passing the parent. |
 | 055e | H | Rebuild placement and construction flow | From spawn place one foundation and one office. Show footprint, cost, load, delivery, confirm and cancel. Cancellation costs zero and retry produces one debit and one floor. |
 | 055f | M | Show income and financial detail | Reconcile one office and multiple earners over three periods with server receipts. Check silent mode, previews, duplicate events and zero income after disconnection. Pass G2. |
 | 055g | H | Diagnose engineering and timing | Reproduce column, footing and damaged-support overloads. Record time to warning, intervention and failure, cost and capacity before, during and after brace expiry. Identify recoverable cases and blockers. |

@@ -30,6 +30,24 @@ Use bold rounded outlined lettering, raised buttons with pressed depth, charcoal
 
 Show floor count and next milestone, available cash and sustainable income, next action with price, and the worst load ratio. Keep inspection, upgrade, design and blueprint controls contextual. Never show an unavailable purchase as actionable. Emergency actions remain reachable with menus open. Keep movement, safe insets and controller focus clear. Check desktop, narrow phone, landscape phone and controller. Require no clipped critical text, visible focus, 44 px minimum touch targets and 4.5:1 normal text contrast on the rendered backing. Repeat with muted audio and reduced motion.
 
+## Studio visual acceptance
+
+The seven owner-supplied images match the tracked Rivet R1 exports pixel for pixel. These files govern implementation. The four earlier inspiration images explain design intent. G1 approved the art direction only.
+
+| Required comparison | What must be visible in Studio |
+|---|---|
+| [Desktop HUD](../visual-prototypes/055b/DesktopHUD.jpg) and [landscape HUD](../visual-prototypes/055b/WideHUD.jpg) | Red evacuation control at upper left, illustrated Floors, Rent and Inspect stack at left, milestone and progress upper right, prominent cash and recurring income lower left, raised yellow construction action bottom center, load lower right. Keep the tower visible. A single horizontal status bar fails. |
+| [Desktop catalogue](../visual-prototypes/055b/DesktopMenu.jpg) and [landscape catalogue](../visual-prototypes/055b/WideMenu.jpg) | Blue illustrated header, obvious close control, checker plate, two rows of three illustrated cards, distinct selected and locked states, cost and preview action. |
+| [Rent](../visual-prototypes/055b/DesktopRent.jpg) | Green header, right-side floor rows, operating state, individual earnings, interval and total. Preserve the cash counter. |
+| [Overload](../visual-prototypes/055b/DesktopRisk.jpg) and [temporary relief](../visual-prototypes/055b/DesktopBrace.jpg) | Distinct red and amber alerts, named location, in-world target, striped load panel and contextual response. Show time left and expected risk after expiry when available. |
+
+### Review procedure
+
+1. At 055c1 rebuild the shared parts. At 055c2 compare each relevant part against all seven views. At 055d1 compare the assembled live HUD. At 055d2 compare integrated navigation, menu and emergency states. Use labeled Studio fixtures for later-phase content only. Keep live amounts, availability, timing, damage and targeting authoritative. Mockup text and rewards do not authorize new mechanics.
+2. Capture the previous build and candidate from the same camera at gameplay distance. Pair each candidate with the corresponding R1 export at 1280 × 720 or 844 × 390 where possible. Record actual viewport, safe insets, camera, build, input and state. If sizes differ compare proportional bounds. Use the [portrait studies](../visual-prototypes/055b/README.md) for narrow phones. Keep thumb controls and evacuation clear.
+3. Record pass or mismatch per view for placement and proportions, type size and outline, icon artwork, surface texture, border and shadow depth, color hierarchy, spacing and readability. Include pressed and focused comparisons for controls. Resolve mismatches or record explicit owner acceptance of each deviation. Palette, functional tests and mockups alone cannot pass visual review.
+4. At 055c2, 055d1 and 055d2 present the matched Studio evidence to the owner. Record the reviewed revision, evidence links, decision and accepted deviations in development status. Missing runtime evidence is **Awaiting Studio**. Pending approval is **Blocked**. Rejection reopens the affected work. Do not advance on silence or reuse approval after a material visual change. Keep all existing functional, accessibility and later owner gates.
+
 ## Progression and feedback
 
 Open on the assigned plot. Highlight the footprint, let the player confirm the cost, show the crane delivery and let the completed office visibly enter operation. Aim for first rent within a minute of starting construction. Show the real receipt above its source, animate the balance, play a short payment cue and celebrate first rent once. Group simultaneous receipts and bound voices. Explain earning intervals, operating requirements and per-floor contributions. Keep rent distinct from refunds, bonuses and salvage.
