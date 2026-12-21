@@ -48,3 +48,18 @@ The preview ghost, recurring rent and replayed receipts stay silent by design. C
 4. Mark **Cleared** only when the row is complete and the evidence matches the export. If permission changes or playback fails, use the fallback. An alternate clip needs its own cleared entry.
 
 Before release, match every shipped audio ID and version to a cleared row. An unknown ID, blocked row or unresolved loop excludes that clip. Preserve the [structural warning and T14 requirements](../references/structural-engineering-and-destruction-bible.md) during silence. The [V2 sound chapter](../references/development-bible-v2.md) schedules published playback checks separately.
+
+## S15 and S16 recomposition · archived v1 audition
+
+Original Rivet Line arrangement, version 1, D major, 96 BPM, 4/4. Music cycles span [0, 120) seconds. The stabilization example is a one-way transition. No Roblox IDs assigned. No publication clearance recorded. See ~/Music/OVERBUILD-Rivet/render-config.json for exact source commits and bank hashes.
+
+- [Versilian VCSL](https://github.com/sgossner/VCSL) b15 and [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) b5, CC0 1.0. Steinway B, vibraphone, timpani, clarinet and section strings. Original rendered music may be used commercially. No banks packaged for distribution.
+- [MuseScore MS Basic](https://github.com/musescore/MuseScore/tree/32f0a26e5b70d784a891a3637f32124431abed6f/share/sound), brush kit 40, MIT per pinned setup. Retain notices with bank copies. Only rendered performance in previews.
+- Gameplay WAV alone includes SHA-256 verified Studio captures from [S04](../visual-prototypes/S04/README.md) and [S05](../visual-prototypes/S05/README.md). Private monitoring only. Exclude this mix from distribution. No separate structural or ambience recordings verified.
+- Offline gain automation only. No runtime voices allocated. Existing silent fallback, warnings and inspection readouts unchanged. Verify experience permissions and runtime limits before release.
+
+## Daylight v2 · Studio baseline
+
+[Score, installation and playback checks](../../audio/Daylight/README.md) · [Source versions and bank hashes](../../audio/Daylight/sources.json) · [Ogg file hashes](../../audio/Daylight/SHA256SUMS).
+
+The original arrangement uses VCSL b15, VSCO b5 and MS Basic as above, including harp and pizzicato. Only rendered music and original score code are packaged. No private effects recordings. D major, 100 BPM, 48 bars. Four local Music voices share [0, 115200) ms in stereo Vorbis quality 6. Normal uses S15-Rivet-Line-Reimagined, Concern uses S16-Structural-Concern, Confirmed uses Confirmed and Critical uses S16-Critical-Danger. Each is a .ogg file. Source and runtime checks cover local Studio only. No published IDs or experience permissions. Earlier S15 and S16 cue rows describe the original checkpoints.

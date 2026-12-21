@@ -1,0 +1,43 @@
+{
+  "fluidsynth": {
+    "sha256": "a5b9510d73140a31d7d8126858e34151630341f7d38f79b984395c106fba8430",
+    "version": "2.6.3",
+    "license": "LGPL-2.1-or-later",
+    "source": "https://github.com/FluidSynth/fluidsynth/releases/download/v2.6.3/fluidsynth-v2.6.3-win10-x64-cpp11.zip",
+    "file": "fluidsynth.exe"
+  },
+  "ffmpeg": {
+    "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "version": "9.0.2",
+    "license": "GPL-3.0 build",
+    "source": "https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-essentials_build.zip",
+    "file": "ffmpeg.exe"
+  },
+  "soundfont": {
+    "sha256": "5ea2375e8bd7d8e71def1036978c1621e85b66934169b6a2744b27b9b3c2d99c",
+    "version": "MuseScore repository commit 32f0a26e5b70d784a891a3637f32124431abed6f",
+    "license": "MIT; retain named sample-author notices",
+    "source": "https://raw.githubusercontent.com/musescore/MuseScore/32f0a26e5b70d784a891a3637f32124431abed6f/share/sound/MS%20Basic.sf3",
+    "file": "MS Basic.sf3"
+  },
+  "soundfonts": {
+    "vsco": {
+      "sha256": "7655c55d631a587c6086ca75508bca2b50ccd54534c6745347fe04218643c290",
+      "license": "CC0-1.0 source samples: VSCO 2 Community Edition by Versilian Studios; built by music-production soundbank.py",
+      "source": "https://github.com/sgossner/VSCO-2-CE at 440300901dfe9275fd84e0b7763af1f8443ae62e with references/soundbanks/vsco2ce_orchestra.json",
+      "version": "build b5",
+      "verified_samples": null,
+      "prebuilt": "https://github.com/owoevan-dev/music-skill/releases/download/soundbanks-1/vsco-b5.sf2.xz",
+      "file": "vsco-b5.sf2"
+    },
+    "vcsl": {
+      "sha256": "85c1868eb772b34c12d99531443e51028f511e1bb9b3951b0bde177763699188",
+      "license": "CC0-1.0 source samples: VCSL by Versilian Studios; built by music-production soundbank.py",
+      "source": "https://github.com/sgossner/VCSL at c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e with references/soundbanks/vcsl.json",
+      "version": "build b15",
+      "verified_samples": null,
+      "prebuilt": "https://github.com/owoevan-dev/music-skill/releases/download/soundbanks-1/vcsl-b15.sf2.xz",
+      "file": "vcsl-b15.sf2"
+    }
+  }
+}

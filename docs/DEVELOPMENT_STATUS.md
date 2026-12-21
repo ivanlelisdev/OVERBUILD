@@ -2,13 +2,19 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
-**S14 · Passed · S15 · Passed · S16 · Passed**
+**S15–S16 · Daylight v2 · Passed in solo Studio**
+
+One worker, zero subagents from 111b1cf. Used music-production, verification-before-completion, rbx-unit-test and rbx-server-authority. [Daylight](../studio/S16-Daylight.rbxlx) is the new Studio baseline. [Installation, source, tests and measured results](../audio/Daylight/README.md) · [Audio register](pre-production/S02-audio-asset-register.md).
+
+Four approved 115.2 s mixes matched a clean render after decoding. Natural loop drift peaked at 22 ms and mute measured zero. Verified Normal, Concern, Confirmed and Critical on live solver states. Bracing restored Normal without seeking. Local Studio files only. Published audio, multiplayer, respawn and device budgets remain unverified. Phase 053 awaits S17.
+
+**Next · S17 · Planned** — Write the recovery cue against Daylight pending authorization.
+
+### S14–S16 · Original Studio checkpoints
 
 Solo from 052 at 5c355c0, one worker and zero subagents. Sequential exception authorized. Used test-driven-development, verification-before-completion, computer-use, rbx-server-authority, rbx-unit-test and rbx-docs-search. [Studio listening log and fixtures](visual-prototypes/S16/README.md) · [Asset register](pre-production/S02-audio-asset-register.md).
 
 [S14](../studio/S14-lift.rbxlx) tracks lift speed and scores verified stops. One latch and one bell played on arrival, neither on evacuation. [S15](../studio/S15-theme.rbxlx) adds Rivet Line. Three continuous cycles produced 45 melody notes in 28.800 s. [S16](../studio/S16-emergency.rbxlx) thins the theme under verified danger. A brace reduced utilization from 122.3% to 94.1% and the lead returned without restarting. Final solo mix passed lift and loop regressions. Published access, multiplayer audio and aggregate budgets remain unverified. Phase 053 remains blocked by S17.
-
-**Next · S17 · Planned** — Write the recovery cue pending authorization.
 
 ### 051 · Passed · 052 · Passed · 053 · Blocked
 
