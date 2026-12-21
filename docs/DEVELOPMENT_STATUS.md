@@ -2,11 +2,17 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
+**053b | Production footprint integration | Active**
+
+**053b.1 | Crane clearance | Passed in solo Studio**
+
+One worker, zero subagents. Skills used were verification-before-completion, computer-use and rbx-docs-search. [Playable checkpoint](../studio/053b1-crane.rbxlx), [clearance test](../tests/053b1-crane.client.luau) and [child plan and Studio evidence](visual-prototypes/053b1/README.md). Moved the mast seven studs west. The projected foundation clears by 0.8 studs. Existing delivery and cancellation passed. The building still has the 17.4 frame. Wide payload and structural behavior remain unverified.
+
+**Next action** Await authorization for 053b.2 to integrate the 34.8 frame and foundation.
+
 **053a | Starter footprint study | Passed in solo Studio**
 
 One worker, zero subagents. Used verification-before-completion and computer-use. [Generator](../tests/053a-scale.py), [study place](../studio/053a-scale.rbxlx) and [matched views, playtest and risks](visual-prototypes/053a/README.md). Compared 17.4, 34.8 and 43.5 stud frames at unchanged story height. Recommend 34.8 for review. Both wider options conflict with the crane pad. Spawn landed on the mannequin before walking clear. No production or simulation changes.
-
-**Next action** Review the 2× proposal before authorizing integration or resuming 054.
 
 **053 | Industrial facade | Passed in solo Studio**
 
