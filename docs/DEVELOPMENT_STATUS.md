@@ -30,17 +30,23 @@ Documentation correction from 12d4d2b, one worker, zero subagents. Updated V3, t
 
 One worker, zero subagents from 3b89bba. Used UI/UX Pro Max, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [Studio evidence](visual-prototypes/055c/README.md) links the 055c checkpoint, Rivet module, gallery, checks and updated 006 tokens. Desktop, both phone orientations and Xbox fit passed. Mouse, simulated touch and Generic Gamepad confirmed activation. Legacy start passed. The isolated kit leaves gameplay intact. The test sheet overlaps legacy phone UI and pending selection can move to legacy controls. Verify focus return and evacuation in the HUD phase.
 
-**055d | HUD and navigation | Planned**
+**055d | HUD and navigation | Active**
 
-**055d1 | Live Rivet HUD | Planned · Reopened for layout reconstruction**
+**055d1 | Live Rivet HUD | Blocked · Owner requested changes**
+
+One worker, zero subagents from 40dc74f. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer use. [Checkpoint, live observer, matched views and limitations](visual-prototypes/055d1-live/README.md). Rebuilt the HUD around the edges in ExplorationHUD, FoundationPrompt and AudioMix. Verified spawn, 022, three-office cash and rent, 038a overload, five safe rectangles and preview entry. Owner requested changes before approval of blob 61a61ff. No visual deviations accepted. Keep 055d2 blocked until the revised live HUD passes owner review.
+
+**Historical readout evidence**
 
 One worker, zero subagents from 916a7a6. V3 split the readout and menu integration before implementation. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, configs, unit testing and computer use. [Checkpoint, observer and Studio evidence](visual-prototypes/055d1/README.md). Published recurring rent and foundation price. Displayed balance, rent, five-floor progress, objective and peak load. Verified first rent, 122.3% overload and disconnected state. Fixed phone overlap. Four Studio sizes passed warning fit. Menu focus and evacuation while panels are open remain unresolved.
 
-**055d2 and 055e–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055d2 | Blocked pending 055d1**
+
+**055e–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055d1, live HUD reconstruction.
+**Next action** Confirm the requested visual revisions for 055d1 before resubmitting the live HUD.
 
 ### Historical 055 evidence before owner validation
 
