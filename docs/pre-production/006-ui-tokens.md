@@ -1,6 +1,19 @@
 # 006 · UI tokens
 
-**Legacy comparison.** Preserve these checks for existing screens. For replacement components follow the [055 brief](../references/055-overhaul.md) and record the G1-approved tokens here at 055c.
+## Rivet R1 (055c)
+
+Use [Rivet](../../studio/Rivet.luau) and the [Studio samples](../visual-prototypes/055c/README.md). FredokaOne replaces the mockup web font. Use 22 px titles, 19 px action labels, 17 px cards and 14-18 px supporting text. Use 3 px ink rims, inset highlights, checker plate, rounded corners and a white focus ring. Keep text with icons and 44 px minimum hit areas.
+
+| Role | sRGB | Contrast against backing |
+|---|---|---|
+| White on ink or panel | #FFFFFF on #151523 or #26263C | 18.05 or 14.74 |
+| Build and warning symbol | #FFDC40 | 13.38 on ink, 10.92 on panel |
+| Income | #8AFA58 | 11.16 on panel |
+| Overload and caution labels | #FF9B99 and #FFCD8E | 7.30 and 10.09 on panel |
+
+Relative luminance ratios use solid interiors. White action text has a 2.5 px ink outline over colored faces. Use #49CAFF for plans, #C18EFF for milestones, #FF9F26 for caution and #FF4843 for overload gauges. Mix warning colors 48% toward white for text. Disabled #5F667F and pending #3B4D77 remove activation and selection. Keep numbers above 100% visible.
+
+## Legacy comparison
 
 Keep the world visible around a compact, opaque navy panel. The warning names the risk and location. The yellow button names the action. Use the [street reference](005-visual-reference.md) for environmental context and [Development Bible V3](../references/development-bible-v3.md) for action colors.
 
