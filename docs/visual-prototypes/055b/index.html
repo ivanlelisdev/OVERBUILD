@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OVERBUILD • Rivet • 055b R1</title>
+<style>
+@font-face{font-family:Fredoka;src:url(fredoka-latin-700-normal.woff2);font-weight:700}
+*{box-sizing:border-box}
+:root{--ink:#151523;--lime:#8afa58;--sun:#ffdc40;--body:#26263c;--sky:#49caff;--red:#ff5650;--stud:conic-gradient(#fff1 25%,transparent 0 50%,#fff1 0 75%,transparent 0) 0 0/22px 22px}
+body{margin:0;background:var(--ink);color:white;font:700 19px/1.07 Fredoka,Arial,sans-serif}
+button{color:white;font:inherit;cursor:pointer;border:none;padding:0;background:none;transition:transform .13s}
+button:hover{transform:translateY(-2px);filter:brightness(1.07)}
+button:active{transform:translateY(3px)}
+button:focus-visible{outline:4px solid white;outline-offset:3px}
+nav,nav div,.row,.tile,button,.stack,.head,.wallet,.beam{display:flex;align-items:center;gap:10px}
+nav{min-height:62px;padding:8px 2vw;justify-content:space-between;flex-wrap:wrap}
+nav button{padding:0 14px;height:46px;border-radius:12px;background:#33334b;font-size:16px}
+nav button.on{color:var(--ink);background:var(--sun)}
+small{font:800 12px/1.3 Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase}
+main{position:relative;isolation:isolate;overflow:hidden;height:calc(100dvh - 62px);min-height:350px;--pad:24px}
+main:before{content:"";position:absolute;inset:0;background:center/cover url(Site.jpg);z-index:-3}
+main:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 67%,#06132b55);z-index:-2}
+svg{width:54px;height:54px;flex:none;overflow:visible;filter:drop-shadow(0 3px #15152350)}
+.out,.tile,.head,.hot,.float{paint-order:stroke fill;-webkit-text-stroke:5px var(--ink);text-shadow:0 3px var(--ink)}
+.tile,.head,.hot{background:var(--stud),linear-gradient(#fff4,transparent 45%,#34115a20),var(--c,var(--sky));box-shadow:inset 0 5px #ffffff69,inset 0 -7px #16153938,0 4px var(--ink);border:4px solid var(--ink);border-radius:17px;justify-content:center;padding:8px 15px 12px;font-size:24px}
+.panel{background:var(--stud),linear-gradient(#34344e,#1d1e31);border:4px solid var(--ink);border-radius:20px;box-shadow:0 5px var(--ink),inset 0 2px #ffffff38;padding:13px}
+.goal,.wallet,.tools,.status,.build,.evac,.alarm,.rescue,.catalog,.float{position:absolute}
+.goal{top:var(--pad);right:var(--pad);width:320px}
+.goal svg{width:61px}
+.goal div{flex:1}
+.goal small{color:var(--sun);letter-spacing:.4px}
+.goal strong{display:block;margin:3px 0 7px;font-size:22px}
+.track{display:block;border:3px solid var(--ink);height:18px;border-radius:20px;background:#101024;overflow:hidden}
+.track i{display:block;height:100%;background:repeating-linear-gradient(115deg,#fff2 0 9px,transparent 9px 17px),var(--c,var(--lime));box-shadow:inset 0 3px #fff6;border-radius:12px}
+.tools{left:var(--pad);top:31%;display:grid;gap:16px}
+.tools .tile{justify-content:start;padding-left:9px;min-width:176px}
+.wallet{bottom:var(--pad);left:var(--pad);font-size:41px}
+.wallet svg{width:72px;height:72px}
+.wallet span{display:block;color:var(--lime);font-size:22px}
+.status{right:var(--pad);bottom:var(--pad);width:235px;display:grid;gap:7px;text-align:left}
+.status .row{justify-content:space-between}
+.status strong{color:var(--lime)}
+.build{bottom:var(--pad);left:50%;translate:-50% 0;--c:var(--sun);font-size:27px;white-space:nowrap}
+.build b{font-size:21px;color:var(--lime)}
+.float{left:57%;top:41%;font-size:25px;color:var(--lime);transform:rotate(-5deg)}
+.float small{display:block;font:700 16px Fredoka;letter-spacing:0;color:white}
+.evac{left:var(--pad);top:var(--pad);--c:#ff6655;font-size:18px;padding:6px 12px 9px}
+.evac svg{width:32px;height:32px}
+.menu:after{background:#12132778;backdrop-filter:blur(4px)}
+.catalog{width:min(770px,94%);left:50%;top:58%;translate:-50% -50%;padding:0}
+.head{justify-content:space-between;margin:0;border-width:0 0 3px;border-radius:14px 14px 0 0;padding:7px 12px 11px;font-size:31px;--c:#329bf9}
+.head svg{width:43px;height:43px}
+.close{--c:var(--red);width:48px;height:48px;font-size:30px}
+.inner{padding:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.card{display:flex;flex-direction:column;align-items:stretch;gap:4px;padding:7px 7px 11px;background:#17182c;border:3px solid #525471;border-radius:16px}
+.card.selected{border-color:var(--sun);background:#38334a}
+.art{display:grid;place-items:center;border-radius:9px;position:relative;background:repeating-conic-gradient(at 50% 65%,#fff2 0deg 10deg,transparent 10deg 22deg),linear-gradient(#16185844,transparent),var(--c)}
+.art svg{width:96px;height:92px}
+.card strong{font-size:20px;margin-top:3px}
+.card span{color:#aceaff;font-size:16px}
+.meta,.foot{justify-content:space-between}
+.meta strong{color:var(--sun)}
+.foot .tile{--c:var(--sun);font-size:20px;min-height:52px}
+.foot div{line-height:1.3;font-size:17px}
+.foot b{color:var(--lime)}
+.danger:after{background:radial-gradient(ellipse,#60000000 29%,#b4091155 78%,#d11620aa)}
+.alarm{left:50%;translate:-50% 0;top:var(--pad);--c:#ff4843;min-width:360px;padding:8px 20px 12px;font-size:31px}
+.alarm small{display:block;font:700 18px Fredoka;letter-spacing:0}
+.rescue{right:var(--pad);bottom:var(--pad);width:330px;padding:16px}
+.rescue strong{font-size:27px;color:#ffad94}
+.rescue .track{--c:#ff6257;margin:8px 0}
+.rescue p{line-height:1.25;font-size:17px;margin:10px 0}
+.rescue .tile{width:100%;--c:var(--sun);font-size:22px}
+.rescue .tile svg{width:38px;height:38px}
+.rescue .row{justify-content:space-between}
+.tape{height:9px;background:repeating-linear-gradient(120deg,#ffcc21 0 12px,#171825 12px 24px);margin:-4px 0 12px}
+.note{font-size:15px;color:#d0d5eb}
+.hidden{display:none}
+@media(prefers-reduced-motion:reduce){button{transition:none}button:hover,button:active{transform:none}}
+</style>
+<style>
+@media(max-width:1000px),(max-height:650px){
+ main{--pad:13px}
+ .goal{width:245px;font-size:16px;padding:8px}
+ .goal strong{font-size:17px}.goal svg{width:42px;height:42px}
+ .tools{gap:12px}.tools .tile{min-width:0;font-size:18px;padding:5px 9px 8px}
+ .tools svg,.build svg{width:36px;height:36px}
+ .status{width:178px;font-size:15px;padding:8px}
+ .wallet{font-size:29px;gap:4px}.wallet svg{width:48px;height:48px}.wallet span{font-size:17px}
+ .build{font-size:20px;padding:6px 10px 10px}.build b{font-size:17px}
+ .float{font-size:21px}
+ .alarm{min-width:0;font-size:22px;padding:5px 10px 8px}.alarm small{font-size:15px}.alarm svg{width:38px;height:38px}
+ .rescue{width:263px;padding:11px}.rescue p{font-size:15px}.rescue strong{font-size:21px}
+ .rescue .tile{font-size:18px;padding:4px 8px 8px}
+ .evac{font-size:16px;padding:4px 9px 7px}
+}
+@media(max-height:650px) and (min-width:701px){
+ .menu .goal{display:none}.catalog{top:50%;width:72%;left:56%;max-height:96%;overflow:auto}
+ .head{font-size:22px;padding:4px 9px 6px}.inner{padding:11px}.art svg{width:56px;height:51px}
+ .cards{gap:6px;margin:6px 0}.card{padding:4px;gap:1px}.card strong{font-size:16px}.card span,.foot div,.meta{font-size:14px}
+ .foot .tile{font-size:16px;min-height:44px}.close{font-size:22px}
+ .tools{top:27%}.rescue{font-size:16px;width:245px}.rescue p{margin:5px 0}.note{font-size:14px}
+ .danger .wallet{display:none}
+}
+@media(max-width:700px){
+ nav{justify-content:center;min-height:54px;padding:4px}nav>span{display:none}
+ nav button{padding:0 10px;font-size:14px}nav div{gap:6px}
+ main{height:calc(100dvh - 54px);--pad:10px}
+ main:before{background-size:auto 100%;background-position:49% center}
+ .evac{font-size:0;gap:0;padding:4px 7px 7px}.goal{width:min(255px,76%);gap:5px}
+ .goal strong{margin:2px 0 4px}.track{height:14px}
+ .tools{top:26%}.tools .tile{font-size:0;gap:0;padding:5px 7px 8px}
+ .tools svg{height:33px;width:33px}
+ .wallet{bottom:94px;font-size:27px}.wallet svg{width:38px}.wallet span{font-size:15px}
+ .status{bottom:94px;width:154px;font-size:14px;padding:7px}
+ .float{left:auto;right:6%;top:40%}
+ .build{bottom:19px}
+ .catalog{top:54%;width:94%;max-height:calc(100% - 123px);overflow:auto}
+ .cards{grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+ .head{font-size:22px;margin:0;padding:5px 8px 8px;border-width:0 0 3px;border-radius:14px 14px 0 0}
+ .head svg{width:35px}.inner{padding:10px}
+ .card{gap:1px;padding:4px 4px 7px}.art svg{width:73px;height:64px}
+ .card strong{font-size:17px}.card span{font-size:14px}
+ .meta{font-size:15px}.foot{flex-direction:column;text-align:center;gap:6px}.foot div{font-size:15px}.foot .tile{width:100%;min-height:46px;font-size:18px}
+ .alarm{left:auto;right:10px;translate:none;width:calc(100% - 80px);font-size:21px}
+ .danger .wallet{display:none}.rescue{width:calc(100% - 20px);bottom:19px}
+}
+@media(max-height:540px) and (min-width:701px){
+ .tools .tile{font-size:0;gap:0}.goal{width:218px}.goal svg{display:none}
+ .build{left:54%}.rescue{width:228px}.alarm{left:47%}
+}
+</style>
+<nav><span>OVERBUILD &nbsp; <small>Rivet &nbsp; / &nbsp; 055b R1</small></span><div id="switcher"></div></nav>
+<main id="scene"></main>
+<script>
+const paths={
+helmet:'<path fill="#ffab0a" d="M8 41V32a24 24 0 0 1 48 0v9"/><path fill="#ffdc36" d="M8 39Q9 13 32 9q13 5 14 31"/><path fill="#ffea72" d="M25 28L23 8q9-6 18 0l-2 20"/><path fill="#ffca0d" d="M4 41q29-8 56 0v9q-28 10-56 0z"/><path stroke="#fff9c6" d="M12 44l15-2"/>',
+cash:'<g transform="rotate(-15 32 32)"><path fill="#19804b" d="M4 18h56v32H4z"/><path fill="#3bdb5d" d="M4 11h56v30H4z"/><path stroke="#acff73" fill="none" d="M12 19h40v14H12z"/><circle cx="32" cy="26" r="9" fill="#9bff4a"/><path fill="#ffdf45" d="M35 11h11v39H35z"/></g>',
+beam:'<path fill="#5583b3" d="M6 24L39 6l20 6v9l-6 3v11l6 2v8L25 61 6 54v-8l6-3V34l-6-2z"/><path fill="#bcefff" d="M6 24L39 6l20 6-34 18z"/><path fill="#80b6e9" d="M6 24l19 6v8l-6-2v12l6 2v11L6 54v-8l6 2V34l-6-2z"/><path d="M25 38l34-17M25 50l34-13" fill="none"/>',
+plan:'<g transform="rotate(12 32 32)"><path fill="#2784e7" d="M9 10h43v43H9z"/><path fill="none" stroke="#baf6ff" stroke-width="2.5" d="M19 18h24v26H19zM31 18v15h12M19 36h6"/><rect x="6" y="6" width="10" height="51" rx="5" fill="#fff"/><rect x="48" y="6" width="10" height="51" rx="5" fill="#ceedff"/></g>',
+tool:'<path fill="#c8e2fc" d="M54 7L43 18l5 6 11-10q6 24-17 22L21 57Q8 63 6 49l22-24Q24 6 43 4z"/><path fill="#ff9c28" d="M23 30l11 12-13 15Q8 63 6 49z"/><circle cx="16" cy="49" r="2"/>',
+exit:'<path fill="#fff" d="M27 5H8v54h19v-9H17V14h10zM22 26h16V13l22 19-22 19V38H22z"/>',
+alert:'<path fill="#ffdc23" d="M27 9Q32 0 37 9L60 50Q63 57 54 57H10Q1 57 4 50Z"/><path stroke-width="7" d="M32 22v12m0 11v1"/>',
+crane:'<path fill="#ffb400" d="M11 56V20H4v-9h11V4h10v7h34v9H25v36h5v5H6v-5z"/><path fill="none" d="M11 21l14 11-14 11 14 12M5 20l10-9 10 9 11-9 11 9 11-9M48 20v14"/><path fill="#ffde48" d="M40 30h16v10H40z"/><path fill="none" d="M48 40v5a6 6 0 1 1-6 6"/>'
+}
+function icon(k){return '<svg aria-hidden="true" viewBox="0 0 64 64" stroke="#151523" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">'+paths[k]+'</svg>'}
+</script>
+<script>
+const types=[
+ ['Office','#39c6ff','+12 / 10s',10,'Earn rent while connected.'],
+ ['Homes','#fd92d2','Residents',12,'Bring tenants to your shops.'],
+ ['Retail','#a4ed49','Shop rent',14,'Earn 2 per resident every 10s.'],
+ ['Generator','#ffa83d','+1 power',24,'Supply power while enabled.'],
+ ['Structural','#949fff','Support',16,'Strengthen the floor below.'],
+ ['Landmark','#ca79ff','25 floors',0,'Reach 25 floors to earn this title.']
+]
+function model(i){
+ const col=types[i][1]
+ const tower='<path fill="#9aabc8" d="M6 23L60 23V64L6 67Z"/><path fill="#2362a4" d="M60 23l33-11v42L60 64Z"/><path fill="#edf8ff" d="M6 23L38 9l55 3-33 14Z"/>'
+ let trim=''
+ for(let x=0;x<4;x++) trim+='<path fill="'+(i===1?'#ffe5aa':'#55d6ff')+'" d="M'+(9+13*x)+' 29h10v26h-10z"/>'
+ for(let j=0;j<3;j++)trim+='<path fill="#3389ce" d="M'+(63+j*10)+' '+(29-j*3.5)+'l7-2v25l-7 3z"/>'
+ if(i===1)trim+='<path fill="#fff" d="M9 44h46v13H9z"/><path stroke="#ff5594" d="M13 49h38"/><path fill="#ff749c" d="M21 16V6h12v6z"/>'
+ if(i===2)trim+='<path fill="#ffe9c8" d="M2 40l6-15h52l-5 15z"/>'+[0,1,2,3].map(j=>'<path fill="#ff4745" d="M'+(3+j*14)+' 40l6-15h6l-6 15Z"/>').join('')
+ if(i===3)trim='<rect x="7" y="26" width="51" height="33" fill="#343659"/><path fill="#ffde38" d="M35 24L18 44h11l-4 14 20-22H34l7-12Z"/><path fill="#b5c2d5" d="M64 27l25-8v30l-25 8Z"/><path d="M68 34l17-6m-17 13l17-6m-17 13l17-6"/>'
+ if(i===4)trim='<path fill="#364367" d="M8 24h51v35H8Z"/><path stroke="#eef0ff" stroke-width="6" d="M10 56l22-28 24 28M63 55l14-30 13 22" fill="none"/>'
+ return '<svg viewBox="0 0 100 76" stroke="#161729" stroke-width="2.6" stroke-linejoin="round"><ellipse cx="50" cy="65" rx="43" ry="7" opacity=".35"/>'+(i===5?'<path fill="#241d46" d="M24 66V39h9V23h9V11h6V1h4v10h6v12h9v16h9v27z"/><rect x="38" y="44" width="24" height="19" rx="3" fill="#fff"/><path d="M43 44v-4a7 7 0 0 1 14 0v4" stroke-width="4" fill="none"/>':tower+trim+'<path fill="'+col+'" d="M5 55l55 2 34-12v9L60 67 5 65Z"/>')+'</svg>'
+}
+const screens=['Tower','Catalogue','Earnings','Overload']
+let current=0,choice=0,braced=false,summary=''
+const scene=document.querySelector('main')
+const tile=(label,k,color,fn,cls='')=>'<button class="tile '+cls+'" style="--c:'+color+'" onclick="'+fn+'" aria-label="'+label+'">'+icon(k)+label+'</button>'
+const track=(percent,c)=>'<div class="track"><i style="width:'+percent+'%;--c:'+c+'"></i></div>'
+function draw(){
+ switcher.innerHTML=screens.map((x,i)=>'<button aria-pressed="'+(i===current)+'" class="'+(i===current?'on':'')+'" onclick="go('+i+')">'+x+'</button>').join('')
+ scene.className=['','menu','earn','danger'][current]+(braced?' relief':'')
+ const goal='<aside class="panel goal row">'+icon('helmet')+'<div><small>3 / 5 · Builder badge</small><strong>Reach floor 5</strong>'+track(60,'#be80ff')+'</div></aside>'
+ const wallet='<div class="wallet out">'+icon('cash')+'<div>$360<span>+$36 / 10s</span></div></div>'
+ const arms='<section class="tools">'+tile('Floors','plan','#39baff','go(1)')+tile('Rent','cash','#7ce548','go(2)')+tile('Inspect','tool','#bc81ff','inspect()')+'</section>'
+ const alerts=tile('Evacuate','exit','#ff534d','message(0)','evac')
+ const mode=types[choice]
+ scene.innerHTML=alerts+(current!==3?goal:'')+(current===0?arms+wallet+
+ '<div class="float">+$12<small>F3 rent</small></div><button class="status panel" onclick="inspect()"><div class="row">Stable <strong>23.4%</strong></div>'+track(23.4,'#7bf663')+'<div class="row">Load limit <span>100%</span></div></button>'+
+ '<button class="tile build" onclick="go(1)">'+icon('crane')+'Build F4 <b>$120</b></button>':
+ current===1?'<article class="panel catalog"><header class="head"><div class="row">'+icon('plan')+'Floor plans</div><button aria-label="Close" class="tile close" onclick="go(0)">×</button></header><div class="inner"><div class="row meta">Choose floor 4 <strong>$360 available</strong></div><div class="cards">'+types.map(([name,c,desc],i)=>'<button aria-pressed="'+(choice===i)+'" class="card '+(choice===i?'selected':'')+'" onclick="pick('+i+')"><div class="art" style="--c:'+c+'">'+model(i)+'</div><strong>'+name+'</strong><span>'+desc+'</span></button>').join('')+'</div><div class="foot row"><div>'+mode[4]+'<br><b>'+(choice===5?'Milestone title':mode[0]+' · +'+mode[3]+' WU')+'</b></div>'+(choice===5?'<strong>Locked</strong>':'<button class="tile" onclick="message(1)">Preview · $120</button>')+'</div></div></article>':
+ current===2?wallet+'<article class="panel ledger"><header class="head"><div class="row">'+icon('cash')+'Rent</div><button class="tile close" aria-label="Close" onclick="go(0)">×</button></header><div class="inner">'+[3,2,1].map(i=>'<div class="row tenant">'+model(0)+'<div>F'+i+' · Office<br><span>Operating</span></div><button class="locate" aria-label="Locate floor '+i+'" onclick="locate('+i+')">+$12 ›</button></div>').join('')+'<div class="row meta">Every 10s <strong>+$36</strong></div></div></article>':
+ '<div class="hot alarm row" >'+icon('alert')+'<div>'+(braced?'Caution':'Overload')+'<small>Floor 1 · East posts</small></div></div><span class="target" aria-hidden="true">!</span><article class="panel rescue"><div class="tape"></div><div class="row">Load <strong>'+(braced?'94.1%':'122.3%')+'</strong></div>'+track(braced?94.1:100,braced?'orange':'#ff5044')+'<p>'+(braced?'Wear paused · 15s left<br>After expiry: 122.3%':'Over the 100% limit<br>Brace to reach 94.1% for 20s')+'</p><div class="note">A footing upgrade won’t help these posts.</div>'+tile(braced?'Review options':'Brace · Free','beam','#ffcf2e',braced?'message(2)':'brace()')+'</article>')
+}
+function go(i){current=i;braced=false;draw()}
+function pick(i){choice=i;draw();document.querySelector('.selected').focus({preventScroll:true})}
+function brace(){braced=true;draw();document.querySelector('.rescue .tile').focus()}
+function locate(i){
+ go(0)
+ const pin=scene.querySelector('.float')
+ pin.style.top=(40+(3-i)*12)+'%'
+ pin.innerHTML='F'+i+' · Office<small>+$12 / 10s</small>'
+}
+function inspect(){message(3)}
+function message(n){
+ const txt=['Evacuate to spawn','Preview '+types[choice][0]+' · $120','Repair options','Floor 1 · Stable'][n]
+ const detail=['The live action returns you to safety.','The crane delivers a preview. Buy confirms the charge.','Check the east posts before the brace expires. Permanent repairs are planned for 055h.','23.4% of capacity used. Select Overload in the review bar to see a damaged example.'][n]
+ document.getElementById('info').innerHTML='<strong>'+txt+'</strong><p>'+detail+'</p><button class="tile" onclick="this.parentElement.close()">Back to mockup</button>'
+ document.getElementById('info').showModal()
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]'))go(0)})
+draw()
+</script>
+<dialog id="info" class="panel"></dialog>
+<style>
+#info{color:white;max-width:min(335px,95vw);padding:20px}
+#info::backdrop{background:#10132299}
+.ledger{position:absolute;top:164px;right:var(--pad);width:320px;padding:0}
+.ledger .head{--c:#4ed577}
+.tenant{border-radius:12px;background:#10142b;padding:7px;margin-bottom:9px}
+.tenant span,.tenant b{color:var(--lime);font-size:16px}.tenant b{margin-left:auto}
+.tenant svg{width:52px;height:45px}
+.target{position:absolute;background:#ff4942;left:57%;top:52%;border:4px solid #210e21;border-radius:50%;color:white;font-size:31px;width:46px;height:46px;display:grid;place-items:center;box-shadow:0 0 0 5px #ffcc38,0 0 0 10px #ff733470}
+.rescue .tile{margin-top:12px}
+
+@media(max-height:610px),(max-width:700px){.ledger{top:118px;width:min(303px,92%);max-height:calc(100% - 130px);overflow:auto}.ledger .inner{padding:11px}.tenant{padding:3px}.earn .wallet{display:none}}
+@media(max-width:700px){.target{left:64%;top:47%}}
+ .locate{margin-left:auto;background:#174234;color:#9dff94;border:2px solid #439977;border-radius:11px;padding:0 8px;height:44px;font-size:16px}
+ .relief .alarm{--c:#ff9f26}.relief .target{background:#ef8812}
+ .relief:after{background:linear-gradient(transparent 65%,#4b1f2455)}
+ .target{top:55%;left:54%}
+ .menu .goal{top:12px}
+ @media(min-width:701px) and (min-height:651px) and (max-height:780px){
+ .menu .goal{padding:6px}.menu .goal svg{height:44px}.menu .goal strong{font-size:18px;margin:0 0 4px}
+ .catalog{top:57%}.art svg{height:84px}.cards{gap:9px}
+ }
+ @media(max-width:700px){.target{left:64%;top:51%}.ledger{top:116px}}
+ @media(max-height:540px) and (min-width:701px){
+ .ledger{width:285px;top:107px;max-height:calc(100% - 112px)}
+ .ledger .inner{padding:6px 10px}.ledger .head{padding:1px 8px 6px}
+ .tenant{margin-bottom:4px;padding:0 6px;font-size:15px}.tenant span{font-size:13px}
+ .tenant svg{height:36px}.ledger .meta{font-size:16px}
+ .catalog .head{padding:1px 8px 6px}
+ .catalog .inner{padding:8px 11px}
+ .catalog .art svg{height:46px}
+ .build{left:59%}
+ }
+ @media(max-height:800px) and (max-width:700px){
+ .art svg{height:49px}.catalog{top:56%}.menu .goal{top:6px}
+ .foot div{line-height:1.1}
+ }
+ @media(max-width:360px){nav button{font-size:13px;padding:0 8px}}
+@media(max-width:1000px),(max-height:650px){.goal small{font-size:11px;letter-spacing:0}}
+@media(max-width:700px),(max-height:540px){
+ .tools .tile,.evac{flex-direction:column;font-size:13px;gap:0;padding:3px 4px 9px;min-width:62px;-webkit-text-stroke-width:3px;text-shadow:0 1px var(--ink)}
+ .tools .tile svg,.evac svg{width:28px;height:28px}
+ .goal{width:min(274px,calc(100% - 104px))}
+ .alarm{width:auto}
+}
+@media(max-height:540px) and (min-width:701px){
+ .goal{width:222px}.wallet{bottom:15px;left:105px}.status{right:18px;bottom:105px}
+ .tools{top:22%;gap:10px}.tools .tile{flex-direction:row;gap:5px;padding:5px 9px 10px;font-size:16px}
+}
+@media(max-width:700px){.alarm{width:calc(100% - 104px)}.wallet,.status{bottom:134px}.tools{gap:10px}}
+</style></html>
