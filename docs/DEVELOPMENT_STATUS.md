@@ -18,11 +18,17 @@ One worker, zero subagents from c2df4ff. Used UI/UX Pro Max, frontend-design, ve
 
 One worker, zero subagents from 3b89bba. Used UI/UX Pro Max, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [Studio evidence](visual-prototypes/055c/README.md) links the 055c checkpoint, Rivet module, gallery, checks and updated 006 tokens. Desktop, both phone orientations and Xbox fit passed. Mouse, simulated touch and Generic Gamepad confirmed activation. Legacy start passed. The isolated kit leaves gameplay intact. The test sheet overlaps legacy phone UI and pending selection can move to legacy controls. Verify focus return and evacuation in the HUD phase.
 
-**055d–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055d | HUD and navigation | Active**
+
+**055d1 | Live Rivet readout | Passed**
+
+One worker, zero subagents from 916a7a6. V3 split the readout and menu integration before implementation. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, configs, unit testing and computer use. [Checkpoint, observer and Studio evidence](visual-prototypes/055d1/README.md). Published recurring rent and foundation price. Displayed balance, rent, five-floor progress, objective and peak load. Verified first rent, 122.3% overload and disconnected state. Fixed phone overlap. Four Studio sizes passed warning fit. Menu focus and evacuation while panels are open remain unresolved.
+
+**055d2 and 055e–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055d, HUD and navigation.
+**Next action** Await authorization for 055d2, navigation and evacuation.
 
 ### Historical 055 evidence before owner validation
 
