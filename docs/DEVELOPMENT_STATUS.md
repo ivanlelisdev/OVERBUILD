@@ -32,21 +32,23 @@ One worker, zero subagents from 3b89bba. Used UI/UX Pro Max, verification-before
 
 **055d | HUD and navigation | Active**
 
-**055d1 | Live Rivet HUD | Blocked · Owner requested changes**
+**055d1 | Live Rivet HUD | Passed · Owner approved revision 2f23d18**
 
-One worker, zero subagents from 40dc74f. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer use. [Checkpoint, live observer, matched views and limitations](visual-prototypes/055d1-live/README.md). Rebuilt the HUD around the edges in ExplorationHUD, FoundationPrompt and AudioMix. Verified spawn, 022, three-office cash and rent, 038a overload, five safe rectangles and preview entry. Owner requested changes before approval of blob 61a61ff. No visual deviations accepted. Keep 055d2 blocked until the revised live HUD passes owner review.
+One worker, zero subagents from c01b96f using the same skills listed below. [Revision 2f23d18](../studio/055d1-settings.rbxlx) changes AudioMix only. The [HUD](visual-prototypes/055d1-live/SettingsHUD.jpg) now opens [Settings](visual-prototypes/055d1-live/Settings.jpg) with five audio controls and Reduce Motion. Preferences last one session. [Studio check](../tests/055d1-settings.client.luau) passed after lowering Music, muting, restoring, enabling reduced motion and reopening. Expected and observed 90% music, motion reduction on, visible Evacuate, fitting text and 44 px minimum controls at 1279 × 662, 374 × 608 and 666 × 316. Foundation retry charged once. Three offices showed +$36 / 10s and 23.4% after closing.
+
+One worker, zero subagents from 40dc74f. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer use. [Checkpoint, live observer, matched views and limitations](visual-prototypes/055d1-live/README.md). Rebuilt the HUD around the edges in ExplorationHUD, FoundationPrompt and AudioMix. Verified spawn, 022, three-office cash and rent, 038a overload, five safe rectangles and preview entry. Owner requested changes before approval of blob 61a61ff. The owner subsequently approved the revised HUD above.
 
 **Historical readout evidence**
 
 One worker, zero subagents from 916a7a6. V3 split the readout and menu integration before implementation. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, configs, unit testing and computer use. [Checkpoint, observer and Studio evidence](visual-prototypes/055d1/README.md). Published recurring rent and foundation price. Displayed balance, rent, five-floor progress, objective and peak load. Verified first rent, 122.3% overload and disconnected state. Fixed phone overlap. Four Studio sizes passed warning fit. Menu focus and evacuation while panels are open remain unresolved.
 
-**055d2 | Blocked pending 055d1**
+**055d2 | Planned**
 
 **055e–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Confirm the requested visual revisions for 055d1 before resubmitting the live HUD.
+**Next action** Wait for authorization for 055d2.
 
 ### Historical 055 evidence before owner validation
 
