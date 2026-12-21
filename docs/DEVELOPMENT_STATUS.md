@@ -2,11 +2,15 @@
 
 Use [Development Bible V2](references/development-bible-v2.md) for the roadmap and the [Structural Engineering and Destruction Bible](references/structural-engineering-and-destruction-bible.md) for structural design. The original Development Bible is deferred.
 
+**055 | First-session guidance | Awaiting Studio**
+
+One worker, zero subagents from d749c5b. Used verification-before-completion, UI/UX Pro Max, rbx-docs-search, rbx-device-simulator-lua and computer-use. [Playable checkpoint](../studio/055-guidance.rbxlx) adds a foundation button and staged objectives through rent, inspection and temporary bracing. [Client observer](../tests/055-guide.client.luau) and [Studio evidence](visual-prototypes/055/README.md) verified a 12-cash payment, risk display and confirmed brace. Simulated phone overload fell from 122.3% to 94.1% and returned after expiry. No uncoached player, physical-device or multiplayer result yet.
+
+**Next action** Observe one new player in 055 from spawn through first rent, warning recognition and independent reinforcement before advancing.
+
 **054 | Eco-modern facade | Passed in solo Studio**
 
 One worker, zero subagents from 10dfebd. Used verification-before-completion, rbx-docs-search and computer-use. [Playable baseline](../studio/054-eco.rbxlx) adds the three finish choices to Inspect and a decorative street terrace. [Test](../tests/054-terraces.client.luau) and [Studio views and results](visual-prototypes/054/README.md) verified six transitions, ten-stud terrace spacing, stable load and office rent. Collapse motion, multiplayer, physical devices and persistence remain unverified.
-
-**Next action** Await authorization for 055, first-session guidance.
 
 **053b | Production footprint integration | Passed in solo Studio**
 
