@@ -110301,38 +110301,38 @@ local V,C,rgb=Vector3.new,CFrame.new,Color3.fromRGB
 local function rot(x,y,z)
     return CFrame.Angles(math.rad(x),math.rad(y),math.rad(z))
 end
-local skin=rgb(205,120,70)
-local yellow=rgb(255,192,9)
-local black=rgb(23,19,28)
-local hair=rgb(37,29,32)
-local grey=rgb(119,115,131)
-local navy=rgb(34,51,106)
-local denim=rgb(48,78,145)
-local orange=rgb(255,103,11)
-local white=rgb(226,230,241)
-local boot=rgb(48,43,50)
-local leather=rgb(83,51,39)
-local brass=rgb(175,105,54)
-local silver=rgb(189,197,211)
+local white,black=rgb(255,255,255),rgb(23,19,28)
+-- Studio 3D Importer centers relative to the FBX origin, converted from metres to studs.
+local centers={
+    ArmLeft=C(1.25691,3.30891,0),
+    ArmRight=C(-1.25691,3.30891,0),
+    Brow=C(-0.22482,4.77146,0.6336),
+    BrowLeft=C(0.22482,4.77146,0.6336),
+    Head=C(0,4.79332,0.0945),
+    Legs=C(0,1.05187,0.1098),
+    PalmLeft=C(1.3698,2.4858,0.03555),
+    PalmRight=C(-1.3698,2.4858,0.03555),
+    Smile=C(0,4.1976,0.6201),
+    Teeth=C(0,4.2273,0.6498),
+    Tongue=C(0,4.0842,0.6444),
+    Torso=C(0,2.6874,0.10305),
+}
 local model=Instance.new("Model")
 model.Name="ForemanHank"
-local function part(name,size,color,shape)
-    local p=Instance.new("Part")
+local function part(name,size,color,shape,p)
+    p=p or Instance.new("Part")
     p.Name,p.Size,p.Color=name,size,color
     p.CanCollide,p.CanTouch,p.CanQuery,p.Massless=false,false,false,true
     p.Material=Enum.Material.SmoothPlastic
-    if shape==Enum.PartType.Ball then
-        Instance.new("SpecialMesh",p).MeshType=Enum.MeshType.Sphere
-    elseif shape then p.Shape=shape end
+    if shape then p.Shape=shape end
     p.Parent=model
     return p
 end
 local root=part("Root",V(.1,.1,.1),black)
 root.Anchored,root.Transparency=true,1
 model.PrimaryPart=root
-local ball=Enum.PartType.Ball
-local function attach(parent,name,size,color,cf,shape)
-    local p=part(name,size,color,shape)
+local function attach(parent,name,size,color,cf,shape,mesh)
+    local p=part(name,size,color,shape,mesh)
     p.CFrame=parent.CFrame*cf
     local joint=Instance.new("Weld")
     joint.Part0,joint.Part1,joint.C0=parent,p,cf
@@ -110349,84 +110349,35 @@ local function pivot(parent,name,cf)
     motor.Parent=parent
     return p,function(pose) motor.C0=cf*pose end
 end
-local chest,spine=pivot(root,"Waist",C(0,1.95,0))
--- Blender body converted to native parts, Z up to Y up and fitted to avatar joints.
-attach(chest,"Shirt",V(1.632,1.672,0.9),navy,C(0,0.783,0))
-attach(chest,"Back panel",V(1.598,1.496,0.117),orange,C(0,0.845,-0.42))
-attach(chest,"Belt",V(1.708,0.304,1.001),leather,C(0,0,0))
-attach(chest,"Buckle",V(0.374,0.313,0.085),silver,C(0,0,0.52))
-attach(chest,"Inset",V(0.246,0.188,0.034),leather,C(0,0,0.572))
-attach(chest,"Button",V(0.078,0.088,0.054),denim,C(0,0.422,0.454),ball)
-attach(chest,"Button",V(0.078,0.088,0.054),denim,C(0,0.748,0.454),ball)
-attach(chest,"Button",V(0.078,0.088,0.054),denim,C(0,1.074,0.454),ball)
-attach(chest,"Vest",V(0.621,1.514,1.044),orange,C(0.54,0.88,0))
-attach(chest,"Reflector",V(0.161,1.433,1.062),white,C(0.599,0.928,0))
-attach(chest,"Band",V(0.602,0.172,1.076),white,C(0.541,0.496,0))
-attach(chest,"Collar",V(0.123,0.373,0.109),navy,C(0.153,1.426,0.49)*rot(0,0,36.1))
-attach(chest,"Vest",V(0.621,1.514,1.044),orange,C(-0.54,0.88,0))
-attach(chest,"Reflector",V(0.161,1.433,1.062),white,C(-0.599,0.928,0))
-attach(chest,"Band",V(0.602,0.172,1.076),white,C(-0.541,0.496,0))
-attach(chest,"Collar",V(0.123,0.373,0.109),navy,C(-0.153,1.426,0.49)*rot(0,0,-36.1))
-attach(chest,"Tool pouch",V(0.519,0.62,0.297),brass,C(0.585,-0.194,0.531))
-attach(chest,"Flap",V(0.527,0.235,0.131),brass,C(0.585,-0.04,0.658))
-attach(chest,"Snap",V(0.083,0.086,0.031),silver,C(0.585,-0.05,0.728),ball)
-attach(chest,"Spanner",V(0.096,0.634,0.082),silver,C(-0.553,-0.339,0.561)*rot(0,0,-7.33))
-attach(chest,"End",V(0.157,0.171,0.085),silver,C(-0.593,-0.634,0.561),ball)
-attach(root,"Cargo",V(0.831,1.444,0.864),denim,C(0.445,1.148,0))
-attach(root,"Pocket",V(0.161,0.506,0.609),denim,C(0.836,1.028,0))
-attach(root,"Pocket flap",V(0.118,0.176,0.637),denim,C(0.886,1.19,0))
-attach(root,"Hem",V(0.862,0.222,0.92),denim,C(0.445,0.595,0))
-attach(root,"Boot",V(0.858,0.496,1.187),boot,C(0.445,0.314,0.11))
-attach(root,"Sole",V(0.872,0.165,1.197),black,C(0.445,0.082,0.11))
-attach(root,"Cargo",V(0.831,1.444,0.864),denim,C(-0.445,1.148,0))
-attach(root,"Pocket",V(0.161,0.506,0.609),denim,C(-0.836,1.028,0))
-attach(root,"Pocket flap",V(0.118,0.176,0.637),denim,C(-0.886,1.19,0))
-attach(root,"Hem",V(0.862,0.222,0.92),denim,C(-0.445,0.595,0))
-attach(root,"Boot",V(0.858,0.496,1.187),boot,C(-0.445,0.314,0.11))
-attach(root,"Sole",V(0.872,0.165,1.197),black,C(-0.445,0.082,0.11))
-attach(chest,"WrenchJaw",V(.26,.24,.09),silver,C(-.5,-.075,.57),ball)
-attach(chest,"JawGap",V(.11,.13,.05),leather,C(-.5,.01,.62))
-local head,neck=pivot(chest,"Neck",C(0,1.61,0))
-local face=attach(head,"Head",V(1.49,1.39,1.29),skin,C(0,.68,0))
-local mesh=Instance.new("SpecialMesh",face)
-mesh.MeshType=Enum.MeshType.Head
-mesh.Scale=V(1.15,1,1.15)
-attach(head,"Hair",V(1.56,.86,.73),hair,C(0,.91,-.37),ball)
-local brows={}
-for _,s in {-1,1} do
-    attach(head,"Ear",V(.24,.36,.27),skin,C(s*.76,.62,0),ball)
-    attach(head,"Temple",V(.16,.46,.41),grey,C(s*.745,.94,.05))
-    attach(head,"Eye",V(.135,.235,.105),black,C(s*.29,.76,.686),ball)
-    attach(head,"Glint",V(.038,.05,.03),white,C(s*.29-.02,.804,.737),ball)
-    local brow=attach(head,"Brow",V(.35,.1,.09),hair,C(s*.32,.99,.66),ball)
-    brows[s]=brow.Weld
-    attach(head,"Moustache",V(.59,.24,.21),hair,C(.22*s,.485,.725)*rot(0,0,-s*13),ball)
+local function mesh(parent,name)
+    local p=script:WaitForChild(name):Clone()
+    local offset=parent.CFrame:ToObjectSpace(centers[name]*rot(0,180,0))
+    return attach(parent,name,p.Size/.28,white,offset,nil,p)
 end
-local smile=attach(head,"Smile",V(.48,.33,.11),hair,C(0,.37,.686),ball)
-local teeth=attach(head,"Teeth",V(.38,.105,.06),white,C(0,.337,.742),ball)
-attach(head,"Helmet",V(1.95,1.06,1.85),yellow,C(0,1.55,0),ball)
-attach(head,"Brim",V(2.17,.21,2.32),yellow,C(0,1.34,.14),ball)
-for i=-1,1 do attach(head,"Ridge",V(.143,1.09,1.83),yellow,C(.32*i,1.594,0),ball) end
-attach(head,"Pencil",V(.085,.085,.93),yellow,C(-.864,.91,-.07)*rot(19,0,0))
-attach(head,"Lead",V(.06,.06,.13),black,C(-.864,1.075,-.555)*rot(19,0,0))
-local arms={}
+mesh(root,"Legs")
+local chest,spine=pivot(root,"Waist",C(0,2.214,0))
+mesh(chest,"Torso")
+local head,neck=pivot(chest,"Neck",C(0,1.63,0))
+mesh(head,"Head")
+local smile=mesh(head,"Smile")
+local teeth=mesh(head,"Teeth")
+local tongue=mesh(head,"Tongue")
+local mouthSize=smile.Size
+local arms,brows={},{}
 for _,s in {-1,1} do
-    local arm,shoulder=pivot(chest,s>0 and "RightShoulder" or "LeftShoulder",C(s*1.18,1.28,0))
-    attach(chest,"ShoulderSeam",V(.65,.62,.74),navy,C(s*1.057,1.28,0),ball)
-    attach(arm,"Sleeve",V(.64,.87,.84),navy,C(0,-.14,0))
-    attach(arm,"Roll",V(.69,.22,.88),denim,C(0,-.51,0))
-    local lower,bend=pivot(arm,"Elbow",C(0,-.64,0))
-    attach(lower,"Forearm",V(.52,.71,.58),skin,C(0,-.275,0))
-    local hand,wrist=pivot(lower,"Wrist",C(0,-.56,0))
-    attach(hand,"Palm",V(.55,.48,.59),skin,C(0,-.2,0))
-    attach(hand,"Thumb",V(.22,.31,.25),skin,C(-s*.24,-.17,.23),ball)
-    arms[s]={shoulder,bend,wrist}
+    local side=s<0 and "Right" or "Left"
+    local brow=mesh(head,s<0 and "Brow" or "BrowLeft").Weld
+    brows[s]={brow,brow.C0}
+    local arm,shoulder=pivot(chest,side.."Shoulder",C(s*1.2015,1.386,0))
+    mesh(arm,"Arm"..side)
+    local lower,bend=pivot(arm,side.."Elbow",C(s*.09,-.69,0))
+    mesh(lower,"Palm"..side)
+    arms[s]={shoulder,bend}
 end
-local finger=attach(model.LeftShoulder.Elbow.Part1,"Index",V(.18,.55,.18),skin,C(-.12,-1.2,.17))
-local plan=attach(chest,"Blueprint",V(1.86,1.1,.055),rgb(17,113,210),C(0,.76,1.27)*rot(27,0,0))
+local plan=attach(chest,"Blueprint",V(2.12,1.1,.055),rgb(17,113,210),C(0,.63,1.3)*rot(27,0,0))
 local paper={plan}
 for _,s in {-1,1} do
-    table.insert(paper,attach(plan,"Scroll",V(1.22,.16,.16),white,C(s*.92,0,0)*rot(0,0,90),Enum.PartType.Cylinder))
+    table.insert(paper,attach(plan,"Scroll",V(1.22,.16,.16),white,C(s*1.06,0,0)*rot(0,0,90),Enum.PartType.Cylinder))
     table.insert(paper,attach(plan,"Grid",V(1.37,.028,.02),white,C(0,s*.34,.033)))
     for i=1,2 do table.insert(paper,attach(plan,"Grid",V(.025,.7,.02),white,C(s*i*.325,0,.033))) end
 end
@@ -110444,22 +110395,20 @@ local function pose(name,t)
     local point=name=="Point" and a or 0
     local read=name=="Inspect" and a or 0
     local warn=name=="React" and a or 0
-    spine(rot(read*6-warn*5,-point*13,0))
-    neck(rot(read*15-wave*5,-point*20,wave*6))
+    spine(rot(read*6-warn*5,point*10,0))
+    neck(rot(read*15-wave*5,point*2,wave*6))
     for s,w in brows do
-        w.C0=C(s*.32,.982+.042*wave+.045*point*s,.7)*rot(0,0,-s*(6+17*warn-16*read))
+        w[1].C0=C(0,.04*wave+.05*point*s,0)*w[2]*rot(0,0,s*(31*warn-14*read))
     end
-    smile.Size=V(.42,.21+.15*wave-.1*warn,.13)
+    smile.Size=mouthSize*V(1,1-.7*warn-.52*read,1)
     teeth.Transparency=(warn+read>.3) and 1 or 0
+    tongue.Transparency=teeth.Transparency
     local swing=moving and 14*math.sin(t*7) or 0
-    local right,left=arms[1],arms[-1]
-    right[1](rot(-read*43,0,7+wave*93))
-    right[2](rot(-10-read*37,0,wave*(70+swing)))
-    right[3](rot(0,0,-wave*swing))
-    left[1](rot(-read*43-point*77-warn*78,0,-7-point*20-warn*26))
-    left[2](rot(-10-read*37-point*3-warn*62,0,0))
-    left[3](rot(-warn*24,0,0))
-    finger.Transparency=point>.85 and 0 or 1
+    local right,left=arms[-1],arms[1]
+    right[1](C(.11*wave,0,0)*rot(-read*43,0,-wave*90+read*7))
+    right[2](rot(-read*37,0,-wave*(62+swing)))
+    left[1](rot(-read*43-point*79-warn*78,0,-point*10+warn*26-read*7))
+    left[2](rot(-read*37-point*3-warn*62,0,0))
     for _,item in paper do item.Transparency=read>.96 and 0 or 1 end
     model:SetAttribute("Pose",name or "Idle")
 end
@@ -110507,7 +110456,7 @@ local loop=run.PreSimulation:Connect(function(dt)
     local facing=baseFrame
     if action=="Point" then
         local target=site.Deck.Position+V(0,.5,0)
-        facing=CFrame.lookAt(root.Position,root.Position*2-target)*rot(0,45,0)
+        facing=CFrame.lookAt(root.Position,root.Position*2-target)*rot(0,-12,0)
     elseif dist<12 and dist>2 then
         local flat=V(delta.X,0,delta.Z)
         if flat.Magnitude>1 then facing=CFrame.lookAt(root.Position,root.Position-flat) end
@@ -110528,7 +110477,18 @@ local loop=run.PreSimulation:Connect(function(dt)
     end
 end)
 script.Destroying:Connect(function() loop:Disconnect() model:Destroy() end)
-]]></ProtectedString><string name="Name">Foreman</string></Properties></Item>
+]]></ProtectedString><string name="Name">Foreman</string></Properties><Item class="MeshPart" referent="RBX055MArmLeft"><Properties><string name="Name">ArmLeft</string><Content name="MeshId"><url>rbxassetid://75474067183218</url></Content><Vector3 name="InitialSize"><X>0.22845014929771423</X><Y>0.2766450047492981</Y><Z>0.2404080033302307</Z></Vector3><Vector3 name="size"><X>0.22845014929771423</X><Y>0.2766450047492981</Y><Z>0.2404080033302307</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MArmRight"><Properties><string name="Name">ArmRight</string><Content name="MeshId"><url>rbxassetid://131372125451576</url></Content><Vector3 name="InitialSize"><X>0.22845014929771423</X><Y>0.2766450047492981</Y><Z>0.2404080033302307</Z></Vector3><Vector3 name="size"><X>0.22845014929771423</X><Y>0.2766450047492981</Y><Z>0.2404080033302307</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MBrow"><Properties><string name="Name">Brow</string><Content name="MeshId"><url>rbxassetid://78936142162058</url></Content><Vector3 name="InitialSize"><X>0.08677041530609131</X><Y>0.03370499610900879</Y><Z>0.023688003420829773</Z></Vector3><Vector3 name="size"><X>0.08677041530609131</X><Y>0.03370499610900879</Y><Z>0.023688003420829773</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MBrowLeft"><Properties><string name="Name">BrowLeft</string><Content name="MeshId"><url>rbxassetid://83364742176652</url></Content><Vector3 name="InitialSize"><X>0.08677041530609131</X><Y>0.03370499610900879</Y><Z>0.023688003420829773</Z></Vector3><Vector3 name="size"><X>0.08677041530609131</X><Y>0.03370499610900879</Y><Z>0.023688003420829773</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MHead"><Properties><string name="Name">Head</string><Content name="MeshId"><url>rbxassetid://123277139832341</url></Content><Vector3 name="InitialSize"><X>0.5720399618148804</X><Y>0.5523383617401123</Y><Z>0.5543999671936035</Z></Vector3><Vector3 name="size"><X>0.5720399618148804</X><Y>0.5523383617401123</Y><Z>0.5543999671936035</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MLegs"><Properties><string name="Name">Legs</string><Content name="MeshId"><url>rbxassetid://133553470307703</url></Content><Vector3 name="InitialSize"><X>0.560196042060852</X><Y>0.5890500545501709</Y><Z>0.3351600170135498</Z></Vector3><Vector3 name="size"><X>0.560196042060852</X><Y>0.5890500545501709</Y><Z>0.3351600170135498</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MPalmLeft"><Properties><string name="Name">PalmLeft</string><Content name="MeshId"><url>rbxassetid://87072686584746</url></Content><Vector3 name="InitialSize"><X>0.1956026554107666</X><Y>0.2931407690048218</Y><Z>0.21621599793434143</Z></Vector3><Vector3 name="size"><X>0.1956026554107666</X><Y>0.2931407690048218</Y><Z>0.21621599793434143</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MPalmRight"><Properties><string name="Name">PalmRight</string><Content name="MeshId"><url>rbxassetid://105757162857763</url></Content><Vector3 name="InitialSize"><X>0.1956026554107666</X><Y>0.2931407690048218</Y><Z>0.21621599793434143</Z></Vector3><Vector3 name="size"><X>0.1956026554107666</X><Y>0.2931407690048218</Y><Z>0.21621599793434143</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MSmile"><Properties><string name="Name">Smile</string><Content name="MeshId"><url>rbxassetid://138742737008409</url></Content><Vector3 name="InitialSize"><X>0.14540401101112366</X><Y>0.09324002265930176</Y><Z>0.013859987258911133</Z></Vector3><Vector3 name="size"><X>0.14540401101112366</X><Y>0.09324002265930176</Y><Z>0.013859987258911133</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MTeeth"><Properties><string name="Name">Teeth</string><Content name="MeshId"><url>rbxassetid://101806404005041</url></Content><Vector3 name="InitialSize"><X>0.12700799107551575</X><Y>0.03479123115539551</Y><Z>0.0075599998235702515</Z></Vector3><Vector3 name="size"><X>0.12700799107551575</X><Y>0.03479123115539551</Y><Z>0.0075599998235702515</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MTongue"><Properties><string name="Name">Tongue</string><Content name="MeshId"><url>rbxassetid://100396742645151</url></Content><Vector3 name="InitialSize"><X>0.06249599903821945</X><Y>0.01839590072631836</Y><Z>0.005039989948272705</Z></Vector3><Vector3 name="size"><X>0.06249599903821945</X><Y>0.01839590072631836</Y><Z>0.005039989948272705</Z></Vector3></Properties></Item>
+<Item class="MeshPart" referent="RBX055MTorso"><Properties><string name="Name">Torso</string><Content name="MeshId"><url>rbxassetid://85179086426693</url></Content><Vector3 name="InitialSize"><X>0.5065200328826904</X><Y>0.6768720149993896</Y><Z>0.3588480055332184</Z></Vector3><Vector3 name="size"><X>0.5065200328826904</X><Y>0.6768720149993896</Y><Z>0.3588480055332184</Z></Vector3></Properties></Item></Item>
 			<Item class="LocalScript" referent="RBX033HUD">
 				<Properties>
 					<ProtectedString name="Source"><![CDATA[-- Local readout only. Construction, balances and structural results belong to the server.
