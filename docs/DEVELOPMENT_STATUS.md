@@ -84,11 +84,15 @@ One worker, zero subagents from fbb7b9c. Used frontend-design, ui-ux-pro-max, te
 
 One worker, zero subagents from eb87089. Owner deferred G4 until more systems are playable and approved the [Hank character sheet](visual-prototypes/055l/Hank.png) and [interaction flow](visual-prototypes/055l/README.md) for design only. G4 remains open, 055k has no tester pass and 055 remains active. Used imagegen, frontend-design, ui-ux-pro-max, e2e-testing and verification-before-completion. [Clickable prototype](visual-prototypes/055l/index.html), eight lesson scripts, three review views and review.cjs under docs/visual-prototypes/055l. Chrome passed 25 beats across five states and five viewport sizes, two walkthroughs, replay and interruption checks. The 260-second budget is unmeasured. No model, live tutorial, Studio validation or reward grant in this phase.
 
-**055m–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055m | Foreman model, rig and gestures | Passed**
+
+One worker, zero subagents from 9951de4. [Blender source, Studio captures, tests and skills](visual-prototypes/055m/README.md) · [055m checkpoint](../studio/055m-foreman.rbxlx). Converted Hank’s Blender body to native parts and animated eight joints locally. Verified 60 pose samples, interruption, departure, automatic greeting on return and a single $80 foundation debit. Hank stands beside the plot entrance pending a construction office. Only Wave triggers automatically. Lessons remain unwired. G2 and G4 remain open.
+
+**055n–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055m, foreman modeling, rigging and animation.
+**Next action** Await authorization for 055n, construction and earnings lessons 1–5.
 
 ### Historical 055 evidence before owner validation
 
