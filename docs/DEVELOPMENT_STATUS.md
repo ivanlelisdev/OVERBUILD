@@ -68,11 +68,15 @@ One worker, zero subagents from 0427779. Used verification-before-completion, rb
 
 One worker, zero subagents from c87dc5b. Used test-driven-development, verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. [055h place](../studio/055h-interventions.rbxlx), [T19–T20 evidence and seven tests/055h scripts](visual-prototypes/055h/README.md). Server quotes, cancellation and one-charge commits. Matched rescues held below capacity for 20 s after expiry. Owner-approved $30 connected repair, $80 footing and free no-refund top generator removal tested. Severe wear rejected stale repair. Late loss preserved two operations, salvage and selective rebuild. Solo scripted timing only. Player controls and selection time remain unverified. G2 deferred.
 
-**055i–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055i | Inspection and repair controls | Passed**
+
+One worker, zero subagents from 2e9955b. Used frontend-design, ui-ux-pro-max, test-driven-development, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [055i place](../studio/055i-inspection.rbxlx), [client check](../tests/055i-inspect.client.luau) and [Studio evidence](visual-prototypes/055i/README.md). Inspect → Repairs selects the limiting socket and compares instant cost, current load and brace expiry. F1 SW rejected ineffective footing work at 128.2% after expiry. Repair, base upgrade and zero-cash F6 removal each reached 93.75%. Solo desktop and phone simulator checks passed. Physical gamepad, device and player timing remain unverified. G2 deferred and G3 open.
+
+**055j–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055i, inspection and repair controls.
+**Next action** Await authorization for 055j, physical construction and repair feedback, T21 and G3.
 
 ### Historical 055 evidence before owner validation
 
