@@ -72,11 +72,15 @@ One worker, zero subagents from c87dc5b. Used test-driven-development, verificat
 
 One worker, zero subagents from 2e9955b. Used frontend-design, ui-ux-pro-max, test-driven-development, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [055i place](../studio/055i-inspection.rbxlx), [client check](../tests/055i-inspect.client.luau) and [Studio evidence](visual-prototypes/055i/README.md). Inspect → Repairs selects the limiting socket and compares instant cost, current load and brace expiry. F1 SW rejected ineffective footing work at 128.2% after expiry. Repair, base upgrade and zero-cash F6 removal each reached 93.75%. Solo desktop and phone simulator checks passed. Physical gamepad, device and player timing remain unverified. G2 deferred and G3 open.
 
-**055j–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055j | Visible construction, reinforcement and repair | Passed · T21 and G3 passed**
+
+One worker, zero subagents from 3e6e375. Used test-driven-development, verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. [055j place](../studio/055j-steel.rbxlx) and [Studio views, replay and five tests/055j scripts](visual-prototypes/055j/README.md). Server installation and work stamps drive local clamps, shores, damage bands, joint plates, repair sleeves and footing geometry. F1 SW held 93.75% for 20.18 s after brace expiry. Finish preserved solver readings, removal cleared the jacket, wrong-target purchase stayed disabled at 125% forecast and a separate partial loss retained two operating floors through salvage. Solo desktop only. Multiplayer cost and durable reload unverified. G2 remains deferred.
+
+**055k–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055j, physical construction and repair feedback, T21 and G3.
+**Next action** Await authorization for 055k, milestone purpose and G4.
 
 ### Historical 055 evidence before owner validation
 
