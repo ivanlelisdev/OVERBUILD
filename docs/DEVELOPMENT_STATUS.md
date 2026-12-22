@@ -92,11 +92,15 @@ The owner rejected the primitive likeness in a47f8d1 and approved the imported H
 
 One worker, zero subagents from db68628. [Checkpoint](../studio/055n-first-shift.rbxlx) · [Studio evidence, tests and skills](visual-prototypes/055n/README.md). FirstShift uses Hank’s existing Blender rig and the ExplorationHUD goal. Blank plot passed through cancel, crane preview, purchase, real $12 F1 receipt, Rent and three operating offices. Early work with retried requests left $360 before rent and $432 after two $36 receipts. One Builder award and normal progression restored. Desktop solo only. No player comprehension claim. G2 and G4 remain open.
 
-**055o–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055o | Engineering and recovery lessons 6–8 | Passed**
+
+One worker, zero subagents from cb0e37f. [Checkpoint](../studio/055o-engineering.rbxlx) · [Studio evidence, tests and skills](visual-prototypes/055o/README.md). FirstShift traces the live load path. CommitFloor runs two isolated drills. Full health held at 93.75% Caution for 20 seconds beyond expiry. Simulated evacuation preceded F3 SW failure, one $60 salvage and F3-only restoration. Live three-office plot and milestones held with +$144 rent. Desktop solo only. G2 and G4 remain open.
+
+**055p–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055o, engineering and recovery lessons 6–8.
+**Next action** Await authorization for 055p, advice, replay and graduation.
 
 ### Historical 055 evidence before owner validation
 
