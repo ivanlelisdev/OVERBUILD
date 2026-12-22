@@ -54,11 +54,17 @@ One worker, zero subagents from 12a7c31. Used UI/UX Pro Max, frontend-design, ve
 
 One worker, zero subagents from 9006c42. Used UI/UX Pro Max, frontend-design, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [Checkpoint](../studio/055e-placement.rbxlx), [client observer](../tests/055e-placement.client.luau) and [matched views and replay](visual-prototypes/055e/README.md). PlaceFoundation, CommitFloor and LocalFailure publish existing terms. FoundationPrompt and ExplorationHUD show the footprint, price review, delivery, projected load and office operating state. Cancelling left $800 before foundation and $720 before office purchase. Retrying produced one office, $600, 7.8% load and $612 after first rent. Studio phone and controller layout checks only. Physical devices and G2 remain outstanding.
 
-**055f–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055f | Income and financial detail | Passed by owner sequencing exception · G2 deferred**
+
+One worker, zero subagents from e843de9. Used UI/UX Pro Max, frontend-design, verification-before-completion, rbx-docs-search, rbx-device-simulator-lua, rbx-unit-test and computer-use. [Checkpoint ac12ca3](../studio/055f-income.rbxlx), [income observer](../tests/055f-income.client.luau), [payment cue](pre-production/S02-audio-asset-register.md) and [Studio evidence](visual-prototypes/055f/README.md). LocalFailure and CommitFloor group actual payments without delaying credit. ExplorationHUD and FoundationPrompt show floating earnings, floor contributions and operating conditions. Three periods reconciled at $12 for one office and $36 for three. Muting, replay, preview and disconnection checks passed. Published audio and physical devices remain unverified.
+
+The owner built a tower, identified the F2 office payment and flagged diagonal floor tools and a button-like receipt. The owner approved the aligned tools and floating text, then authorized continuing to 055g while deferring the income explanation. G2 remains open. At a later playtest record the owner's explanation of the amount and interval before closing G2.
+
+**055g–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055f, income and financial detail including G2.
+**Next action** Await authorization for 055g, engineering and timing diagnosis.
 
 ### Historical 055 evidence before owner validation
 
