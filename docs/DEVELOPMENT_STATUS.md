@@ -96,11 +96,15 @@ One worker, zero subagents from db68628. [Checkpoint](../studio/055n-first-shift
 
 One worker, zero subagents from cb0e37f. [Checkpoint](../studio/055o-engineering.rbxlx) · [Studio evidence, tests and skills](visual-prototypes/055o/README.md). FirstShift traces the live load path. CommitFloor runs two isolated drills. Full health held at 93.75% Caution for 20 seconds beyond expiry. Simulated evacuation preceded F3 SW failure, one $60 salvage and F3-only restoration. Live three-office plot and milestones held with +$144 rent. Desktop solo only. G2 and G4 remain open.
 
-**055p–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055p | Advice, replay and graduation | Passed · G5 passed**
+
+One worker, zero subagents from 4728d9e. [Checkpoint](../studio/055p-graduation.rbxlx) · [Studio evidence, tests and skills](visual-prototypes/055p/README.md). FirstShift offers live advice, resume and eight read-only recap pages. CommitFloor records eight lesson flags and one session-only Site graduate receipt. All eight exits exercised. Replay, retries and respawn kept the receipt, Builder rank and three offices. Desktop solo only. G2 and G4 remain open.
+
+**055q–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055p, advice, replay and graduation.
+**Next action** Await authorization for 055q, integrated experience verification.
 
 ### Historical 055 evidence before owner validation
 
