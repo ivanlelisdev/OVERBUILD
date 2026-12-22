@@ -46,6 +46,10 @@ One worker, zero subagents from 916a7a6. V3 split the readout and menu integrati
 
 One worker, zero subagents from 52a21bd. Used UI/UX Pro Max, frontend-design, verification-before-completion, computer-use, rbx-docs-search, rbx-device-simulator-lua and rbx-unit-test. [Checkpoint](../studio/055d2-navigation.rbxlx), [observer](../tests/055d2-navigation.client.luau), [Studio checks](visual-prototypes/055d2/README.md) and [matched review](visual-prototypes/055d2/review.html). Integrated catalogue, rent, menu focus and emergency access. Owner approved revision ade9958 including the utility row, compact rent rows with repeated office art, smaller icons, lighter shadows and retained navy inspection panel with flat controls. Studio verified controller return, movement, evacuation, live rent, overload and brace rebound. Physical hardware remains untested.
 
+**055d3 | Ad hoc Rivet UI pass | Passed · Owner approved 23562d6**
+
+One worker, zero subagents from 12a7c31. Used UI/UX Pro Max, frontend-design, verification-before-completion, Roblox docs, device simulator, unit testing and computer-use. [Checkpoint](../studio/055d3-rivet.rbxlx), [client audit](../tests/055d3-rivet.client.luau) and [Studio comparisons](visual-prototypes/055d3/README.md). Rivet, FoundationPrompt, ExplorationHUD and LiftControls now share styling across construction, engineering, recovery and lift controls. All 72 instantiated actions passed the Studio audit. Lift and recovery used display fixtures. Native prompts remain unchanged. Development Bible V3 unchanged.
+
 **055e–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
