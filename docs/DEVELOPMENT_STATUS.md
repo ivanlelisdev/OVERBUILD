@@ -100,11 +100,15 @@ One worker, zero subagents from cb0e37f. [Checkpoint](../studio/055o-engineering
 
 One worker, zero subagents from 4728d9e. [Checkpoint](../studio/055p-graduation.rbxlx) · [Studio evidence, tests and skills](visual-prototypes/055p/README.md). FirstShift offers live advice, resume and eight read-only recap pages. CommitFloor records eight lesson flags and one session-only Site graduate receipt. All eight exits exercised. Replay, retries and respawn kept the receipt, Builder rank and three offices. Desktop solo only. G2 and G4 remain open.
 
-**055q–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055q | Integrated verification | Blocked**
+
+One worker, zero subagents. Tested unchanged 055p at 1548c7a. [Routes, captures, ledger, device budgets and skills](visual-prototypes/055q/README.md) · [observer](../tests/055q-observe.client.luau) · [layout probe](../tests/055q-layout.client.luau). Guided, skipped and same-session returning paths recovered to five, five and six stable floors. Both final cash totals reconcile. Resume covers phone controls and the failure report. Ask Hank disappears alongside Resume on smaller displays. Repair advice remains after recovery. Standalone and physical device budgets pending. G2 and G4 remain open.
+
+**055r | Blocked pending 055q · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055q, integrated experience verification.
+**Next action** Await authorization to correct the 055q layout and recovery guidance failures and retest.
 
 ### Historical 055 evidence before owner validation
 
