@@ -88,11 +88,15 @@ One worker, zero subagents from eb87089. Owner deferred G4 until more systems ar
 
 The owner rejected the primitive likeness in a47f8d1 and approved the imported Hank in 37490fd. One worker, zero subagents. [Blender source, FBX, comparison, Studio evidence and skills](visual-prototypes/055m/README.md) · [055m checkpoint](../studio/055m-foreman.rbxlx) · [test](../tests/055m-rig.client.luau). Imported 12 owner-authorized mesh assets through Studio and rigged six joints. All 12 MeshPart instances loaded after reopening. Passed 60 samples, directional pointing, interruption, departure, repeat greeting and single $80 debit. Personal assets need access checks before group deployment. Office absent, so Hank stands beside the plot entrance. Only Wave triggers automatically. G2 and G4 remain open.
 
-**055n–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055n | Construction and earnings lessons 1–5 | Passed**
+
+One worker, zero subagents from db68628. [Checkpoint](../studio/055n-first-shift.rbxlx) · [Studio evidence, tests and skills](visual-prototypes/055n/README.md). FirstShift uses Hank’s existing Blender rig and the ExplorationHUD goal. Blank plot passed through cancel, crane preview, purchase, real $12 F1 receipt, Rent and three operating offices. Early work with retried requests left $360 before rent and $432 after two $36 receipts. One Builder award and normal progression restored. Desktop solo only. No player comprehension claim. G2 and G4 remain open.
+
+**055o–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055n, construction and earnings lessons 1-5.
+**Next action** Await authorization for 055o, engineering and recovery lessons 6–8.
 
 ### Historical 055 evidence before owner validation
 
