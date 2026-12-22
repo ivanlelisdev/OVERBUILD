@@ -104,11 +104,17 @@ One worker, zero subagents from 4728d9e. [Checkpoint](../studio/055p-graduation.
 
 One worker, zero subagents from 592fba0. [Original findings](visual-prototypes/055q/README.md) · [checkpoint](../studio/055q-integrated.rbxlx) · [retest, skills and captures](visual-prototypes/055q/retest/README.md) · [clearance test](../tests/055q-clear.client.luau). FirstShift keeps both actions accessible on seven tested layouts. ExplorationHUD confirms stable recovery and retains failure history. Skipped, guided and returning routes passed in solo Studio. One grant, six operating offices, $372 reconciled. Physical device and Player budgets pending. G2 and G4 remain open.
 
-**055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055r | Blocked · G6 deferred by owner**
+
+The owner deferred actual player testing until all planned game systems are in place. Hold both the eight-item owner review and the separate unfamiliar-player session until then. No human playtest, sign-off or independent performance evidence was collected. G2, G4 and G6 remain open. Phase 055 has no parent acceptance.
+
+One worker, zero subagents from e4a38ef. Only this status file changed. Used verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. A solo Studio setup check on [055q](../studio/055q-integrated.rbxlx) confirmed the expected fresh plot, zero floors and $800. Removed temporary observation code and closed Studio without saving. Retain the [acceptance protocol](references/055-overhaul.md) for the eventual test.
+
+**056 | Blocked under current V3 sequencing** pending a separate sequencing decision or completion of 055.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055r, owner and unfamiliar-player validation.
+**Next action** Reconcile the V3 prerequisite for 056 with the owner’s deferred human testing before starting the next development phase.
 
 ### Historical 055 evidence before owner validation
 
