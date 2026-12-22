@@ -64,11 +64,15 @@ The owner built a tower, identified the F2 office payment and flagged diagonal f
 
 One worker, zero subagents from 0427779. Used verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. [Diagnosis, five Studio scripts and replay](visual-prototypes/055g/README.md) and [seven traces](visual-prototypes/055g/traces.txt) on unchanged 055f. Matched joint rework and footing upgrade each held for 20 s beyond brace expiry. A damaged post broke 5.217 s after expiry and severe damage broke through the brace at 2.215 s. Static footing overload flagged damage without observed wear. A sixth generator left zero cash and rent with an unaffordable footing upgrade. Scripted times exclude player choice. G2 remains deferred. T19–T20 remain open.
 
-**055h–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055h | Lasting interventions | Passed**
+
+One worker, zero subagents from c87dc5b. Used test-driven-development, verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. [055h place](../studio/055h-interventions.rbxlx), [T19–T20 evidence and seven tests/055h scripts](visual-prototypes/055h/README.md). Server quotes, cancellation and one-charge commits. Matched rescues held below capacity for 20 s after expiry. Owner-approved $30 connected repair, $80 footing and free no-refund top generator removal tested. Severe wear rejected stale repair. Late loss preserved two operations, salvage and selective rebuild. Solo scripted timing only. Player controls and selection time remain unverified. G2 deferred.
+
+**055i–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055h, lasting interventions and T19–T20.
+**Next action** Await authorization for 055i, inspection and repair controls.
 
 ### Historical 055 evidence before owner validation
 
