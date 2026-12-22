@@ -60,11 +60,15 @@ One worker, zero subagents from e843de9. Used UI/UX Pro Max, frontend-design, ve
 
 The owner built a tower, identified the F2 office payment and flagged diagonal floor tools and a button-like receipt. The owner approved the aligned tools and floating text, then authorized continuing to 055g while deferring the income explanation. G2 remains open. At a later playtest record the owner's explanation of the amount and interval before closing G2.
 
-**055g–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055g | Engineering and timing diagnosis | Passed**
+
+One worker, zero subagents from 0427779. Used verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. [Diagnosis, five Studio scripts and replay](visual-prototypes/055g/README.md) and [seven traces](visual-prototypes/055g/traces.txt) on unchanged 055f. Matched joint rework and footing upgrade each held for 20 s beyond brace expiry. A damaged post broke 5.217 s after expiry and severe damage broke through the brace at 2.215 s. Static footing overload flagged damage without observed wear. A sixth generator left zero cash and rent with an unaffordable footing upgrade. Scripted times exclude player choice. G2 remains deferred. T19–T20 remain open.
+
+**055h–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055g, engineering and timing diagnosis.
+**Next action** Await authorization for 055h, lasting interventions and T19–T20.
 
 ### Historical 055 evidence before owner validation
 
