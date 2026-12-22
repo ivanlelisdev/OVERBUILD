@@ -76,11 +76,15 @@ One worker, zero subagents from 2e9955b. Used frontend-design, ui-ux-pro-max, te
 
 One worker, zero subagents from 3e6e375. Used test-driven-development, verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. [055j place](../studio/055j-steel.rbxlx) and [Studio views, replay and five tests/055j scripts](visual-prototypes/055j/README.md). Server installation and work stamps drive local clamps, shores, damage bands, joint plates, repair sleeves and footing geometry. F1 SW held 93.75% for 20.18 s after brace expiry. Finish preserved solver readings, removal cleared the jacket, wrong-target purchase stayed disabled at 125% forecast and a separate partial loss retained two operating floors through salvage. Solo desktop only. Multiplayer cost and durable reload unverified. G2 remains deferred.
 
-**055k–055r | Planned · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
+**055k | Milestone purpose | Blocked · G4 open**
+
+One worker, zero subagents from fbb7b9c. Used frontend-design, ui-ux-pro-max, test-driven-development, verification-before-completion, rbx-docs-search, rbx-unit-test, rbx-device-simulator-lua and computer-use. [055k checkpoint](../studio/055k-milestones.rbxlx) and [Studio views, nine tests/055k scripts and replay](visual-prototypes/055k/README.md). Operating goals show benefits, competing investments and a session title. F3 replay retained one Builder award. F5 loss and restoration kept Site Lead. Standard office F13 warned at 101.5625%. A labeled disposable capacity fixture demonstrated the upper goals through Landmark at 25 and rejection of 26. Standard capacity retained in the checkpoint. No stable 25-floor path verified. No unprompted tester explanation for G4. G2 deferred.
+
+**055l–055r | Planned · 055l held by G4 · 056 | Blocked · 056 | Blocked** until all children, gates G1–G6 and parent acceptance pass.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Await authorization for 055k, milestone purpose and G4.
+**Next action** Record an unprompted G4 observation on the 055k candidate covering the next objective, benefit and tradeoff.
 
 ### Historical 055 evidence before owner validation
 
