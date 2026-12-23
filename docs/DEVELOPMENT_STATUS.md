@@ -110,11 +110,19 @@ The owner deferred actual player testing until all planned game systems are in p
 
 One worker, zero subagents from e4a38ef. Only this status file changed. Used verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. A solo Studio setup check on [055q](../studio/055q-integrated.rbxlx) confirmed the expected fresh plot, zero floors and $800. Removed temporary observation code and closed Studio without saving. Retain the [acceptance protocol](references/055-overhaul.md) for the eventual test.
 
-**056 | Blocked under current V3 sequencing** pending a separate sequencing decision or completion of 055.
+**056 | Active · Owner exception for 056 only**
+
+The owner authorized 056 ahead of 055 acceptance. G2, G4 and G6 remain open. This does not release 057. Split the work into 056a tutorial progress and reward receipts, 056b property and ledger reconstruction, and 056c durable storage and rejoin verification including T12.
 
 The owner approved Rivet R1 as presented in f75a156. G1 covers visual direction only.
 
-**Next action** Reconcile the V3 prerequisite for 056 with the owner’s deferred human testing before starting the next development phase.
+**056a | Tutorial progress and graduation receipt | Passed**
+
+One worker, zero subagents from 000c22e. Used verification-before-completion, rbx-docs-search and rbx-unit-test. [Checkpoint](../studio/056a-property.rbxlx) moves CommitFloor lesson recording into the server TutorialProgress module. [Studio server test](../tests/056a-tutorial.server.luau) serialized lesson seven through JSON into a fresh fixture, graduated once and restored into another fixture twice. As expected, replay retained the same receipt, title, eight flags and $372. Invalid and stale records were rejected. In solo Play, plot-1 started owned with $800 and zero lessons. Two Accept calls advanced exactly one lesson.
+
+Only the tutorial record round trip passed. Capture and restore still need property lifecycle wiring. No durable grant, live DataStore or cross-session rejoin was verified.
+
+**Next action** On authorization, run 056b to reconstruct one property and reconcile the ledger with this tutorial record.
 
 ### Historical 055 evidence before owner validation
 
