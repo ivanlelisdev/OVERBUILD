@@ -110,7 +110,7 @@ The owner deferred actual player testing until all planned game systems are in p
 
 One worker, zero subagents from e4a38ef. Only this status file changed. Used verification-before-completion, rbx-docs-search, rbx-unit-test and computer-use. A solo Studio setup check on [055q](../studio/055q-integrated.rbxlx) confirmed the expected fresh plot, zero floors and $800. Removed temporary observation code and closed Studio without saving. Retain the [acceptance protocol](references/055-overhaul.md) for the eventual test.
 
-**056 | Active · Owner exception for 056 only**
+**056 | Awaiting Studio · Owner exception for 056 only**
 
 The owner authorized 056 ahead of 055 acceptance. G2, G4 and G6 remain open. This does not release 057. Split the work into 056a tutorial progress and reward receipts, 056b property and ledger reconstruction, and 056c durable storage and rejoin verification including T12.
 
@@ -122,7 +122,17 @@ One worker, zero subagents from 000c22e. Used verification-before-completion, rb
 
 Only the tutorial record round trip passed. Capture and restore still need property lifecycle wiring. No durable grant, live DataStore or cross-session rejoin was verified.
 
-**Next action** On authorization, run 056b to reconstruct one property and reconcile the ledger with this tutorial record.
+**056b | Property reconstruction and ledger | Passed**
+
+**056c | Durable storage and rejoin | Awaiting Studio**
+
+One worker, zero subagents from 4ecf873. The owner authorized 056b then 056c in one run. Used verification-before-completion, rbx-docs-search, rbx-unit-test and rbx-permissions. [Checkpoint](../studio/056-property.rbxlx) shares foundation and floor assembly between purchases and loads. CommitFloor reconstructs installed components separately from design, then solves once. PropertySession and AssignPlots use owner keys, session leases, 60-second autosaves and departure and shutdown saves. Unpublished Studio runs remain session-only.
+
+[Procedure, test files and results](../tests/056-property.md). Solo Studio passed 022, 038a and 056a. Fresh Play restored the claimed two-generator loss at 510 with zero due. T12 returned EMPTY, charged 120 once and rejected the duplicate at 390. The JSON store fixture reproduced this through the join path and rejected competing access and stale writes. The unclaimed control paid 30 once. Graduation, missing supports, legacy health, mixed occupancy, disabled generation, upgraded footing and finishes survived the fixture checks.
+
+The checkpoint has GameId and PlaceId zero. Live DataStore durability, real disconnect and shutdown timing remain unverified. No experience was published. Phase 055 remains unpassed and 057 stays blocked.
+
+**Next action** Verify 056c on an authorized published test experience with Studio API access using the remaining gate in the procedure.
 
 ### Historical 055 evidence before owner validation
 
